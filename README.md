@@ -19,6 +19,10 @@ Die Erweiterung [acronyms](https://github.com/rchaput/acronyms) liegt im Repo un
 
 ## Rendern
 
+Leider funktioniert der Render-Button in RStudio nicht mehr, weil RStudio dafür seine eigene, zu alte Quarto-Version verwendet. Gerendert wird deshalb im Terminal-Tab von RStudio (im Projektordner) mit dem vollen Pfad zum neuen Quarto:
+
 ```bash
-quarto render
+/Applications/quarto/bin/quarto render
 ```
+
+Falls der Pfad nicht existiert, `/usr/local/bin/quarto render` versuchen. Im normalen macOS-Terminal reicht `quarto render`.
