@@ -1,0 +1,9 @@
+# Zusammenfassung {#sec-zusammenfassung .unnumbered}
+
+<!--
+Dies wird ganz am Schluss geschrieben!
+
+Inhalt, Fragestellungen und wichtigste Resultate beider Teilprojekte
+
+Umfang: max. 1 S.
+-->

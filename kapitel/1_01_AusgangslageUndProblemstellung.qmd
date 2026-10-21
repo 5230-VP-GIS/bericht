@@ -1,0 +1,10 @@
+## Ausgangslage und Problemstellung {#sec-ausgangslage}
+
+<!--
+Inhalt:
+
+- LULC-Daten im Klimareporting, Bezug zum Vorgängerprojekt HS25
+- Problem: Erhebungsintervalle und Revision der Arealstatistik beeinflussen die erfassten Übergänge
+
+ca. 0.5 Seiten
+-->
