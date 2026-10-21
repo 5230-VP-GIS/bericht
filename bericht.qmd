@@ -1,0 +1,30 @@
+---
+title: "Bericht"
+subtitle: "5230 - Geoinformation und Raumanalyse II"
+author:
+  - Aurelia Weickgenannt
+  - Melanie Schiefermüller
+  - Manuel Hubler
+  - Tobias Schulthess
+date: today
+---
+
+{{< include kapitel/0_01_Zusammenfassung.qmd >}}
+
+{{< include kapitel/0_02_Abkuerzungsverzeichnis.qmd >}}
+
+{{< include kapitel/1_00_Einleitung.qmd >}}
+
+{{< include kapitel/2_00_GrundlagenUndStandDerForschung.qmd >}}
+
+{{< include kapitel/3_00_EffektDerRevision.qmd >}}
+
+{{< include kapitel/4_00_WechselAckerlandGruenland.qmd >}}
+
+{{< include kapitel/5_00_Schlussfolgerungen.qmd >}}
+
+{{< include kapitel/6_00_Literaturverzeichnis.qmd >}}
+
+{{< include kapitel/7_00_Hilfsmittelverzeichnis.qmd >}}
+
+{{< include kapitel/8_00_Anhang.qmd >}}

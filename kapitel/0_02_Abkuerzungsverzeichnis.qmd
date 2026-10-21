@@ -1,0 +1,5 @@
+<!--
+Wird automatisch aus abkuerzungen.yml erzeugt (alle Einträge, unbenutzte also dort löschen).
+-->
+
+{{< print-acronyms >}}

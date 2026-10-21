@@ -1,0 +1,7 @@
+## Revision der Arealstatistik {#sec-revision}
+
+<!--
+Manuel
+
+Was das BFS bei der Revision macht: echte Veränderung, Nachvollzug und unechte Veränderung unterscheiden (BFS 2026). Warum es Korrekturen gibt, wie weit zurück korrigiert wird und welche Zahlen das BFS bisher publiziert hat.
+-->
