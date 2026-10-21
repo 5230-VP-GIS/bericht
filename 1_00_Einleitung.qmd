@@ -1,0 +1,12 @@
+# Einleitung {#sec-einleitung}
+
+```{=html}
+<!--
+Gemeinsame Einleitung beider Teilprojekte
+
+Umfang: max 1 Seite
+-->
+```
+{{< include 1_01_AusgangslageUndProblemstellung.qmd >}}
+
+{{< include 1_02_ZielsetzungUndAufbau.qmd >}}

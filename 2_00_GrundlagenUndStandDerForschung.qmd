@@ -1,0 +1,18 @@
+# Grundlagen und Stand der Forschung {#sec-grundlagen}
+
+<!--
+Gemeinsamer Literaturteil, jede Gruppe schreibt ihre Unterkapitel.
+Abgabe Literaturteil am 2.11., finale Version am 16.11.
+
+Umfang insgesamt 2 bis 3 Seiten
+-->
+
+{{< include 2_01_ArealstatistikDerSchweiz.qmd >}}
+
+{{< include 2_02_RevisionDerArealstatistik.qmd >}}
+
+{{< include 2_03_LandnutzungImTreibhausgasinventar.qmd >}}
+
+{{< include 2_04_LandwirtschaftlicheNutzungsdatenUndFruchtfolge.qmd >}}
+
+{{< include 2_05_BisherigeArbeitenUndForschungsluecke.qmd >}}

@@ -1,0 +1,11 @@
+## Zielsetzung und Aufbau des Berichts {#sec-zielsetzung}
+
+```{=html}
+<!--
+Was wollen wir mit der Arbeit herausfinden? Die beiden Hauptfragen hier nur kurz nennen, die Details kommen in den Teilprojekten.
+
+Danach kurz erklären, wie der Bericht aufgebaut ist: Grundlagen gemeinsam, dann Teilprojekt A und B, am Schluss gemeinsame Schlussfolgerungen.
+
+ca. eine halbe Seite
+-->
+```

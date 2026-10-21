@@ -1,0 +1,5 @@
+# Hilfsmittelverzeichnis {#sec-hilfsmittel .unnumbered}
+
+<!--
+Verwendete Software mit Version und KI-Tools angeben
+-->

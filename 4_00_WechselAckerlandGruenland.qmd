@@ -1,0 +1,17 @@
+# Unerkannte Wechsel zwischen Ackerland und Grünland {#sec-tpb}
+
+<!--
+Teilprojekt B
+
+ungefähr gleich viel Platz wie Teilprojekt A: Methode 4 bis 6 S., Resultate 2.5 bis 5 S., Diskussion ca. 1 S.
+-->
+
+{{< include 4_01_Fragestellung.qmd >}}
+
+{{< include 4_02_DatenUndUntersuchungsgebiet.qmd >}}
+
+{{< include 4_03_Methode.qmd >}}
+
+{{< include 4_04_Resultate.qmd >}}
+
+{{< include 4_05_Diskussion.qmd >}}

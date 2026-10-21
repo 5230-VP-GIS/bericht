@@ -1,0 +1,17 @@
+# Effekt der Revision auf Übergänge und Kohlenstoffbilanz {#sec-tpa}
+
+<!--
+Teilprojekt A (Manuel, Melanie)
+
+grob: Methode 4 bis 6 Seiten, Resultate 2.5 bis 5 Seiten, Diskussion gut 1 Seite
+-->
+
+{{< include 3_01_FragestellungUndHypothesen.qmd >}}
+
+{{< include 3_02_DatenUndUntersuchungsgebiet.qmd >}}
+
+{{< include 3_03_Methode.qmd >}}
+
+{{< include 3_04_Resultate.qmd >}}
+
+{{< include 3_05_Diskussion.qmd >}}

@@ -1,0 +1,9 @@
+## Arealstatistik der Schweiz {#sec-arealstatistik}
+
+<!--
+Brauchen beide Teilprojekte.
+
+- Wie die AS erhoben wird: 100 m Raster, Luftbilder
+- Nomenklaturen NOAS04, NOLU04, NOLC04
+- Erhebungsperioden und Flugjahre pro Punkt (Ferster & Assoulin 2019)
+-->

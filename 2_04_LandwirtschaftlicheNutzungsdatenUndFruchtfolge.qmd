@@ -1,0 +1,7 @@
+## Landwirtschaftliche Nutzungsdaten und Fruchtfolge {#sec-agrardaten}
+
+<!--
+Teilprojekt B
+
+AGIS erklären (jährliche Kulturdaten, seit wann georeferenziert). Was ist Fruchtfolge, Kunstwiese, Dauergrünland und wie ordnet das NIR diese ein?
+-->
