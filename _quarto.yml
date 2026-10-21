@@ -1,0 +1,52 @@
+project:
+  type: default
+  render:
+    - bericht.qmd # nur Hauptdokument, Kapitel werden eingebunden
+
+lang: de-CH
+date-format: "D. MMMM YYYY"
+number-sections: true
+
+bibliography: VP_GIS_HS26.bib
+csl: taylor_francis_harvard_x.csl
+link-citations: true
+
+filters:
+  - acronyms
+
+acronyms:
+  fromfile: abkuerzungen.yml   # Abkürzungen hier pflegen, im Text: {{< acr AS >}}
+  loa_title: "Abkürzungsverzeichnis"
+  loa_header_classes: [unnumbered]
+  insert_loa: false            # Position: kapitel/0_02_Abkuerzungsverzeichnis.qmd
+  include_unused: true         # alle Einträge aus abkuerzungen.yml auflisten
+
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: scrartcl
+    classoption: [titlepage]   # Titelblatt auf eigener Seite
+    papersize: a4
+    fontsize: 11pt
+    mainfont: Times New Roman  # Fliesstext
+    sansfont: Arial            # Überschriften und Titelblatt (KOMA-Standard: serifenlos)
+    geometry:
+      - top=4cm
+      - bottom=3cm
+      - left=2.1cm
+      - right=1.3cm
+    toc: true
+    toc-depth: 3
+    fig-pos: "H"
+    colorlinks: false
+    include-in-header:
+      text: |
+        \subject{Projektbericht}
+        \publishers{Hochschule für Architektur, Bau und Geomatik FHNW\\Institut Geomatik, Muttenz}
+        \let\originaltoc\tableofcontents
+        \renewcommand{\tableofcontents}{\originaltoc\clearpage}
+
+  html:
+    toc: true
+    toc-depth: 3
+    embed-resources: true
