@@ -1,6 +1,0 @@
-## Fazit und Ausblick {#sec-fazit}
-
-<!--
-Beide Fragestellungen kurz beantworten
-Ausblick: weitere Kantone, zeitliche Interpolation etc
--->

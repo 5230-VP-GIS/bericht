@@ -1,8 +1,0 @@
-## Bisherige Arbeiten und Forschungslücke {#sec-forschungsluecke}
-
-<!--
-Was hat die Gruppe HS25 gemacht, was macht die Foeschung?
-Daraus die Lücke ableiten, für beide Teilprojekte je ein paar Sätze:
-- Effekt der Revision auf Übergänge ist nicht untersucht
-- Wechsel zwischen zwei Erhebungen sieht die AS nicht
--->

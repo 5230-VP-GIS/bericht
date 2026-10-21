@@ -1,8 +1,0 @@
-# Anhang {#sec-anhang .unnumbered}
-
-<!--
-- Zuordnungstabellen
-- Datenschema
-- Link Repository, Hinweise zur Reproduzierbarkeit
-- wer hat welches Kapitel geschrieben
--->

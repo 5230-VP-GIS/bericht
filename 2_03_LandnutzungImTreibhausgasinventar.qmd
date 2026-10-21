@@ -1,9 +1,0 @@
-## Landnutzung im Treibhausgasinventar {#sec-treibhausgasinventar}
-
-<!--
-Für beide Teilprojekte wichtig?
-
-- IPCC-Kategorien und die 17 CC-Kat
-- Wie Übergänge verbucht werden
-- ie das NIR zwischen den AS-Erhebungen interpoliert bzw. extrapoliert
--->

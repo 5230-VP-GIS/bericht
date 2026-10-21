@@ -1,7 +1,0 @@
-## Daten und Untersuchungsgebiet {#sec-tpb-daten}
-
-<!--
-Kanton Thurgau, welcher Zeitraum?
-
-Daten: Arealstatistik, AGIS-Kulturdaten, Parzellen aus der AV
--->
