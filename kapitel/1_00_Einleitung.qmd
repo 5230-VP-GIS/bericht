@@ -2,7 +2,7 @@
 
 ```{=html}
 <!--
-Gemeinsame Einleitung beider Teilprojekte
+Gemeinsame Einleitung beider Teilprojekte (Aurelia)
 
 Umfang: max 1 Seite
 -->
