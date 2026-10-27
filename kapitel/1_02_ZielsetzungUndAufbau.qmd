@@ -3,9 +3,11 @@
 ```{=html}
 <!--
 Was wollen wir mit der Arbeit herausfinden? Die beiden Hauptfragen hier nur kurz nennen, die Details kommen in den Teilprojekten.
-
 Danach kurz erklären, wie der Bericht aufgebaut ist: Grundlagen gemeinsam, dann Teilprojekt A und B, am Schluss gemeinsame Schlussfolgerungen.
-
 ca. eine halbe Seite
 -->
 ```
+
+Ziel dieser Arbeit ist es, die Auswirkungen der Revision 2024–2026 sowie der langen Erhebungsintervalle auf die Aussagekraft der Arealstatistik als Datengrundlage für das Schweizer Treibhausgasinventar zu untersuchen. Dabei sollen die Veränderungen der erfassten Landnutzungsübergänge und deren Kohlenstoffbilanz quantifiziert werden. Zusätzlich soll anhand jährlicher landwirtschaftlicher Nutzungsdaten des Kantons Zürich aufgezeigt werden, welche Wechsel zwischen Ackerland und Grünland in der Arealstatistik nicht sichtbar werden und welche Bedeutung diese für die Erfassung von Landnutzungsänderungen haben.
+
+Aufgebaut ist dieser Bericht folgenedermassen: Zunächst werden das das Thema, die Problemstellung und die Zielsetzung der Arbeit vorgestgellt. Anschliessend folgt eine Literaturrecherche, die die theoretischen Grundlagen vertieft und einen wissenschaftlichen Kontext bietet. Darauf aufbauend werden die beiden Teilprojekte behandelt, wobei jeweils die angewandten Methoden, die Ergebnisse und deren Diskussion dargestellt werden. Zum Schluss folgen gemeinsame Erkenntnisse aus den Arbeiten und ein Fazit mit einem Ausblick.
