@@ -6,6 +6,7 @@ project:
 lang: de-CH
 date-format: "D. MMMM YYYY"
 number-sections: true
+tbl-cap-location: bottom
 
 bibliography: VP_GIS_HS26.bib
 csl: taylor_francis_harvard_x.csl
