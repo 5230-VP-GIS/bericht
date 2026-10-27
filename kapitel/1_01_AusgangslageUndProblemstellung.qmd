@@ -19,10 +19,11 @@ Zum anderen stellt die zeitliche Auflösung der Arealstatistik eine Herausforder
 
 ```{=html}
 <!--
-Quelle 1: https://www.bfs.admin.ch/bfs/de/home/statistiken/raum-umwelt/erhebungen/area.html
-Quelle 2: https://www.bafu.admin.ch/dam/en/sd-web/rMTT3CcvG0fJ/Switzerland%27s%20National%20Inventory%20Document%202026%20%28GHG%20inventory%201990-2024%29.pdf -> vorallem Kapitel 6.2
-Quelle 3: Arealstatistik der Schweiz: Erläuterung zur Berichtigung der Ergebnisse aus den Erhebungen 1979/85, 1992/97, 2004/09 und 2013/18 (Zotero)
-Quelle 4: https://www.bafu.admin.ch/de/treibhausgasinventar-landnutzung
-Quelle 5: https://www.agroscope.admin.ch/de/fruchtfolge
+Quelle 1: Arealstatistik Schweiz
+Quelle 2: Switzerland’s Greenhouse Gas Inventory 1990–2024: National Inventory Document -> vorallem Kapitel 6.2
+Quelle 3: Arealstatistik der Schweiz: Erläuterung zur Berichtigung der Ergebnisse aus den Erhebungen 1979/85, 1992/97, 2004/09 und 2013/18
+Quelle 4: Treibhausgasbilanz der Landnutzung
+Quelle 5: Fruchtfolge
+
 -->
 ```
