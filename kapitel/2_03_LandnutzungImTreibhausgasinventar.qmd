@@ -1,10 +1,13 @@
 ## Landnutzung im Treibhausgasinventar {#sec-treibhausgasinventar}
 
-<!--
-Melanie
-Für beide Teilprojekte wichtig?
+Im {{< acr NIR >}} wird berechnet, wie viele Treibhausgase durch die Landnutzung freigesetzt (Emission) oder gebunden werden (Senke). Grundlage sind die Richtlinien des {{< acr IPCC >}} für den Sektor {{< acr LULUCF >}}, welche die Fläche in sechs Hauptkategorien einteilen: Wald (1), Ackerland (2), Grünland (3), Feuchtgebiete (4), Siedlung (5) und übrige Flächen (6) [@ipccGoodPracticeGuidance2003, Kap. 2.2]. Die Flächen stammen aus der {{< acr AS >}}, deren Punkte einzeln über die Zeit verfolgt werden [BAFU -@SwitzerlandsNationalInventory, S. 328]. Die 46 Klassen der Bodennutzung und 27 Klassen der Bodenbedeckung werden zu 17 {{< acr CC >}} zusammengefasst. Dieselbe Bedeckung kann dabei je nach Nutzung zu einer anderen {{< acr CC >}} führen (@tbl-cc). Über die erste Ziffer der {{< acr CC >}} lässt sich jeder Punkt einer Hauptkategorie zuordnen, z. B. produktiver Wald (12) zu Wald (1) [BAFU -@SwitzerlandsNationalInventory, S. 345]
 
-- IPCC-Kategorien und die 17 CC-Kat
-- Wie Übergänge verbucht werden
-- ie das NIR zwischen den AS-Erhebungen interpoliert bzw. extrapoliert
--->
+| Bodennutzung | Bodenbedeckung | CC                     |
+|--------------|----------------|------------------------|
+| Wohnareal    | Bäume          | 54 Bäume in Siedlungen |
+| Obstanlage   | Bäume          | 35 Obstgärten          |
+| Wald         | Bäume          | 12 produktiver Wald    |
+
+: Gleiche Bodenbedeckung, verschiedene CC je nach Bodennutzung [BAFU -@SwitzerlandsNationalInventory, Tab. 6-5] {#tbl-cc}
+
+Die {{< acr AS >}} wird nur etwa alle zehn Jahre erhoben, das {{< acr NIR >}} braucht aber Werte für jedes Jahr. Da das genaue Jahr eines Nutzungswechsels unbekannt ist, verteilt das {{< acr NIR >}} jeden Wechsel zu gleichen Teilen auf die Jahre zwischen zwei Erhebungen. Liegen diese z. B. neun Jahre auseinander, wird pro Jahr ein Neuntel angerechnet [BAFU -@SwitzerlandsNationalInventory, S. 350–351]. Die Kohlenstoffänderung ergibt sich aus der Differenz der Vorräte von alter und neuer {{< acr CC >}} [BAFU -@SwitzerlandsNationalInventory, S. 333]. Während sich die Biomasse z. B. bei einer Rodung sofort ändert, passt sich der Boden nur langsam an. Seine Änderung wird darum in gleichen Teilen über die folgenden 20 Jahre verbucht [BAFU -@SwitzerlandsNationalInventory, S. 339].
