@@ -1,5 +1,6 @@
 ## Ausgangslage und Problemstellung {#sec-ausgangslage}
 
+```{=html}
 <!--
 Inhalt:
 
@@ -8,3 +9,21 @@ Inhalt:
 
 ca. 0.5 Seiten
 -->
+```
+
+Die Quantifizierung der Treibhausgasemissionen in der Schweiz werden auf der Grundlage verschiedener Datensätze berechnet. Insbesondere für den Landnutzungssektor (LULUCF) ist die Arealstatistik vom Bundesamt für Statistik ( BFS) relevant (Quelle 2). Die Arealstatistik wird periodisch alle 9 bis 12 Jahre über die ganze Schweiz erhoben. Dies geschieht seit 1980 auf der Grundlage von Luftbildern. Seit der ersten Erhebung wurden mehrere Revisionen der Arealstatistik durchgeführt und vorherige Veröffentlichungen entsprechend angepasst (Quelle 1).
+
+Bei der Verwendung der Arealstatistik für die Erfassung von Landnutzungsänderungen ergeben sich zwei zentrale Herausforderungen.\
+Zum einen werden im Rahmen der Revision 2024–2026 frühere Klassierungen der Arealstatistik überprüft und gegebenenfalls korrigiert. Dabei wird zwischen echten Veränderungen, unechten Veränderungen und Nachvollzügen unterschieden. Durch diese Korrekturen können sich bereits veröffentlichte Landnutzungsübergänge verändern, wegfallen oder neu entstehen. Dies kann wiederum Auswirkungen auf die daraus abgeleitete Kohlenstoffbilanz haben (Quelle 3). In welchem Ausmass diese Revision die erfassten Landnutzungsübergänge und die damit verbundenen Kohlenstoffflüsse beeinflusst, ist bislang unklar.\
+Zum anderen stellt die zeitliche Auflösung der Arealstatistik eine Herausforderung dar. Aufgrund der langen Erhebungsintervalle können Nutzungswechsel zwischen zwei Erhebungen unentdeckt bleiben (Quelle 1). Besonders in der Landwirtschaft finden durch Fruchtfolgen regelmässige Wechsel zwischen verschiedenen Nutzungsformen statt (Quelle 5). So können Flächen zwischen Ackerland und Grünland wechseln, ohne dass diese Veränderungen in der Arealstatistik sichtbar werden. Dadurch stellt sich die Frage, welche Nutzungswechsel nicht erfasst werden und welche Bedeutung diese für die Landnutzungsbilanz im Schweizer Treibhausgasinventar haben (Quelle 4).
+
+```{=html}
+<!--
+Quelle 1: Arealstatistik Schweiz
+Quelle 2: Switzerland’s Greenhouse Gas Inventory 1990–2024: National Inventory Document -> vorallem Kapitel 6.2
+Quelle 3: Arealstatistik der Schweiz: Erläuterung zur Berichtigung der Ergebnisse aus den Erhebungen 1979/85, 1992/97, 2004/09 und 2013/18
+Quelle 4: Treibhausgasbilanz der Landnutzung
+Quelle 5: Fruchtfolge
+
+-->
+```

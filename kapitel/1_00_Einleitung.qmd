@@ -7,6 +7,24 @@ Gemeinsame Einleitung beider Teilprojekte (Aurelia)
 Umfang: max 1 Seite
 -->
 ```
+
+Die Schweiz ist im Rahmen des Pariser Abkommens verpflichtet, über ihre Treibhausgasemissionen Bericht zu erstatten. An der Klimakonferenz in Paris 2015 wurde ein internationales Übereinkommen zur Reduktion Treibhausgasemissionen verabschiedet. Die Schweiz verpflichtet sich dabei, ihre Treibhausgasemissionen bis 2030 um 50% zu reduzieren gegenüber 1990. Sie hat zudem angekündigt die Treibhausgasemissionen bis 2050 auf Netto-Null zu senken (Quelle 1).
+
+In den gemeinsamen Grundsätzen steht unter anderem, dass jeder Staat Strategien und Massnahmen erarbeiten, einreichen und regelmässig aufdatieren muss. Häufigkeit und Form dieser Bekanntgeben ist dem Staat selbst überlassen. Zusätzlich müssen die Länder gegelmässig über ihre Anpassungsmassnahmen Bericht erstatten (Quelle 1).
+
+Zur Erfassung und Überprüfung der Treibhausgasemissionen erstellt die Schweiz ein nationales Treibhausgasinventar. Dies wird jährlich aktualisiert und beim Sekretariat der UNO-Klimakonvention eingereicht (Quelle 2).
+
+```{=html}
+<!--
+Quelle 1: Das Übereinkommen von Paris
+Quelle 2: Arealstatistik Schweiz
+Quelle 3: Treibhausgasinventar der Schweiz
+Quelle 4: Switzerland’s Greenhouse Gas Inventory 1990–2024: National Inventory Document -> vorallem Kapitel 6.2
+
+Überschriften der Quellen in Zotero
+-->
+```
+
 {{< include kapitel/1_01_AusgangslageUndProblemstellung.qmd >}}
 
 {{< include kapitel/1_02_ZielsetzungUndAufbau.qmd >}}
