@@ -7,3 +7,9 @@ Brauchen beide Teilprojekte.
 - Nomenklaturen NOAS04, NOLU04, NOLC04
 - Erhebungsperioden und Flugjahre pro Punkt (Ferster & Assoulin 2019)
 -->
+
+Die {{< acr AS >}} des {{< acr BFS >}} erfasst die Bodennutzung der ganzen Schweiz mit einer Stichprobe. Die Stichprobenpunkte liegen auf den Schnittpunkten des 100-m-Koordinatennetzes der Landeskarte, jeder Punkt steht also für eine Hektare [BFS -@zotero-item-154, S. 6]. Insgesamt sind es rund 4.1 Millionen Punkte [BAFU -@SwitzerlandsNationalInventory, S. 350]. Beurteilt wird eine Fläche von 50 × 50 m um den Punkt, und zwar dreidimensional auf Luftbildern [BFS -@zotero-item-154, S. 6]. Zusätzliche Geodaten wie Bauzonen oder Fruchtfolgeflächen helfen bei der Zuordnung [BAFU -@SwitzerlandsNationalInventory, S. 344].
+
+Seit der Erhebung 2004/09 erhält jeder Punkt zwei getrennte Klassen: eine der 46 Klassen der {{< acr NOLU04 >}} und eine der 27 Klassen der {{< acr NOLC04 >}}. Aus deren Kombination ergibt sich die {{< acr NOAS04 >}} mit 72 Grundkategorien, die sich auf oberster Stufe zu vier Hauptbereichen zusammenfassen lassen: Siedlungsflächen, Landwirtschaftsflächen, bestockte Flächen und unproduktive Flächen [BFS -@zotero-item-154, S. 3].
+
+Vollständig vorhanden sind die Erhebungen 1979/85, 1992/97, 2004/09 und 2013/18, die fünfte Erhebung 2020/25 läuft noch. Da die Schweiz über mehrere Jahre abschnittsweise beflogen wird, hat jeder Punkt sein eigenes Flugjahr, und der Abstand zwischen zwei Erhebungen ist regional verschieden. Er betrug im Mittel etwa 12 Jahre bei den ersten drei Erhebungen und etwa 9 Jahre bei der vierten. Bei der fünften Erhebung werden rund 7 Jahre erwartet [BAFU -@SwitzerlandsNationalInventory, S. 350, 356].

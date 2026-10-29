@@ -7,6 +7,8 @@ Abgabe Literaturteil am 2.11., finale Version am 16.11.
 Umfang insgesamt 2 bis 3 Seiten
 -->
 
+Die folgenden Abschnitte beschreiben die {{< acr AS >}} und ihre Revision, deren Verwendung im {{< acr NIR >}}, jährliche Agrardaten als mögliche Ergänzung sowie den bisherigen Forschungsstand.
+
 {{< include kapitel/2_01_ArealstatistikDerSchweiz.qmd >}}
 
 {{< include kapitel/2_02_RevisionDerArealstatistik.qmd >}}
