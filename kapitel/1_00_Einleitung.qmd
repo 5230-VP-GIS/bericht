@@ -8,9 +8,9 @@ Umfang: max 1 Seite
 -->
 ```
 
-Die Schweiz ist im Rahmen des Pariser Abkommens verpflichtet, über ihre Treibhausgasemissionen Bericht zu erstatten. An der Klimakonferenz in Paris 2015 wurde ein internationales Übereinkommen zur Reduktion Treibhausgasemissionen verabschiedet. Die Schweiz verpflichtet sich dabei, ihre Treibhausgasemissionen bis 2030 um 50% zu reduzieren gegenüber 1990. Sie hat zudem angekündigt die Treibhausgasemissionen bis 2050 auf Netto-Null zu senken [@UebereinkommenParis].
+Die Schweiz ist im Rahmen des Pariser Abkommens verpflichtet, über ihre Treibhausgasemissionen Bericht zu erstatten. An der Klimakonferenz in Paris 2015 wurde ein internationales Übereinkommen zur Reduktion der Treibhausgasemissionen verabschiedet. Die Schweiz verpflichtet sich dabei, ihre Treibhausgasemissionen bis 2030 gegenüber 1990 um 50 % zu reduzieren. Sie hat zudem angekündigt, die Treibhausgasemissionen bis 2050 auf Netto-Null zu senken [@UebereinkommenParis].
 
-In den gemeinsamen Grundsätzen steht unter anderem, dass jeder Staat Strategien und Massnahmen erarbeiten, einreichen und regelmässig aufdatieren muss. Häufigkeit und Form dieser Bekanntgeben ist dem Staat selbst überlassen. Zusätzlich müssen die Länder gegelmässig über ihre Anpassungsmassnahmen Bericht erstatten [@UebereinkommenParis].
+In den gemeinsamen Grundsätzen steht unter anderem, dass jeder Staat Strategien und Massnahmen erarbeiten, einreichen und regelmässig aufdatieren muss. Häufigkeit und Form dieser Bekanntgaben sind dem Staat selbst überlassen. Zusätzlich müssen die Länder regelmässig über ihre Anpassungsmassnahmen Bericht erstatten [@UebereinkommenParis].
 
 Zur Erfassung und Überprüfung der Treibhausgasemissionen erstellt die Schweiz ein nationales Treibhausgasinventar. Dies wird jährlich aktualisiert und beim Sekretariat der UNO-Klimakonvention eingereicht [@ArealstatistikSchweiz].
 
