@@ -1,12 +1,12 @@
 ## Landnutzung im Treibhausgasinventar {#sec-treibhausgasinventar}
 
-Im {{< acr NIR >}} wird berechnet, wie viele Treibhausgase durch die Landnutzung freigesetzt (Emission) oder gebunden werden (Senke). Grundlage sind die Richtlinien des {{< acr IPCC >}} für den Sektor {{< acr LULUCF >}}, welche die Fläche in sechs Hauptkategorien einteilen: Wald (1), Ackerland (2), Grünland (3), Feuchtgebiete (4), Siedlung (5) und übrige Flächen (6) [@ipccGoodPracticeGuidance2003, Kap. 2.2]. Die Flächen stammen aus der {{< acr AS >}}, deren Punkte einzeln über die Zeit verfolgt werden [BAFU -@SwitzerlandsNationalInventory, S. 328]. Die 46 Klassen der Bodennutzung und 27 Klassen der Bodenbedeckung werden zu 17 {{< acr CC >}} zusammengefasst. Dieselbe Bedeckung kann dabei je nach Nutzung zu einer anderen {{< acr CC >}} führen (@tbl-cc). Über die erste Ziffer der {{< acr CC >}} lässt sich jeder Punkt einer Hauptkategorie zuordnen, z. B. produktiver Wald (12) zu Wald (1) [BAFU -@SwitzerlandsNationalInventory, S. 345]
+Im {{< acr NIR >}} wird berechnet, wie viele Treibhausgase durch die Landnutzung freigesetzt (Emission) oder gebunden werden (Senke). Grundlage sind die Richtlinien des {{< acr IPCC >}} für den Sektor {{< acr LULUCF >}}, welche die Fläche in sechs Hauptkategorien einteilen: Wald (1), Ackerland (2), Grünland (3), Feuchtgebiete (4), Siedlung (5) und übrige Flächen (6) [@ipccGoodPracticeGuidance2003, Kap. 2.2]. Die Flächen stammen aus der {{< acr AS >}}, deren Punkte einzeln über die Zeit verfolgt werden [BAFU -@SwitzerlandsNationalInventory, S. 328]. Die 46 Klassen der Bodennutzung und 27 Klassen der Bodenbedeckung werden zu 17 {{< acr CC >}} zusammengefasst. Dieselbe Bedeckung kann dabei je nach Nutzung zu einer anderen {{< acr CC >}} führen (@tbl-cc). Über die erste Ziffer der {{< acr CC >}} lässt sich jeder Punkt einer Hauptkategorie zuordnen, z. B. produktiver Wald (12) zu Wald (1) [BAFU -@SwitzerlandsNationalInventory, S. 345].
 
-| Bodennutzung | Bodenbedeckung | CC                     |
-|--------------|----------------|------------------------|
-| Wohnareal    | Bäume          | 54 Bäume in Siedlungen |
-| Obstanlage   | Bäume          | 35 Obstgärten          |
-| Wald         | Bäume          | 12 produktiver Wald    |
+| Bodennutzung        | Bodenbedeckung      | CC                                       |
+|---------------------|---------------------|------------------------------------------|
+| Wohnareal           | Bäume               | 54 Bäume in Siedlungen                   |
+| Obstanlage          | Bäume               | 35 Obstgärten                            |
+| Wald                | Bäume               | 12 produktiver Wald                      |
 
 : Gleiche Bodenbedeckung, verschiedene CC je nach Bodennutzung [BAFU -@SwitzerlandsNationalInventory, Tab. 6-5] {#tbl-cc}
 
