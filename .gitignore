@@ -55,5 +55,6 @@ rsconnect/
 
 **/*.quarto_ipynb
 
-# PDF
-.pdf
+# Bericht
+*.pdf
+*.html
