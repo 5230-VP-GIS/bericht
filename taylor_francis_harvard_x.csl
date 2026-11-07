@@ -16,6 +16,11 @@
     <updated>2026-01-05T14:58:08+00:00</updated>
     <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
   </info>
+  <locale xml:lang="de">
+    <terms>
+      <term name="et-al">et al.</term>
+    </terms>
+  </locale>
   <macro name="container">
     <choose>
       <if type="chapter paper-conference" match="any">
@@ -108,7 +113,7 @@
     <choose>
       <if type="webpage">
         <group>
-          <text value="Available from: "/>
+          <text value="Verfügbar unter: "/>
           <text variable="URL"/>
         </group>
         <group prefix=" [" suffix="]" delimiter=" ">
