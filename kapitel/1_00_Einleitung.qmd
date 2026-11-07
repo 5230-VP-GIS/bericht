@@ -8,22 +8,11 @@ Umfang: max 1 Seite
 -->
 ```
 
-Die Schweiz ist im Rahmen des Pariser Abkommens verpflichtet, über ihre Treibhausgasemissionen Bericht zu erstatten. An der Klimakonferenz in Paris 2015 wurde ein internationales Übereinkommen zur Reduktion der Treibhausgasemissionen verabschiedet. Die Schweiz verpflichtet sich dabei, ihre Treibhausgasemissionen bis 2030 gegenüber 1990 um 50 % zu reduzieren. Sie hat zudem angekündigt, die Treibhausgasemissionen bis 2050 auf Netto-Null zu senken [@UebereinkommenParis].
+Die Schweiz ist im Rahmen des Übereinkommens von Paris verpflichtet, über ihre Treibhausgasemissionen Bericht zu erstatten. An der Klimakonferenz in Paris wurde 2015 ein internationales Übereinkommen zur Bekämpfung des Klimawandels verabschiedet [@SR0814012Ubereinkommen, Art. 2 und 13]. Die Schweiz verpflichtet sich dabei, ihre Treibhausgasemissionen bis 2030 gegenüber 1990 um mindestens 50 % zu reduzieren [@zotero-item-234]. Zudem ist das Ziel, bis 2050 Netto-Null-Treibhausgasemissionen zu erreichen, im {{< acr KIG >}} gesetzlich verankert [@SR814310Bundesgesetz, Art. 3 Abs. 1].
 
-In den gemeinsamen Grundsätzen steht unter anderem, dass jeder Staat Strategien und Massnahmen erarbeiten, einreichen und regelmässig aufdatieren muss. Häufigkeit und Form dieser Bekanntgaben sind dem Staat selbst überlassen. Zusätzlich müssen die Länder regelmässig über ihre Anpassungsmassnahmen Bericht erstatten [@UebereinkommenParis].
+Gemäss dem Übereinkommen von Paris müssen die Vertragsparteien nationale Klimaschutzziele festlegen, Massnahmen zu deren Umsetzung verfolgen und ihre national festgelegten Beiträge alle fünf Jahre aktualisieren [@SR0814012Ubereinkommen, Art. 4 Abs. 2 und 9]. Darüber hinaus sollen die Staaten regelmässig über ihre Anpassungsmassnahmen an den Klimawandel informieren [@SR0814012Ubereinkommen, Art. 7 Abs. 10–11].
 
-Zur Erfassung und Überprüfung der Treibhausgasemissionen erstellt die Schweiz ein nationales Treibhausgasinventar. Dies wird jährlich aktualisiert und beim Sekretariat der UNO-Klimakonvention eingereicht [@ArealstatistikSchweiz].
-
-```{=html}
-<!--
-Quelle 1: Das Übereinkommen von Paris
-Quelle 2: Arealstatistik Schweiz
-Quelle 3: Treibhausgasinventar der Schweiz
-Quelle 4: Switzerland’s Greenhouse Gas Inventory 1990–2024: National Inventory Document -> vorallem Kapitel 6.2
-
-Überschriften der Quellen in Zotero
--->
-```
+Zur Erfassung und Überprüfung der Treibhausgasemissionen erstellt die Schweiz ein nationales Treibhausgasinventar. Dieses wird jährlich aktualisiert und beim Sekretariat der UNO-Klimakonvention eingereicht [@SwitzerlandsNationalInventory].
 
 {{< include kapitel/1_01_AusgangslageUndProblemstellung.qmd >}}
 
