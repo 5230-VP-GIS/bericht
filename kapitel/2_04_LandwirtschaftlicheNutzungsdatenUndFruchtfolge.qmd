@@ -1,38 +1,14 @@
 ## Landwirtschaftliche Nutzungsdaten und Fruchtfolge {#sec-agrardaten}
 
-```{=html}
-<!--
-Tobi
-Teilprojekt B
-
-Abschnitt:
-Woher Stammen die Agrarnutzungswechsel entweder Fruchtfolge, oder Umbruch (langfristig bestehende Nutzungsänderung)
-Was sind Fruchtfolgen, weshalb werden diese verwendet, Gesetzesartikel (Zitiere Al-Musawi und Jossi und Verordnung Direktzahlungen)
-Wie haben sich die Landwirtschaftsflächen in folge von umbrüchen entwickelt. (Zitiere Zufferey und Erdin)
-
-Abschnitt:
-Was wurde bereits von Pazur et al gemacht, was blieb offen (Zitiere pazur et al)
-Wesshalb ist es schwierig Acker und Wiese zu unterscheiden (Zitiere Pazúr und IPCC)
-Wie werden die Agrarnutzungswechsel gemäss IPCC Dokumentiert. (Zitiere IPCC)
-
-Abschnitt:
-Was ist im Datensatz Landwirtschaftliche Kulturflächen (Archiv) enthalten (Zitiere Landwirtschaftliche Kulturflächen)
-Wesshalb ist das besser (Verbindliche Groundtrouth daten)
-
-Abschnitt:
-Wie wirken sich diese Änderungen auf das NIR aus
--->
-```
-
 Übergänge der Bodenbedeckung (engl. {{< acr LC >}}) auf Agrarflächen haben im Allgemeinen zwei Ursachen: Kurzfristige Übergänge entstehen durch die Fruchtfolge, langfristige durch eine dauerhafte Änderung der Nutzung der Fläche.
 
 Bei der Fruchtfolge handelt es sich um eine weitverbreitete Anbautechnik, bei der auf einer Agrarfläche dabei zyklisch verschiedene Pflanzenkulturen angebaut werden. Auf diese Weise werden schon seit der Antike Agrarflächen bestellt [@al-musawiUtilizingDifferentCrop2025, S. 2]. Gemäss [@al-musawiUtilizingDifferentCrop2025] verbessert sie die Bodenstruktur und den Nährstoffkreislauf und senkt den Krankheitsdruck. In der Schweiz ist eine geregelte Fruchtfolge zudem Voraussetzung für Direktzahlungen [@zotero-item-219, Art. 11, 16]: Sie ist Teil des ökologischen Leistungsnachweises und muss so gestaltet sein, dass Schädlingen und Krankheiten vorgebeugt sowie Erosion, Bodenverdichtung und Nährstoffauswaschung vermieden werden. Ein fester Bestandteil moderner Fruchtfolgen ist die Wiese. Ein Langzeitversuch in Tänikon ergab bei einer vielseitigen Fruchtfolge mit einer zweijährigen Wiese als Teil des Fruchtfolgezyklus höhere Erträge als bei Folgen mit kürzerem Wiesenanteil [@jossiVielseitigeFruchtfolgeFoerdert2002, S. 90].
 
-Aus Sicht Bodenbedeckung ({{< acr LC >}}) sind alle Wiesen Grasflächen. Nach der Bodennutzung (engl. {{< acr LU >}}) werden sie jedoch in zwei Gruppen unterteilt: Einerseits in die vorher genannten Kunstwiesen, welche als temporäre Wiesen Teil des Fruchtfolgezyklus sind und somit zur Ackerfläche zählen [@VerordnungUeberLandwirtschaftliche1998, Art. 18]. Andererseits in Dauerwiesen, welche zur Dauergrünfläche gehören. Als solche gilt eine Wiese erst, wenn sie seit mehr als sechs Jahren besteht [@VerordnungUeberLandwirtschaftliche1998, Art. 19]. Eine Kunstwiese wird also frühestens nach sechs Jahren zur Dauerwiese umdeklariert. Sie bleibt dies auch dann, wenn sie umgebrochen und direkt neu angesät wird, da eine solche Wiesenerneuerung nicht als Teil der Fruchtfolge gilt [@bundesamtfuerlandwirtschaftblwWeisungenUndErlaeuterungen2024, S. 14–15].
+Aus Sicht der Bodenbedeckung ({{< acr LC >}}) sind alle Wiesen Grasflächen. Nach der Bodennutzung (engl. {{< acr LU >}}) werden sie jedoch in zwei Gruppen unterteilt: Einerseits in die vorher genannten Kunstwiesen, welche als temporäre Wiesen Teil des Fruchtfolgezyklus sind und somit zur Ackerfläche zählen [@VerordnungUeberLandwirtschaftliche1998, Art. 18]. Andererseits in Dauerwiesen, welche zur Dauergrünfläche gehören. Als solche gilt eine Wiese erst, wenn sie seit mehr als sechs Jahren besteht [@VerordnungUeberLandwirtschaftliche1998, Art. 19]. Eine Kunstwiese wird also frühestens nach sechs Jahren zur Dauerwiese umdeklariert. Sie bleibt dies auch dann, wenn sie umgebrochen und direkt neu angesät wird, da eine solche Wiesenerneuerung nicht als Teil der Fruchtfolge gilt [@bundesamtfuerlandwirtschaftblwWeisungenUndErlaeuterungen2024, S. 14–15].
 
-Laut dem Jahresbericht von [@erdinSchaetzungSchweizerAckerflaeche2025, S. 6, 11] bestand 2025 in der Schweiz rund 30 % der Ackerfläche aus Kunstwiesen. Langfristig verlor das Ackerland zwischen 1985 und 2018 rund 11 %, während die Fläche der Naturwiesen und Heimweiden praktisch unverändert blieb [@zuffereyErhaltLandwirtschaftlichemKulturland2026, S. 7]. Ein grosser Teil der Wechsel zwischen Acker und Wiese, die in der Bodenbedeckung sichtbar sind, geht damit auf die Fruchtfolge zurück und ist keine dauerhafte Änderung der Bodennutzung ({{< acr LC >}}).
+Laut dem Jahresbericht von [@erdinSchaetzungSchweizerAckerflaeche2025, S. 6, 11] bestand 2025 in der Schweiz rund 30 % der Ackerfläche aus Kunstwiesen. Langfristig verlor das Ackerland zwischen 1985 und 2018 rund 11 %, während die Fläche der Naturwiesen und Heimweiden praktisch unverändert blieb [@zuffereyErhaltLandwirtschaftlichemKulturland2026, S. 7]. Ein grosser Teil der Wechsel zwischen Acker und Wiese, die in der Bodenbedeckung sichtbar sind, gehen damit auf die Fruchtfolge zurück und sind keine dauerhafte Änderungen der Bodennutzung ({{< acr LU >}}).
 
-In einem Projekt der {{< acr WSL >}} im Auftrag des {{< acr BAFU >}} kartierten @pazurNationalExtentMap2022 [S. 297, 304] Ackerland und Dauergrünland schweizweit aus Sentinel-2-Daten der Jahre 2017–2019. Dabei zählten sie Kunstwiesen zum Ackerland, wie es auch das {{< acr IPCC >}} vorsieht [@ipccGoodPracticeGuidance2003, S. 3.69]. Abweichungen zur {{< acr AS >}} führen sie unter anderem auf Fruchtfolgewechsel auf derselben Parzelle zurück. Wie häufig solche Wechsel sind, blieb jedoch offen, da die Karte die drei Jahre zu einem einzigen Zustand zusammenfasst. Auch die {{< acr AS >}} erfasst jeden Stichprobenpunkt nur in mehrjährigen Abständen auf einem Luftbild. Ob eine Grasfläche Kunst- oder Dauerwiese ist, entscheiden die Interpretierenden mithilfe zusätzlicher Geodaten, etwa der Fruchtfolgeflächen, und in unklaren Fällen vor Ort [BAFU -@SwitzerlandsNationalInventory, S. 344]. Wie zuverlässig diese Zuordnung ist, ist in den vorliegenden Quellen nicht untersucht.
+In einem Projekt der {{< acr WSL >}} im Auftrag des {{< acr BAFU >}} kartierten @pazurNationalExtentMap2022 [S. 297, 304] Ackerland und Dauergrünland schweizweit aus Sentinel-2-Daten der Jahre 2017–2019. Dabei zählten sie Kunstwiesen zum Ackerland, wie es auch das {{< acr IPCC >}} vorsieht [@ipccGoodPracticeGuidance2003, S. 3.69]. Abweichungen zur {{< acr AS >}} führen sie unter anderem auf Fruchtfolgewechsel auf derselben Parzelle zurück. Wie häufig solche Wechsel sind, blieb jedoch offen, da die Karte die drei Jahre zu einem einzigen Zustand zusammenfasst. Auch die {{< acr AS >}} erfasst jeden Stichprobenpunkt nur in mehrjährigen Abständen auf einem Luftbild. Ob eine Grasfläche Kunst- oder Dauerwiese ist, entscheiden die Interpretierenden mithilfe zusätzlicher Geodaten, etwa der Fruchtfolgeflächen und in unklaren Fällen vor Ort [BAFU -@SwitzerlandsNationalInventory, S. 344]. Wie zuverlässig diese Zuordnung ist, ist in den vorliegenden Quellen nicht untersucht.
 
 Für das {{< acr NIR >}} ist diese Frage relevant, da es die Flächenänderungen aus der {{< acr AS >}} übernimmt. Wechsel zwischen Cropland (CC21) und Grassland (CC31) lösen dort eine über 20 Jahre verteilte Änderung des Bodenkohlenstoffs aus [BAFU -@SwitzerlandsNationalInventory, S. 338]. Das {{< acr NIR >}} nimmt an, dass Fruchtfolgewechsel dabei keine Rolle spielen, weil die {{< acr AS >}} Kunstwiesen dem Ackerland zuordnet [BAFU -@SwitzerlandsNationalInventory, S. 406]. Wird eine Kunstwiese jedoch als Dauerwiese interpretiert, entsteht eine Umwandlung, die es nicht gegeben hat.
 
