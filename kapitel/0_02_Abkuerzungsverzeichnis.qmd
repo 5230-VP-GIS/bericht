@@ -2,4 +2,14 @@
 Wird automatisch aus abkuerzungen.yml erzeugt (alle Einträge, unbenutzte also dort löschen).
 -->
 
-{{< print-acronyms >}}
+# Abkürzungsverzeichnis {.unnumbered}
+
+```{r}
+#| echo: false
+z <- readLines("abkuerzungen.yml", encoding = "UTF-8")
+ab <- unlist(yaml::yaml.load(paste(z[z != "---"], collapse = "\n")))
+k <- paste0("\\leavevmode\\hypertarget{acronyms_", names(ab), "}{", names(ab), "}")
+x <- knitr::kable(data.frame(k, ab), format = "latex", booktabs = TRUE, escape = FALSE,
+  linesep = "", row.names = FALSE, col.names = c("Abkürzung", "Erklärung"))
+knitr::asis_output(sub("{ll}", "{@{}p{0.2\\linewidth}p{0.77\\linewidth}@{}}", x, fixed = TRUE))
+```
