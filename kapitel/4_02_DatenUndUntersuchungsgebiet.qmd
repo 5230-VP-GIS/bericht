@@ -1,7 +1,27 @@
 ## Daten und Untersuchungsgebiet {#sec-tpb-daten}
 
+```{=html}
 <!--
-Kanton Thurgau, welcher Zeitraum?
+Kanton Zürich, welcher Zeitraum?
 
 Daten: Arealstatistik, AGIS-Kulturdaten, Parzellen aus der AV
 -->
+```
+
+### Verfügbarkeit landwirtschaftlicher Nutzungsdaten {#sec-tpb-datenverfuegbarkeit}
+
+Um Wechsel zwischen Ackerland und Grünland zu untersuchen, werden Daten benötigt, welche die landwirtschaftliche Nutzung jährlich und räumlich verortet festhalten. In der Schweiz entstehen solche Daten für den Vollzug der Direktzahlungen: Die Kantone erfassen seit Jahrzehnten jährlich die Kulturen der landwirtschaftlichen Betriebe als Grundlage für die Berechnung der Beiträge.
+
+Diese Kulturdaten liefern die Kantone in reduzierter Form an das Bundesamt für Landwirtschaft (BLW), wo sie im Agrarpolitischen Informationssystem (AGIS) zusammengeführt werden. Die AGIS-Daten enthalten jedoch keine Geometrie, ein direkter räumlicher Bezug der Nutzung ist darin nicht ohne Weiteres ersichtlich. Gemeinsam mit einem Mitarbeiter des BLW wurde versucht, die Kulturdaten über eine Abfrage der Datenbank mit räumlichen Einheiten wie Liegenschaften zu verknüpfen. Dieser Versuch führte jedoch zu keinem verwertbaren Ergebnis. Eine Zuordnung der Nutzung zu den Stichprobenpunkten der Arealstatistik war mit den AGIS-Daten im Rahmen dieser Arbeit daher nicht möglich.
+
+Als Datenherren verfügen die Kantone über detailliertere Kulturdaten. Da sie die angemeldeten Kulturflächen für den Vollzug der Direktzahlungen kontrollieren müssen, ist davon auszugehen, dass diese Daten räumlich verortet vorliegen. Der Kanton Thurgau lehnte eine Herausgabe der Daten für diese Arbeit jedoch ab. Weitere Kantone konnten aus zeitlichen Gründen nicht mehr angefragt werden.
+
+Seit 2024 werden die Kulturdaten schweizweit als Kulturflächen mit Geometrie geführt. Sie beziehen sich nicht mehr auf die Grundbuchparzelle, sondern bilden die tatsächliche Ausdehnung der jeweiligen Kultur ab. Öffentlich verfügbar ist allerdings jeweils nur der aktuelle Jahresstand (Stand Oktober 2026: Jahresstand 2025), ein Archiv früherer Jahre besteht bisher nicht. Für die Analyse von Nutzungswechseln über mehrere Jahre reicht dieser Datensatz deshalb nicht aus.
+
+Einzig der Kanton Zürich publiziert die Kulturflächen als Zeitreihe. Der Datensatz *Landwirtschaftliche Kulturflächen (Archiv)* enthält die Nutzungsflächen der Betriebe ab 2017 als Polygone mit Kulturcode [@zotero-item-229]. Er bildet die Datengrundlage dieser Arbeit, weshalb sich das Untersuchungsgebiet auf den Kanton Zürich beschränkt.
+
+### Landwirtschaftliche Kulturflächen (Archiv) {#sec-tpb-kulturflaechen}
+
+Der Datensatz *Landwirtschaftliche Kulturflächen (Archiv)* (GIS-ZH Nr. 170) wird vom Amt für Landschaft und Natur (ALN) des Kantons Zürich geführt und als Open Government Data frei zur Verfügung gestellt [@zotero-item-229]. Er enthält die landwirtschaftlichen Nutzungsflächen der Zürcher Betriebe als Polygone, jeweils als Jahresendstand von 2017 bis 2025. Die Flächen beruhen auf der Selbstdeklaration der Bewirtschaftenden im Rahmen der landwirtschaftlichen Strukturdatenerhebung und dienen als Grundlage für die Direktzahlungen. Der Datensatz entspricht dem minimalen Geodatenmodell des Bundes (Geobasisdatensatz 153) und liegt im Bezugssystem LV95 mit einem Erfassungsmassstab von 1:2000 und einer Lagegenauigkeit von 2 m vor.
+
+Für diese Arbeit massgebend ist der Nutzungscode des BLW (Attribute `blw_nr` und `blw_name`), der jeder Fläche eine Kultur zuweist. Damit lassen sich Ackerland, Kunstwiese und Dauergrünland direkt unterscheiden. Da die digitale Flächenerfassung schrittweise eingeführt wurde, sind die Jahrgänge 2017 und 2018 nicht für alle Gemeinden vollständig.
