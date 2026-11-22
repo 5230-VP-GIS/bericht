@@ -1,2 +1,6 @@
 ## Fragestellung {#sec-tpb-fragestellung}
 
+FF-AG-1a: Welche typischen Fruchtfolgemuster und Nutzungsabfolgen lassen sich von 2017 bis 2025 identifizieren?
+FF-AG-1b: Wie lange bleiben temporäre Kunstwiesen durchschnittlich in einer Fruchtfolge bestehen und welche Kulturen treten davor und danach auf?
+FF-AG-1c: Mit welcher Genauigkeit lässt sich die landwirtschaftliche Nutzung anhand beobachteter Fruchtfolgemuster rückwärts rekonstruieren?
+FF-AG-2: In welchem Ausmass stimmen die für das Jahr 2016 rekonstruierten landwirtschaftlichen Nutzungskategorien mit den Klassifikationen der Arealstatistik 2013–2018 überein?
