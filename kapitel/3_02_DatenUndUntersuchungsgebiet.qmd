@@ -1,1 +1,28 @@
-## Daten und Untersuchungsgebiet {#sec-tpa-daten}
+## Daten und Untersuchungsgebiet {#sec-revision-daten}
+
+Der Vergleich ist nur dort möglich, wo die {{< acr AS >}} sowohl vor als auch nach der Revision vorliegt. Darum beschränkt sich die Untersuchung auf sechs Kantone in der Nordwestschweiz und in der Zentralschweiz.
+
+### Untersuchungsgebiet und Perioden {#sec-revision-gebiet}
+
+Das Untersuchungsgebiet umfasst die Kantone Aargau, Basel-Landschaft, Basel-Stadt, Jura, Luzern und Solothurn mit 510'051 Punkten (@fig-revision-gebiet). Luzern (29 %) und Aargau (28 %) stellen mehr als die Hälfte der Punkte, Basel-Stadt nur 0.7 %. Gut 60 % der Punkte liegen unter 600 m, nur 3.5 % über 1200 m, und gut ein Drittel liegt in flachem Gelände (0–5°). Die vollständige Verteilung zeigt @tbl-anhang-gebiet im Anhang.
+
+![Untersuchungsgebiet: sechs Kantone mit Arealstatistik vor und nach der Revision](bilder/Revision/untersuchungsgebiet.png){#fig-revision-gebiet width="12cm"}
+
+Ausgewertet werden die drei Perioden zwischen den vier abgeschlossenen Erhebungen. Sie werden nach dem Endjahr der Erhebung benannt: AS85 → AS97 (1979/85 → 1992/97), AS97 → AS09 und AS09 → AS18. Die fünfte Erhebung (2020/25) fehlt in der Fassung vor der Revision und kann nicht verglichen werden. In der Erhebung 2013/18 wurde das Gebiet je nach Kanton 2014 bis 2016 beflogen.
+
+### Datengrundlagen {#sec-revision-datengrundlagen}
+
+@tbl-revision-daten zeigt die verwendeten Datensätze und ihren Zweck. Die laufende Revision ist die vierte rückwirkende Korrektur der Zeitreihe (@sec-revision) und wird in den Abbildungen als «Revision 4» bezeichnet.
+
+| Datensatz | Quelle | Verwendung |
+|------------------------|------------------------------|------------------------------------|
+| AS vor / nach Revision | [BFS -@bundesamtfuerstatistikbfsArealstatistikSchweizZeitreihe2026; -@zotero-item-268] | Nutzung und Bedeckung pro Punkt |
+| CC-Zuordnung | [BAFU -@SwitzerlandsNationalInventory, Tab. 6-5] | Nutzung × Bedeckung → 17 CC |
+| Kohlenstoffvorräte | [BAFU -@SwitzerlandsNationalInventory, Tab. 6-4] | t C/ha pro CC, Höhenzone, LFI-Region |
+| Kantonsgrenzen | [swisstopo -@zotero-item-269] | Gebiet, Kanton pro Punkt |
+| Höhenmodell DHM25 | [swisstopo -@zotero-item-270] | Höhe, Höhenzone, Neigung |
+| LFI-Regionen | [WSL -@zotero-item-271] | Waldvorrat nach Region |
+| Bauzonen (harmonisiert) | [ARE -@zotero-item-272] | in / ausserhalb Bauzone |
+
+: Verwendete Datensätze {#tbl-revision-daten tbl-colwidths="[30,25,45]"}
+
