@@ -11,9 +11,9 @@ Die folgenden Abschnitte beschreiben die {{< acr AS >}} und ihre Revision, deren
 
 {{< include kapitel/2_01_ArealstatistikDerSchweiz.qmd >}}
 
-{{< include kapitel/2_02_RevisionDerArealstatistik.qmd >}}
-
 {{< include kapitel/2_03_LandnutzungImTreibhausgasinventar.qmd >}}
+
+{{< include kapitel/2_02_RevisionDerArealstatistik.qmd >}}
 
 {{< include kapitel/2_04_LandwirtschaftlicheNutzungsdatenUndFruchtfolge.qmd >}}
 
