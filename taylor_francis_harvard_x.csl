@@ -310,6 +310,17 @@
       </group>
       <text macro="locators"/>
       <text macro="access" prefix=". "/>
+      <choose>
+        <if type="webpage">
+          <text value=""/>
+        </if>
+        <else-if variable="URL">
+          <group delimiter=" " prefix=". ">
+            <text term="available at" text-case="capitalize-first" suffix=":"/>
+            <text variable="URL"/>
+          </group>
+        </else-if>
+      </choose>
     </layout>
   </bibliography>
 </style>

@@ -1,5 +1,61 @@
 # Hilfsmittelverzeichnis {#sec-hilfsmittel .unnumbered}
-
+```{=html}
 <!--
 Verwendete Software mit Version und KI-Tools angeben
 -->
+```
+
++--------------------------+----------------------------------------------------------+------------------------------+------------------+
+| KI und Version           | Einsatzform                                              | Betroffene Teile der Arbeit  | Datum            |
++==========================+==========================================================+==============================+==================+
+| Claude Opus 5.5          | Dialogpartner bei der Konzepterstellung: Eingrenzung der | Konzept                      | Oktober 2026     |
+| (Anthropic), ChatGPT 6   | Fragestellung, Aufgabenteilung und Zeitplan,             |                              |                  |
+| (OpenAI)                 | Formulierungsvorschläge, Entwürfe für Flussdiagramm und  |                              |                  |
+|                          | Mockups. Von Autoren/Autorinnen überarbeitet.            |                              |                  |
++--------------------------+----------------------------------------------------------+------------------------------+------------------+
+| Claude Opus 5.5          | Unterstützung bei der Literaturrecherche (Hinweise auf   | Grundlagen,                  | Oktober–November |
+| (Anthropic), ChatGPT 6   | Dokumente von BFS, BAFU/NIR und IPCC) und beim Zitieren  | Literaturverzeichnis         | 2026             |
+| (OpenAI)                 | mit Zotero und Quarto. Quellen von Autoren/Autorinnen    |                              |                  |
+|                          | selbst gelesen und geprüft.                              |                              |                  |
++--------------------------+----------------------------------------------------------+------------------------------+------------------+
+| Claude Opus 5.5          | Unterstützung beim Erstellen der Nachschlagetabelle der  | Lookup-Tabelle, Notebook     | Oktober 2026     |
+| (Anthropic)              | Kohlenstoffvorräte (NIR Tab. 6-4). Werte von der Autorin | 04b_kohlenstoff_lookup       |                  |
+|                          | mit der Originaltabelle abgeglichen.                     |                              |                  |
++--------------------------+----------------------------------------------------------+------------------------------+------------------+
+| Claude Opus 5.5          | Erstellung, Erklärung und Fehlersuche von R-Code für     | Analyse-Notebooks            | Oktober–November |
+| (Anthropic), ChatGPT 6   | Datenaufbereitung, Auswertung und Grafiken. Code von     |                              | 2026             |
+| (OpenAI)                 | Autoren/Autorinnen ausgeführt, geprüft und angepasst.    |                              |                  |
++--------------------------+----------------------------------------------------------+------------------------------+------------------+
+| Claude Opus 5.5          | Dialogpartner zum Verständnis von Begriffen, Methoden    | Ganze Arbeit                 | Oktober–November |
+| (Anthropic), ChatGPT 6   | und Ergebnissen. Interpretation von Autoren/Autorinnen   |                              | 2026             |
+| (OpenAI)                 | selbst vorgenommen.                                      |                              |                  |
++--------------------------+----------------------------------------------------------+------------------------------+------------------+
+| Claude Opus 5.5          | Formulierungsvorschläge, Kürzung und sprachliche         | Konzept, Bericht             | Oktober–November |
+| (Anthropic), ChatGPT 6   | Überarbeitung von Texten. Von Autoren/Autorinnen         |                              | 2026             |
+| (OpenAI)                 | überarbeitet.                                            |                              |                  |
++--------------------------+----------------------------------------------------------+------------------------------+------------------+
+
+: KI-Hilfsmittel {#tbl-ki tbl-colwidths="[20,46,20,14]"}
+
+| Software / R-Paket | Version | Einsatzform | Betroffene Teile |
+|---|---|---|---|
+| R | 4.5.2 | Datenaufbereitung, Analyse, Grafiken | Analysen |
+| RStudio | 2026.10.0 | Entwicklungsumgebung | Analysen, Bericht |
+| Quarto | 1.10.19 | Dokumente erstellen | Analysen, Bericht |
+| Zotero | 10.0.8 | Literaturverwaltung | Literaturverzeichnis |
+| sf | 1.1.3 | Vektordaten | Analysen |
+| terra | 1.9.50 | Rasterdaten (Höhenmodell) | Analysen |
+| dplyr | 1.2.1 | Datenaufbereitung | Analysen |
+| tidyr | 1.3.2 | Datenaufbereitung | Analysen |
+| knitr | 1.52 | Tabellen | Analysen, Bericht |
+| here | 1.0.2 | Dateipfade | Analysen, Bericht |
+| ggplot2 | 4.0.3 | Grafiken und Karten | Abbildungen |
+| patchwork | 1.3.2 | Grafiken kombinieren | Abbildungen |
+| scales | 1.4.0 | Achsen und Farbskalen | Abbildungen |
+| RColorBrewer | 1.1.3 | Farbpaletten | Abbildungen |
+| circlize | 0.4.18 | Sehnendiagramm | Titelbild |
+| leaflet | 2.2.3 | Interaktive Karte | Datenerkundung |
+
+: Software und R-Pakete, verwendet von Oktober bis November 2026 {#tbl-software tbl-colwidths="[22,14,38,26]"}
+
+<!-- Pakete bisher nur aus Teilprojekt A; Teilprojekt B bitte ergänzen -->

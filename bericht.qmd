@@ -1,6 +1,9 @@
 ---
-title: "Bericht"
-subtitle: "5230 - Geoinformation und Raumanalyse II"
+title: |
+  Einflüsse von Revision und\
+  Agrarnutzungswechseln auf die\
+  CO~2~-Bilanz der Schweiz
+subtitle: "Die Arealstatistik als Datengrundlage des Treibhausgasinventars"
 author:
   - Aurelia Weickgenannt
   - Melanie Schiefermüller

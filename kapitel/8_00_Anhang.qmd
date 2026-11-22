@@ -6,3 +6,81 @@
 - Link Repository, Hinweise zur Reproduzierbarkeit
 - wer hat welches Kapitel geschrieben
 -->
+
+Der Anhang enthält ergänzende Tabellen und Abbildungen, auf die im Text verwiesen wird.
+
+## Teilprojekt A: Effekt der Revision {#sec-anhang-revision .unnumbered}
+
+<!--
+ACHTUNG: Bilder und Tabellen aktualisieren sich NICHT automatisch!
+Bilder von Hand aus Analyse-Repo kopieren,
+Tabellen (CSV) von Hand aus Analyse-Repo kopieren.
+-->
+
+Die folgenden Tabellen und Abbildungen ergänzen @sec-revision-effekt.
+
+### Punkte im Untersuchungsgebiet {#sec-anhang-gebiet .unnumbered}
+
+@tbl-anhang-gebiet zeigt, wie sich die Punkte auf Kantone, Höhenzonen, Hangneigungsklassen und Bauzone verteilen.
+
+```{r}
+#| echo: false
+#| label: tbl-anhang-gebiet
+#| tbl-cap: "Punkte im Untersuchungsgebiet nach Lagemerkmal (total 510'051 Punkte)"
+
+# Tabelle aus 03_raum (output/tables), Kopie in tabellen/Revision
+gebiet <- read.csv("tabellen/Revision/untersuchungsgebiet.csv", fileEncoding = "UTF-8")
+gebiet$n <- format(gebiet$n, big.mark = "'", trim = TRUE)   # Tausender mit Apostroph
+knitr::kable(gebiet, digits = 1, align = "llrr",
+             col.names = c("Merkmal", "Gruppe", "Punkte", "Anteil [%]"))
+```
+
+### Geänderte Übergänge nach Kanton und Flugjahr {#sec-anhang-kantone .unnumbered}
+
+@tbl-anhang-kanton zeigt den Anteil geänderter Übergänge pro Kanton und Periode, @tbl-anhang-flugjahr für AS09 → AS18 zusätzlich nach Flugjahr.
+
+```{r}
+#| echo: false
+#| label: tbl-anhang-kanton
+#| tbl-cap: "Anteil geänderter Übergänge [% der Wechsel] pro Kanton und Periode"
+
+kanton <- read.csv("tabellen/Revision/kanton_periode.csv", fileEncoding = "UTF-8")
+knitr::kable(kanton, digits = 1)
+```
+
+```{r}
+#| echo: false
+#| label: tbl-anhang-flugjahr
+#| tbl-cap: "Anteil geänderter Übergänge [% der Wechsel] in AS09 → AS18 nach Kanton und Flugjahr; – = Kanton in diesem Jahr nicht beflogen"
+
+options(knitr.kable.NA = "–")   # leere Felder als Strich anzeigen
+flugjahr <- read.csv("tabellen/Revision/kanton_flugjahr.csv", fileEncoding = "UTF-8",
+                     check.names = FALSE)   # Spaltennamen 2014, 2015, 2016 so lassen
+knitr::kable(flugjahr, digits = 1)
+```
+
+### Exploration {#sec-anhang-exploration .unnumbered}
+
+Die Abbildungen zeigen die Flugjahre pro Erhebung und den Anteil erstmals korrigierter Punkte, wie in @sec-revision-methode-ausmass beschrieben.
+
+![Flugjahr pro Punkt in den fünf Erhebungen (Fassung nach der Revision)](bilder/Revision/exploration_flugjahre.png){#fig-anhang-flugjahre width="16cm"}
+
+![Anteil erstmals korrigierter Punkte (72 Grundkategorien) pro Sechseck und Erhebung](bilder/Revision/exploration_hex_erstmals.png){#fig-anhang-hex-erstmals width="15cm"}
+
+### Übergangsmatrizen der Nomenklaturstufen {#sec-anhang-matrizen .unnumbered}
+
+Die Abbildungen zeigen die Übergangsmatrizen vor und nach der Revision sowie deren Differenz für die Stufen der Standardnomenklatur.
+
+![Übergangsmatrizen, 72 Grundkategorien](bilder/Revision/matrizen_72_klassen.png){#fig-anhang-matrizen-72 width="16cm"}
+
+![Übergangsmatrizen, 27 Klassen](bilder/Revision/matrizen_27_klassen.png){#fig-anhang-matrizen-27 width="16cm"}
+
+![Übergangsmatrizen, 17 Klassen](bilder/Revision/matrizen_17_klassen.png){#fig-anhang-matrizen-17 width="16cm"}
+
+![Übergangsmatrizen, 4 Hauptbereiche](bilder/Revision/matrizen_4_klassen.png){#fig-anhang-matrizen-4 width="16cm"}
+
+### CO~2~-Wirkung der Übergänge {#sec-anhang-co2 .unnumbered}
+
+@fig-anhang-co2-matrizen zeigt die CO~2~-Wirkung jedes CC-Übergangs vor und nach der Revision sowie deren Differenz.
+
+![CO~2~-Wirkung der Übergänge zwischen den CC in kt CO~2~ (+ = Emission), vor und nach der Revision sowie Differenz](bilder/Revision/co2_uebergaenge_cc_17_klassen.png){#fig-anhang-co2-matrizen width="16cm"}
