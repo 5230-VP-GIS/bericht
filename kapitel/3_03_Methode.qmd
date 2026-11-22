@@ -1,1 +1,84 @@
-## Methode {#sec-tpa-methode}
+## Methode {#sec-revision-methode}
+
+Zuerst werden beide Fassungen aufbereitet und jedem Punkt {{< acr CC >}} und Lagemerkmale zugewiesen. Darauf bauen die Auswertungen zum Ausmass (FF-RE-1a), zu den räumlichen Mustern (FF-RE-1b) und zur CO~2~-Bilanz (FF-RE-1c) auf. Zum Schluss werden die Ergebnisse mit Angaben des {{< acr BFS >}} und des {{< acr NIR >}} plausibilisiert. Alle Auswertungen erfolgen in R, die Nummern in @fig-revision-fluss entsprechen den Notebooks im Repository.
+
+In der Methode, den Resultaten und der Diskussion gelten folgende Begriffe:
+
+- **Periode:** Zeitraum zwischen zwei aufeinanderfolgenden Erhebungen, z. B. AS09 → AS18.
+- **Übergang:** Paar aus Anfangs- und End-{{< acr CC >}} eines Punkts in einer Periode. Sind beide verschieden, liegt ein **Wechsel** vor.
+- **Korrigierter Punkt:** Punkt, dessen Klasse in einer Erhebung vor und nach der Revision verschieden ist.
+- **Geänderter Übergang:** Übergang, der vor und nach der Revision verschieden ist. Bezugsgrösse sind die Punkte mit Wechsel in mindestens einer Fassung, weil nur sie als Flächenänderung ins Inventar eingehen.
+
+![Ablauf der Auswertung: Daten (links), Schritte mit Nummer des Notebooks (Mitte) und Unterfragen (rechts).](bilder/Revision/flussdiagramm_revision.png){#fig-revision-fluss width="16cm"}
+
+### Aufbereitung {#sec-revision-methode-aufbereitung}
+
+Die beiden Fassungen werden über die Punktnummer verbunden, sodass pro Punkt beide Einstufungen aller Erhebungen nebeneinander stehen. Jedem Punkt wird pro Erhebung und Fassung eine der 17 {{< acr CC >}} zugewiesen, indem die Kombination aus Bodennutzung und Bodenbedeckung in Tab. 6-5 des {{< acr NIR >}} nachgeschlagen wird [BAFU -@SwitzerlandsNationalInventory, S. 345]. Danach erhält jeder Punkt fünf Lagemerkmale:
+
+- **Kanton:** Verschnitt der Koordinate mit den Kantonsflächen.
+- **LFI-Region:** Produktionsregion des Landesforstinventars (Jura, Mittelland, Voralpen, Alpen, Alpensüdseite). 
+- **Höhenzone:** Höhe aus dem {{< acr DHM25 >}}, eingeteilt wie im {{< acr NIR >}} in Z1 (bis 600 m), Z2 (601–1200 m) und Z3 (über 1200 m) [BAFU -@SwitzerlandsNationalInventory, Tab. 6-4].
+- **Hangneigung:** in Grad aus dem {{< acr DHM25 >}} berechnet und in fünf Klassen eingeteilt (0–5°, 5–10°, 10–20°, 20–30°, ≥ 30°).
+- **Bauzone:** in oder ausserhalb einer Fläche der Bauzonen.
+
+Höhenzone und LFI-Region dienen nur der Zuordnung der Kohlenstoffvorräte. Für den räumlichen Vergleich ersetzt die Hangneigung die im Konzept vorgesehene Höhenzone, weil Z3 nur 3.5 % der Punkte umfasst und die Neigung das Gelände feiner unterscheidet. Die Bauzone ersetzt die Unterscheidung «Siedlung vs. offenes Land»: Diese würde aus der {{< acr AS >}} selbst abgeleitet und durch die Revision mitverändert, die Bauzone ist davon unabhängig. Die landwirtschaftlichen Zonen des {{< acr BLW >}} wurden ebenfalls zugeordnet, aber nicht weiter verwendet, weil sie neben Hangneigung und Höhe keine zusätzliche Aussage brachten.
+
+### Ausmass der Revision {#sec-revision-methode-ausmass}
+
+Das Ausmass der Revision (FF-RE-1a) wird auf zwei Ebenen bestimmt: zuerst für die einzelnen Punkte, dann für die Übergänge, die ins Inventar einfliessen.
+
+**Korrigierte Punkte:** In einer ersten Exploration wird für jede Erhebung gezählt, wie viele Punkte korrigiert wurden, getrennt nach den Stufen der {{< acr NOAS04 >}} (72 Grundkategorien, 27 und 17 Klassen). Der Vergleich der Stufen zeigt, wie viele Korrekturen innerhalb einer gröberen Klasse bleiben und bei der Zusammenfassung verschwinden. Die 72 Grundkategorien erlauben zudem den Vergleich mit den Angaben des {{< acr BFS >}} (@sec-revision-methode-plausibilisierung). Weil frühere Erhebungen rückwirkend korrigiert werden (@sec-revision), kann derselbe Punkt in mehreren Erhebungen abweichen. Darum wird zusätzlich die Erhebung bestimmt, in der ein Punkt zum ersten Mal abweicht, sodass jeder Punkt nur einmal zählt (@fig-revision-punkte). Der Anteil erstmals korrigierter Punkte wird als Sechseckkarte dargestellt (rund 40 Zellen über die Gebietsbreite, mindestens 10 Punkte pro Zelle, @fig-anhang-hex-erstmals im Anhang). Diese Karte diente als Entwurf für die räumliche Auswertung (@sec-revision-methode-raum). Die Flugjahre pro Erhebung zeigen, wann welcher Teil des Gebiets beflogen wurde (@fig-anhang-flugjahre im Anhang), und sind die Grundlage für den Vergleich nach Flugjahr.
+
+**Übergangsmatrizen:** Für jede Periode und jede Fassung wird eine Übergangsmatrix erstellt. Eine Achse steht für die Klasse am Anfang, die andere für die Klasse am Ende der Periode, jede Zelle enthält die Anzahl Punkte mit diesem Übergang. Auf der Diagonale liegen die Punkte ohne Wechsel. Die Differenzmatrix (revidiert − original) zeigt, welche Übergänge durch die Revision häufiger (positiv) oder seltener (negativ) werden. Die Matrizen werden für die 17 {{< acr CC >}} berechnet (@fig-revision-matrizen-cc) und zum Vergleich für die vier Stufen der {{< acr NOAS04 >}} (72, 27 und 17 Klassen sowie 4 Hauptbereiche, siehe [Anhang](#sec-anhang-matrizen)). Alle Matrizen einer Stufe erhalten dieselben Achsen mit allen Klassen, die in einer der beiden Fassungen vorkommen, bei den {{< acr CC >}} alle 17 Klassen aus Tab. 6-5. So sind beide Fassungen und alle Perioden direkt vergleichbar. Die Periode AS18 → AS25 liegt nur in der revidierten Fassung vor und wird ohne Differenz gezeigt.
+
+**Kennzahlen pro Periode:** Aus den {{< acr CC >}}-Übergängen werden pro Periode der Anteil korrigierter Punkte im Anfangs- und im Endjahr sowie der Anteil geänderter Übergänge berechnet. Zudem wird jeder geänderte Übergang über alle Perioden zusammen einer von drei Arten zugeordnet: neu (Wechsel nur nach der Revision), entfernt (Wechsel nur vor der Revision) oder andere Klasse (Wechsel in beiden Fassungen, aber mit anderer Anfangs- oder End-{{< acr CC >}}). Die Anteile pro Periode werden in einer Tabelle zusammengefasst (@tbl-revision-perioden).
+
+
+### Räumliche Muster {#sec-revision-methode-raum}
+
+Die räumliche Auswertung (FF-RE-1b) prüft, ob Korrekturen und geänderte Übergänge von der Lage abhängen. Sie verwendet zwei Masse, weil eine Korrektur nicht immer einen Übergang ändert. Wird eine {{< acr CC >}} in allen Erhebungen gleich korrigiert, bleibt der Übergang gleich.
+
+- **CC korrigiert:** Anteil der Punkte, deren {{< acr CC >}} in mindestens einer Erhebung korrigiert wurde, bezogen auf alle Punkte. Ein Punkt zählt nur einmal, auch wenn er in mehreren Erhebungen korrigiert wurde.
+- **Übergang geändert:** Anteil der geänderten Übergänge an allen Punkten mit Wechsel (@sec-revision-methode-ausmass).
+
+**Vergleich nach Gruppen:** Beide Anteile werden über alle Perioden pro Hangneigungsklasse und Bauzone berechnet und mit dem Durchschnitt des Gebiets verglichen (@fig-revision-gruppen). Weil die Anteile auf die Grösse der Gruppe bezogen sind, lassen sich kleine und grosse Gruppen direkt vergleichen. Pro Kanton werden die geänderten Übergänge zusätzlich nach Periode berechnet, für AS09 → AS18 auch nach Flugjahr. So lässt sich prüfen, ob Unterschiede zwischen den Kantonen vom Zeitpunkt der Befliegung abhängen. Beim Flugjahr werden nur Gruppen mit mindestens 200 Wechseln berücksichtigt. Die Werte pro Kanton und Periode stehen in @tbl-anhang-kanton, die nach Flugjahr in @tbl-anhang-flugjahr im Anhang.
+
+**Karte:** Für die Karte wird das Gebiet in Sechsecke von 5 km eingeteilt, die je rund 2'000 Punkte enthalten. Gezeigt werden die 2018 korrigierten {{< acr CC >}} und die geänderten Übergänge der Periode AS09 → AS18 (@fig-revision-karte). Diese Periode ist am stärksten von der Revision betroffen und enthält mit rund 150 Wechseln pro Sechseck genug Fälle für einen verlässlichen Anteil. Sechsecke mit weniger als 50 Punkten bzw. Wechseln werden nicht eingefärbt.
+
+**Art der Korrektur:** Welche Korrekturen je nach Gelände typisch sind, zeigt ein Mosaikplot der 2018 korrigierten Punkte (@fig-revision-neigung). Die Korrekturen werden nach Hauptkategorie vor und nach der Revision zusammengefasst. Die vier häufigsten Arten werden einzeln gezeigt (Acker ↔ Grünland, Siedlung → Siedlung, Grünland → Grünland, Wald ↔ Grünland), die übrigen als eigene Gruppe. Bei den Doppelpfeilen sind beide Richtungen zusammengefasst. Die Säulenbreite entspricht der Anzahl Korrekturen pro Neigungsklasse, die Feldhöhe dem Anteil der Korrekturart innerhalb der Klasse. Unter jeder Säule steht der Anteil korrigierter Punkte der Klasse, weil steiles Gelände im Gebiet selten ist. Die Klassen ab 20° werden zusammengefasst.
+
+### CO~2~-Bilanz {#sec-revision-methode-kohlenstoff}
+
+Für die CO~2~-Bilanz (FF-RE-1c) wird jedem Wechsel eine Vorratsänderung zugeordnet, einmal vor und einmal nach der Revision. Tab. 6-4 des {{< acr NIR >}} enthält Kohlenstoffvorräte pro Zustand, nicht pro Übergang.
+
+**Vorräte:** Die Vorräte umfassen Biomasse, Totholz, Streu und Mineralboden [BAFU -@SwitzerlandsNationalInventory, Tab. 6-4]. Organische Böden (0.79 % der Fläche) werden nicht berücksichtigt. Wald ist nach LFI-Region und Höhenzone aufgeteilt, Ackerland und Grünland nach Höhenzone, die übrigen {{< acr CC >}} haben einen Wert. Weil sich die Vorräte von Wald, Ackerland und Dauergrünland über die Jahre ändern, gelten pro Periode die Werte des Endjahres. <!-- TODO Tab. 6-16, 6-17, 6-23, 6-26, 6-27 mit Seiten zitieren -->
+
+**Berechnung pro Wechsel:** Die Änderung eines Wechsels ergibt sich wie im Inventar aus der Differenz der Vorräte [BAFU -@SwitzerlandsNationalInventory, S. 333]:
+
+$$\Delta C = C_{\text{neue CC}} - C_{\text{alte CC}}$$
+
+Ein Punkt steht für eine Hektare, die Vorräte in t C/ha gelten darum direkt pro Punkt. Punkte ohne Wechsel tragen nichts bei. Wie im Inventar wird die Vorratsänderung in CO~2~ umgerechnet, wobei eine Abnahme des Vorrats als Emission und eine Zunahme als Senke gilt (@sec-treibhausgasinventar):
+
+$$\text{CO}_2 = -\Delta C \cdot \frac{44}{12}$$
+
+Positive Werte bedeuten damit eine Emission, negative eine Senke. Der Faktor 44/12 ist das Verhältnis der Molmassen von CO~2~ und Kohlenstoff und verändert die relativen Ergebnisse nicht.
+
+**Kennzahlen:** Pro Periode und Fassung werden zwei Summen gebildet:
+
+- **Netto:** Summe aller CO~2~-Werte, also die Bilanz, in der sich Emissionen und Senken teilweise aufheben.
+- **Brutto:** Summe der Beträge, also wie viel CO~2~ insgesamt bewegt wird.
+
+Die Wirkung der Revision wird als Änderung der Netto-Bilanz (revidiert − original) in Prozent des bewegten CO~2~ (brutto, original) angegeben, zusätzlich die Änderung des bewegten CO~2~ selbst.
+
+**Darstellung:** Mit derselben Bezugsgrösse wird die Änderung pro Übergangsart gezeigt, also pro Paar aus Hauptkategorie vor und nach dem Wechsel (@fig-revision-co2-art). Dargestellt sind die acht Übergangsarten mit der grössten Änderung. Ergänzend wird das CO~2~ pro einzelnem {{< acr CC >}}-Übergang in Matrizen zusammengefasst, aufgebaut wie die Übergangsmatrizen (@fig-anhang-co2-matrizen im Anhang). Sie zeigen, welche Übergänge sich durch die Revision gegenseitig ausgleichen.
+
+**Vereinfachungen:** Die Berechnung ist gegenüber dem Inventar vereinfacht. Die Verteilung der Wechsel auf die Jahre zwischen zwei Erhebungen und die Anpassung des Bodens über 20 Jahre (@sec-treibhausgasinventar) werden nicht nachgebildet.
+
+### Plausibilisierung {#sec-revision-methode-plausibilisierung}
+
+Die Ergebnisse werden mit zwei unabhängigen Quellen verglichen. Weil das Gebiet nur sechs Kantone umfasst, wird keine genaue Übereinstimmung erwartet, aber dieselbe Grössenordnung und Richtung.
+
+- **Korrigierte Punkte:** Der Anteil korrigierter Punkte pro Erhebung (72 Grundkategorien) wird mit den Angaben des {{< acr BFS >}} für alle bisher revidierten Kantone verglichen [BFS -@zotero-item-196, Tab. 1].
+- **Flächen pro CC:** Der Anteil jeder {{< acr CC >}} im Jahr 2018 und ihre relative Veränderung seit 1985 werden mit den Flächen der ganzen Schweiz im {{< acr NIR >}} verglichen [BAFU -@SwitzerlandsNationalInventory, Tab. 6-7]. Weil die Tabelle des {{< acr NIR >}} erst 1990 beginnt, wird dort die Veränderung 1990–2018 verwendet.
+
+Die Ergebnisse der Plausibilisierung werden in der Diskussion aufgegriffen (@sec-revision-diskussion).

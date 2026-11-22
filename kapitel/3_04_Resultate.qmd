@@ -10,14 +10,24 @@ die PNG von Hand aus Revision/output/figures nach bilder/Revision kopieren.
 
 ### Ausmass der Änderungen {#sec-revision-res-ausmass}
 
-@fig-revision-punkte zeigt, wie viele Punkte pro Erhebung korrigiert wurden, einmal pro Erhebung gezählt und einmal nur in der Erhebung, in der ein Punkt zum ersten Mal abweicht. @fig-revision-matrizen-cc zeigt die Übergangsmatrizen der {{< acr CC >}} vor und nach der Revision sowie deren Differenz für alle Perioden. Die Matrizen der Stufen der {{< acr NOAS04 >}} stehen im [Anhang](#sec-anhang-matrizen).
+@fig-revision-punkte zeigt, wie viele Punkte pro Erhebung korrigiert wurden, einmal pro Erhebung gezählt und einmal nur in der Erhebung, in der ein Punkt zum ersten Mal abweicht. @fig-revision-matrizen-cc zeigt die Übergangsmatrizen der {{< acr CC >}} vor und nach der Revision sowie deren Differenz für alle Perioden. Die Matrizen der Stufen der {{< acr NOAS04 >}} stehen im [Anhang](#sec-anhang-matrizen). @tbl-revision-perioden fasst die Kennzahlen pro Periode zusammen.
+
+<!-- Werte aus der Tabelle «Übersicht pro Periode» in 03_raum -->
+
+| Periode | Wechsel vorher | Wechsel nachher | CC Anfangsjahr korrigiert [% Punkte] | CC Endjahr korrigiert [% Punkte] | Übergang geändert [% Wechsel] |
+|---|--:|--:|--:|--:|--:|
+| AS85 → AS97 | 29313 | 29845 | 1.2 | 1.5 | 5.0 |
+| AS97 → AS09 | 29580 | 31409 | 1.5 | 2.2 | 11.1 |
+| AS09 → AS18 | 31637 | 34206 | 2.2 | 3.3 | 16.0 |
+
+: Kennzahlen pro Periode: Wechsel vor und nach der Revision, Anteil korrigierter CC im Anfangs- und Endjahr und Anteil geänderter Übergänge an den Punkten mit Wechsel {#tbl-revision-perioden}
 
 ***Entwurf: Stichworte noch in Fliesstext umwandeln und Zahlen prüfen***
 
 - Korrigierte Punkte (@fig-revision-punkte): am meisten in 2013/18, am wenigsten in 1979/85; feinere Stufe (72) = mehr Korrekturen als 17 Klassen
 - CC korrigiert im Endjahr: 1.5 % (AS85 → AS97) bis 3.3 % (AS09 → AS18) der Punkte
 - Übergänge mit Wechsel geändert: 5.0 % → 11.1 % → 16.0 % (AS09 → AS18 = jeder sechste)
-- Art der Änderung: rund zwei Drittel neue Wechsel, ein Fünftel entfernt, Rest andere Klasse → Revision erhöht die Flächenänderungen
+- Art der Änderung (über alle Perioden): 65 % neue Wechsel, 19 % entfernt, 16 % andere Klasse → Revision erhöht die Flächenänderungen
 - Matrizen (@fig-revision-matrizen-cc): grösste Differenzen bei Acker (21) ↔ Grünland (31) und innerhalb Siedlung (5x); in Abbildung prüfen
 - Hypothese «vor allem jüngste Periode» bestätigt
 
