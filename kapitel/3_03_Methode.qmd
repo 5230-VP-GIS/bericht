@@ -9,7 +9,7 @@ In der Methode, den Resultaten und der Diskussion gelten folgende Begriffe:
 - **Korrigierter Punkt:** Punkt, dessen Klasse in einer Erhebung vor und nach der Revision verschieden ist.
 - **Geänderter Übergang:** Übergang, der vor und nach der Revision verschieden ist. Bezugsgrösse sind die Punkte mit Wechsel in mindestens einer Fassung, weil nur sie als Flächenänderung ins Inventar eingehen.
 
-![Ablauf der Auswertung: Daten (links), Schritte mit Nummer des Notebooks (Mitte) und Unterfragen (rechts).](bilder/Revision/flussdiagramm_revision.png){#fig-revision-fluss width="16cm"}
+![Ablauf der Auswertung: Daten (links), Schritte mit Nummer des Notebooks (Mitte) und Unterfragen (rechts).](kapitel/images/Revision/flussdiagramm_revision.png){#fig-revision-fluss width="16cm"}
 
 ### Aufbereitung {#sec-revision-methode-aufbereitung}
 

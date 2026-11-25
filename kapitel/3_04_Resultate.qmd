@@ -5,7 +5,7 @@ Die Resultate folgen den drei Unterfragen aus @sec-revision-fragestellung: zuers
 <!--
 ACHTUNG: Bilder aktualisieren sich NICHT automatisch!
 Nach dem Ausführen von 00_datenexploration, 02_matrizen, 03_raum und 04_kohlenstoff
-die PNG von Hand aus Revision/output/figures nach bilder/Revision kopieren.
+die PNG von Hand aus Revision/output/figures nach kapitel/images/Revision kopieren.
 -->
 
 ### Ausmass der Änderungen {#sec-revision-res-ausmass}
@@ -31,9 +31,9 @@ die PNG von Hand aus Revision/output/figures nach bilder/Revision kopieren.
 - Matrizen (@fig-revision-matrizen-cc): grösste Differenzen bei Acker (21) ↔ Grünland (31) und innerhalb Siedlung (5x); in Abbildung prüfen
 - Hypothese «vor allem jüngste Periode» bestätigt
 
-![Revidierte Punkte pro Erhebung und Stufe der NOAS04: oben alle Abweichungen, unten nur die Erhebung, in der ein Punkt zum ersten Mal abweicht](bilder/Revision/exploration_revidierte_punkte.png){#fig-revision-punkte width="15cm"}
+![Revidierte Punkte pro Erhebung und Stufe der NOAS04: oben alle Abweichungen, unten nur die Erhebung, in der ein Punkt zum ersten Mal abweicht](kapitel/images/Revision/exploration_revidierte_punkte.png){#fig-revision-punkte width="15cm"}
 
-![Übergangsmatrizen der CC vor und nach der Revision sowie Differenz (revidiert − unrevidiert), Anzahl Punkte pro Übergang](bilder/Revision/matrizen_cc_17_klassen.png){#fig-revision-matrizen-cc width="16cm"}
+![Übergangsmatrizen der CC vor und nach der Revision sowie Differenz (revidiert − unrevidiert), Anzahl Punkte pro Übergang](kapitel/images/Revision/matrizen_cc_17_klassen.png){#fig-revision-matrizen-cc width="16cm"}
 
 ### Räumliche Verteilung {#sec-revision-res-raum}
 
@@ -44,15 +44,15 @@ die PNG von Hand aus Revision/output/figures nach bilder/Revision kopieren.
 - Hangneigung (@fig-revision-gruppen): flach (0–10°) 4.1 % korrigiert, ab 20° nur 1.2–1.3 %; geänderte Übergänge aber überall ähnlich (8.7–11.6 %)
 - Bauzone: doppelt so viele Korrekturen (6 % vs. 2.9 %), aber weniger geänderte Übergänge (7.9 % vs. 12.2 %), weil rund 80 % «Siedlung → Siedlung»
 - Kantone: Korrekturen BS, BL, LU eher hoch, AG, JU eher tief; Übergänge alle 12–13 %, nur AG 8 %; nicht durch Flugjahr erklärbar (@tbl-anhang-flugjahr im Anhang)
-- Karte (@fig-revision-karte): grosse Unterschiede innerhalb Kanton (LU Norden hoch, Süden tief); bei Übergängen AG fast ganz blau
+- Karte (@fig-revision-karte): grosse Unterschiede innerhalb Kanton (LU Norden hoch, Süden tief); bei Übergängen AG fast ganz in den unteren Klassen
 - Art der Korrektur (@fig-revision-neigung): flach v. a. Acker ↔ Grünland (48–49 %) und Siedlung; steil v. a. Wald ↔ Grünland (30 %) und Grünland → Grünland (27 %)
 - Hypothese: Acker/Grünland bestätigt; Siedlungsrand nur teilweise (Korrekturen meist innerhalb Siedlung)
 
-![Anteil korrigierter Punkte (oben) und geänderter Übergänge (unten) nach Hangneigung und Bauzone; gestrichelt: Durchschnitt des Untersuchungsgebiets](bilder/Revision/revision_gruppen.png){#fig-revision-gruppen width="16cm"}
+![Korrigierte Punkte und geänderte Übergänge nach Hangneigung und Bauzone](kapitel/images/Revision/revision_gruppen.png){#fig-revision-gruppen width="16cm"}
 
-![Anteil der 2018 korrigierten Punkte (links) und der geänderten Übergänge AS09 → AS18 (rechts) pro Sechseck von 5 km; rot = über, blau = unter dem Durchschnitt, hellgrau = weniger als 50 Punkte bzw. Wechsel](bilder/Revision/revision_karte_hex.png){#fig-revision-karte width="16cm"}
+![Korrekturen 2018 und geänderte Übergänge AS09 → AS18 pro Sechseck von 5 km](kapitel/images/Revision/revision_karte_hex.png){#fig-revision-karte width="16cm"}
 
-![Korrekturen 2018 nach Hangneigung und Art der Korrektur (Hauptkategorie vor → nach Revision); Säulenbreite = Anteil an allen Korrekturen](bilder/Revision/revision_korrektur_neigung.png){#fig-revision-neigung width="16cm"}
+![Korrekturen 2018 nach Hangneigung, Bauzone und Art der Korrektur (Hauptkategorie vor → nach Revision)](kapitel/images/Revision/revision_korrektur_neigung.png){#fig-revision-neigung width="16cm"}
 
 ### Wirkung auf die CO~2~-Bilanz {#sec-revision-res-co2}
 
@@ -67,4 +67,4 @@ die PNG von Hand aus Revision/output/figures nach bilder/Revision kopieren.
 - Gleiche Klassen wie bei den häufigsten Korrekturen (FF-RE-1b)
 - Werte relativ angeben, da Methode vereinfacht (nicht NIR-Zahlen)
 
-![Änderung der Netto-Bilanz durch die Revision pro Übergangsart und Periode, in % des bewegten CO~2~ (brutto, vor Revision); positiv = mehr Emission bzw. weniger Senke](bilder/Revision/co2_uebergangsart.png){#fig-revision-co2-art width="16cm"}
+![Änderung der CO~2~-Bilanz durch die Revision pro Übergangsart und Periode](kapitel/images/Revision/co2_uebergangsart.png){#fig-revision-co2-art width="16cm"}

@@ -63,24 +63,24 @@ knitr::kable(flugjahr, digits = 1)
 
 Die Abbildungen zeigen die Flugjahre pro Erhebung und den Anteil erstmals korrigierter Punkte, wie in @sec-revision-methode-ausmass beschrieben.
 
-![Flugjahr pro Punkt in den fünf Erhebungen (Fassung nach der Revision)](bilder/Revision/exploration_flugjahre.png){#fig-anhang-flugjahre width="16cm"}
+![Flugjahr pro Punkt in den fünf Erhebungen (Fassung nach der Revision)](kapitel/images/Revision/exploration_flugjahre.png){#fig-anhang-flugjahre width="16cm"}
 
-![Anteil erstmals korrigierter Punkte (72 Grundkategorien) pro Sechseck und Erhebung](bilder/Revision/exploration_hex_erstmals.png){#fig-anhang-hex-erstmals width="15cm"}
+![Anteil erstmals korrigierter Punkte (72 Grundkategorien) pro Sechseck und Erhebung](kapitel/images/Revision/exploration_hex_erstmals.png){#fig-anhang-hex-erstmals width="15cm"}
 
 ### Übergangsmatrizen der Nomenklaturstufen {#sec-anhang-matrizen .unnumbered}
 
 Die Abbildungen zeigen die Übergangsmatrizen vor und nach der Revision sowie deren Differenz für die Stufen der Standardnomenklatur.
 
-![Übergangsmatrizen, 72 Grundkategorien](bilder/Revision/matrizen_72_klassen.png){#fig-anhang-matrizen-72 width="16cm"}
+![Übergangsmatrizen, 72 Grundkategorien](kapitel/images/Revision/matrizen_72_klassen.png){#fig-anhang-matrizen-72 width="16cm"}
 
-![Übergangsmatrizen, 27 Klassen](bilder/Revision/matrizen_27_klassen.png){#fig-anhang-matrizen-27 width="16cm"}
+![Übergangsmatrizen, 27 Klassen](kapitel/images/Revision/matrizen_27_klassen.png){#fig-anhang-matrizen-27 width="16cm"}
 
-![Übergangsmatrizen, 17 Klassen](bilder/Revision/matrizen_17_klassen.png){#fig-anhang-matrizen-17 width="16cm"}
+![Übergangsmatrizen, 17 Klassen](kapitel/images/Revision/matrizen_17_klassen.png){#fig-anhang-matrizen-17 width="16cm"}
 
-![Übergangsmatrizen, 4 Hauptbereiche](bilder/Revision/matrizen_4_klassen.png){#fig-anhang-matrizen-4 width="16cm"}
+![Übergangsmatrizen, 4 Hauptbereiche](kapitel/images/Revision/matrizen_4_klassen.png){#fig-anhang-matrizen-4 width="16cm"}
 
 ### CO~2~-Wirkung der Übergänge {#sec-anhang-co2 .unnumbered}
 
 @fig-anhang-co2-matrizen zeigt die CO~2~-Wirkung jedes CC-Übergangs vor und nach der Revision sowie deren Differenz.
 
-![CO~2~-Wirkung der Übergänge zwischen den CC in kt CO~2~ (+ = Emission), vor und nach der Revision sowie Differenz](bilder/Revision/co2_uebergaenge_cc_17_klassen.png){#fig-anhang-co2-matrizen width="16cm"}
+![CO~2~-Wirkung der Übergänge zwischen den CC in kt CO~2~ (+ = Emission), vor und nach der Revision sowie Differenz](kapitel/images/Revision/co2_uebergaenge_cc_17_klassen.png){#fig-anhang-co2-matrizen width="16cm"}

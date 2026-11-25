@@ -24,7 +24,7 @@ Um zu untersuchen, wie die {{< acr AS>}} diese Kulturflächen interpretiert, mü
 
 Seit dem 31.08.2026 ist die {{< acr AS>}} 2025 auch für die Kantone Basel-Landschaft, Basel-Stadt und Solothurn verfügbar [BFS -@zotero-item-240]. Die Luftbilder dieser Kantone wurden 2024 aufgenommen, also im ersten Jahr, in dem die Kulturflächen schweizweit mit Geometrie geführt werden. Ein Vergleich mit den schweizweiten Kulturflächen wäre damit grundsätzlich möglich. Da von diesen jedoch nur der Jahresstand 2025 öffentlich zugänglich ist, fehlt die zeitliche Überlappung auch hier (@fig-zv-AS-KF).
 
-![Zeitliche Verfügbarkeit der Arealstatistik und der Agrarflächen im Kanton Zürich sowie in den Kantonen Basel-Landschaft, Basel-Stadt und Solothurn (FJ = Flugjahr)](images/Verfuegbarkeit_AS_KF.png){#fig-zv-AS-KF width="70%"}
+![Zeitliche Verfügbarkeit der Arealstatistik und der Agrarflächen im Kanton Zürich sowie in den Kantonen Basel-Landschaft, Basel-Stadt und Solothurn (FJ = Flugjahr)](kapitel/images/Agrarflaechen/Verfuegbarkeit_AS_KF.png){#fig-zv-AS-KF width="70%"}
 
 ### Landwirtschaftliche Nutzungskategorien
 
