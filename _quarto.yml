@@ -66,7 +66,7 @@ format:
           \vspace{0.6cm}
           {\large\color{grautext} \@subtitle\par}
           \vfill
-          \includegraphics[width=0.62\textwidth,height=9cm,keepaspectratio]{kapitel/images/titelbild_chord.png}\par
+          \includegraphics[width=0.62\textwidth,height=9cm,keepaspectratio]{kapitel/images/Titelbild.png}\par
           \vfill
           {\def\and{\unskip\enspace\textcolor{akzent}{\textbullet}\enspace}\normalsize \@author\par}
           \vspace{0.35cm}
