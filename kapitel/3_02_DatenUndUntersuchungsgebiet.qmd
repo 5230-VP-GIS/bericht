@@ -15,7 +15,7 @@ Ausgewertet werden die drei Perioden zwischen den vier abgeschlossenen Erhebunge
 @tbl-revision-daten zeigt die verwendeten Datensätze und ihren Zweck. Die laufende Revision ist die vierte rückwirkende Korrektur der Zeitreihe (@sec-revision) und wird in den Abbildungen als «Revision 4» bezeichnet.
 
 | Datensatz | Quelle | Verwendung |
-|------------------------|------------------------------|------------------------------------|
+|--------------------|------------------------|-----------------------------|
 | AS vor / nach Revision | [BFS -@bundesamtfuerstatistikbfsArealstatistikSchweizZeitreihe2026; -@zotero-item-268] | Nutzung und Bedeckung pro Punkt |
 | CC-Zuordnung | [BAFU -@SwitzerlandsNationalInventory, Tab. 6-5] | Nutzung × Bedeckung → 17 CC |
 | Kohlenstoffvorräte | [BAFU -@SwitzerlandsNationalInventory, Tab. 6-4] | t C/ha pro CC, Höhenzone, LFI-Region |
@@ -24,5 +24,4 @@ Ausgewertet werden die drei Perioden zwischen den vier abgeschlossenen Erhebunge
 | LFI-Regionen | [WSL -@zotero-item-271] | Waldvorrat nach Region |
 | Bauzonen (harmonisiert) | [ARE -@zotero-item-272] | in / ausserhalb Bauzone |
 
-: Verwendete Datensätze {#tbl-revision-daten tbl-colwidths="[30,25,45]"}
-
+: Verwendete Datensätze

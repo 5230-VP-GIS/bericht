@@ -26,6 +26,12 @@ Seit dem 31.08.2026 ist die {{< acr AS>}} 2025 auch für die Kantone Basel-Lands
 
 ![Zeitliche Verfügbarkeit der Arealstatistik und der Agrarflächen im Kanton Zürich sowie in den Kantonen Basel-Landschaft, Basel-Stadt und Solothurn (FJ = Flugjahr)](images/Verfuegbarkeit_AS_KF.png){#fig-zv-AS-KF width="70%"}
 
+### Versendete Datensätze
+
+| Datensatz \| Quelle \| Verwendung \|
+
+### Räumliche Abbildung der Nutzungsflächen durch die Arealstatistik
+
 ### Landwirtschaftliche Nutzungskategorien
 
 In den landwirtschaftlichen Kulturflächen ist die angebaute Kultur in den Attributen `blw_nr` (Code) und `blw_name` (Bezeichnung) hinterlegt. Für die Auswertung wurde eine Übersetzungstabelle mit 173 Kulturcodes erstellt. Sie enthält alle im Datensatz vorkommenden Codes sowie weitere, zusätzlich recherchierte Codes. Ein erster Entwurf der Tabelle wurde mit dem Sprachmodell Claude (Anthropic) erstellt. Anschliessend wurde er manuell überprüft und wo nötig korrigiert. Die Tabelle ordnet jede Kultur nach drei Kriterien ein.
