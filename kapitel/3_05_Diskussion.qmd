@@ -1,1 +1,7 @@
 ## Diskussion {#sec-revision-diskussion}
+
+***Entwurf: Stichworte noch in Fliesstext umwandeln***
+
+- Fokus auf AS09 → AS18 in @fig-revision-co2-alluvial und @fig-revision-co2-matrix: Die älteren Perioden wirken in die Gegenrichtung (@sec-revision-res-co2), über die ganze Zeitreihe verringert die Revision die Emission
+- Geringe CO~2~-Wirkung von Acker ↔ Grünland trotz grosser Fläche hängt auch an der Vereinfachung: ohne organische Böden, ohne Verteilung der Bodenänderung über 20 Jahre (@sec-revision-methode-kohlenstoff); Bezug zu Teilprojekt B
+- Aargau hat in AS09 → AS18 deutlich weniger geänderte Übergänge als die übrigen Kantone (9.9 % gegenüber Median 18.2 %, @tbl-anhang-kanton). Möglicher Zusammenhang mit dem pauschalen Nachvollzug bis 2004/09 (@sec-revision), der solche Wechsel in AS97 → AS09 verschieben würde. Dort liegt Aargau aber ebenfalls unter dem Median (9.8 % gegenüber 12.0 %), darum noch offen

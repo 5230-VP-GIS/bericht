@@ -62,6 +62,7 @@ die PNG von Hand aus Revision/output/figures nach kapitel/images/Revision kopier
 
 - Richtung bleibt: alle Perioden netto Emission, vor und nach Revision
 - Bilanz ändert sich wenig: −1.1 % (AS85 → AS97), −2.3 % (AS97 → AS09), +1.7 % (AS09 → AS18), in % des bewegten CO~2~
+- Gegenläufig: In den beiden älteren Perioden verringert die Revision die Emission, nur in AS09 → AS18 erhöht sie sie. Über 1985–2018 zusammen überwiegt die Verringerung (vereinfachte Rechnung). @fig-revision-co2-alluvial und @fig-revision-co2-matrix zeigen nur AS09 → AS18 und gelten nicht für die ganze Zeitreihe
 - Bewegtes CO~2~ in AS09 → AS18 +8.3 %, wegen der zusätzlichen Wechsel
 - Übergangsarten (@fig-revision-co2-art): mehr Wald → Grünland = mehr Emission (v. a. AS09 → AS18); mehr Acker → Grünland und Grünland → Wald = weniger Emission
 - Gleiche Klassen wie bei den häufigsten Korrekturen (FF-RE-1b)
@@ -70,7 +71,6 @@ die PNG von Hand aus Revision/output/figures nach kapitel/images/Revision kopier
 - Korrekturen beim Wald (zu Dauergrünland, zu Feldgehölz) fast nur auf der Emissionsseite; Siedlung (Gebäude ↔ Kraut) und Acker ↔ Grünland gleichen sich weitgehend aus → Wald bestimmt das Netto
 - Geteilte Matrix (@fig-revision-co2-matrix): Acker → Dauergrünland mit der grössten Flächenänderung (+1'017 ha = 3.2 % der Wechsel), aber nur −0.8 % CO~2~; Wald → Dauergrünland nur +103 ha (0.3 %), aber +1.6 % CO~2~, fast die ganze Nettoänderung
 - Folgerung: Die grössten Flächenänderungen (FF-RE-1a) sind nicht die mit der grössten CO~2~-Wirkung
-- Für Diskussion: geringe Wirkung von Acker ↔ Grünland auch wegen Vereinfachung (ohne organische Böden, ohne Verteilung über 20 Jahre)
 
 ![Änderung der CO~2~-Bilanz durch die Revision pro Übergangsart und Periode](kapitel/images/Revision/co2_uebergangsart.png){#fig-revision-co2-art width="16cm"}
 
