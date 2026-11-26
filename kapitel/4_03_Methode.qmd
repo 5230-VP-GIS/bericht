@@ -1,5 +1,6 @@
 ## Methode {#sec-tpb-methode}
 
+```{=html}
 <!--
 Flussdiagramm
 
@@ -8,3 +9,63 @@ Flussdiagramm
 - Wechsel zählen, typisieren (Fruchtfolge, Umbruch, Begrünung), Sichtbarkeit in der AS
 - Relevanz für LULUCF, Plausibilisierung
 -->
+```
+
+### Datenaufbereitung
+
+#### Aufbereitung Arealstatistik
+
+- **Skript:** `01_Arealstatistik_aufbereiten.R`
+- **Eingabedaten:**
+  - Zeitreihe Arealstatistik (`arealstatistik-zeitreihe_2056.gpkg`)
+  - Aktuelle Arealstatistik (`arealstatistik_aktuell_2056.gpkg`)
+- **Ausgabe:** Aggregierte Arealstatistik (`Arealstatistik_gesamt_2056.gpkg`)
+
+Das Skript führt die Zeitreihe der Arealstatistik (Erhebungen 1979/85 bis 2020/25) und die aktuelle Arealstatistik zu einem Datensatz mit einer Zeile pro Stichprobenpunkt (`RELI`) zusammen. Zuerst wird geprüft, ob beide Datensätze dieselben Punkte enthalten, ob die gemeinsamen Spalten übereinstimmen und ob der aktuelle Stand tatsächlich den Werten der Erhebung 2020/25 bzw. 2013/18 entspricht. Danach werden die Werte des aktuellen Stands als zusätzliche Spalten (`FJakt`, `ASakt_n`, `LCakt_n`, `LUakt_n`) an die Zeitreihe angehängt. Die Spalte `ERHEBUNG_akt` gibt an, aus welcher Erhebung der aktuelle Stand eines Punktes stammt, da die Erhebung 2020/25 noch nicht abgeschlossen ist.
+
+#### Aufbereitung Kulturflächen
+
+- **Skript:** `01_Kulturflächen_aufbereiten.R`
+- **Eingabedaten:**
+  - Kulturflächen Kanton Zürich (`Landwirtschaftliche_Kulturflachen_-Archiv-_-OGD.gpkg`)
+  - Kantonsgrenzen Zürich (`swissBOUNDARIES3D_1_5_LV95_LN02.gpkg`)
+- **Ausgabe:** Aggregierte Kulturflächen Zürich (`Kulturflaechen_aggregiert.gpkg`)
+
+Das Skript fasst die jährlichen Layer der Kulturflächen zu einem Datensatz zusammen, in dem jede Fläche (`gis_nr`) eine Zeile hat und pro Jahr die Kultur (`blw_nr`, `blw_name`) sowie die Betriebsnummer (`farm_id`) als eigene Spalten stehen. Berücksichtigt werden nur Flächen, die vollständig innerhalb der Kantonsgrenze liegen. War eine Fläche in einem Jahr nicht erfasst, steht dort `NA`. Als Geometrie wird jeweils die Form aus dem neusten Jahr übernommen, in dem die Fläche vorkommt.
+
+**Aufbereitung Nutzungsflächen Nordwestschweiz:**
+
+- **Skript:** `01_Nutzungsflaechen_NWS_aufbereiten.R`
+- **Eingabedaten:**
+  - Landwirtschaftliche Nutzungsflächen Modell v2 (`lwb_nutzungsflaechen_v2_0_2056.gpkg`)
+  - Landwirtschaftliche Nutzungsflächen Modell v3 (`lwb_nutzungsflaechen_v3_0_2056.gpkg`)
+  - Kantonsgrenzen (`swissBOUNDARIES3D_1_5_LV95_LN02.gpkg`)
+- **Ausgabe:** Nutzungsflächen Nordwestschweiz (`Nutzungsflaechen_NWS_2056.gpkg`)
+
+Das Skript führt die Nutzungsflächen aus den beiden Datenmodellen v2 und v3 zu einem Datensatz zusammen. Vorher werden die Bezeichnungen von v2 an jene von v3 angeglichen, weil v2 bei einigen Codes abgekürzte Namen verwendet. Danach werden nur die Flächen behalten, deren innerer Punkt in den Kantonen Basel-Landschaft, Basel-Stadt oder Solothurn liegt, und die Attribute auf dieselben Namen wie bei den Zürcher Kulturflächen umbenannt (`gis_nr`, `blw_nr`, `blw_name`). Das Attribut `kanton` bezeichnet den Kanton des Betriebs und nicht die Lage der Fläche, deshalb kommen im Gebiet auch Flächen von Betrieben aus anderen Kantonen vor.
+
+**Arealstatistik mit Kulturflächen anreichern:**
+
+- **Skript:** `02_Arealstatistik_mit_Kulturflächen_anreichern.R`
+- **Eingabedaten:**
+  - Aggregierte Arealstatistik (`Arealstatistik_gesamt_2056.gpkg`)
+  - Kulturflächen Kanton Zürich (`Landwirtschaftliche_Kulturflachen_-Archiv-_-OGD.gpkg`)
+  - Kantonsgrenzen Zürich (`swissBOUNDARIES3D_1_5_LV95_LN02.gpkg`)
+  - Zuordnung Nutzungskategorien (`Kulturflaechen_Nutzungskategorien_zugeordnet.csv`)
+- **Ausgabe:** Arealstatistik mit Kulturflächen (`Arealstatistik_Kulturflaechen.gpkg`)
+
+Das Skript überträgt für jeden Arealstatistik-Punkt im Kanton Zürich und jedes Jahr die Kulturfläche, in der der Punkt liegt, mit Flächennummer, Kulturcode und den zugeordneten Kategorien (Erscheinung, Dauer, Fruchtfolge). Dazu werden die Punkte jedes Jahr mit den Originalflächen genau dieses Jahres verschnitten. Liegt ein Punkt in mehreren Flächen, hat die Hauptnutzung Vorrang vor überlagernden Elementen, danach zählt die grössere Fläche. Zusätzlich wird pro Punkt festgehalten, in wie vielen Jahren er in einer Kulturfläche lag.
+
+### Landwirtschaftliche Nutzungskategorien
+
+In den landwirtschaftlichen Kulturflächen ist die angebaute Kultur in den Attributen `blw_nr` (Code) und `blw_name` (Bezeichnung) hinterlegt. Für die Auswertung wurde eine Übersetzungstabelle mit 173 Kulturcodes erstellt. Sie enthält alle im Datensatz vorkommenden Codes sowie weitere, zusätzlich recherchierte Codes. Ein erster Entwurf der Tabelle wurde mit dem Sprachmodell Claude (Anthropic) erstellt. Anschliessend wurde er manuell überprüft und wo nötig korrigiert. Die Tabelle ordnet jede Kultur nach drei Kriterien ein.
+
+Das erste Kriterium ist das **Erscheinungsbild**. Es beschreibt, wie eine mit der jeweiligen Kultur bewirtschaftete Fläche im Sommer aussieht: eher wie ein Acker oder eher wie eine Wiese.
+
+Das zweite Kriterium ist die **Fruchtfolge**. Hier wird festgehalten, ob eine Kultur Teil einer Fruchtfolge ist. Weizen (`blw_nr` 548) gehört beispielsweise zu einer Fruchtfolge, Nussbäume (`blw_nr` 992) hingegen nicht.
+
+Das dritte Kriterium ist die **Dauer** der Nutzung. Dabei wird zwischen *temporären* und *dauerhaften* Kulturen unterschieden.
+
+Diese Einordnung beruht nicht ausschliesslich auf messbaren Kriterien. Sie enthält auch eine subjektive Bewertung. Die Zuordnung ist deshalb als begründete Einschätzung zu verstehen und nicht als objektive Klassierung.
+
+### Räumliche Abbildung der Nutzungsflächen durch die Arealstatistik

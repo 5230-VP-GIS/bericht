@@ -58,3 +58,4 @@ rsconnect/
 # Bericht
 *.pdf
 *.html
+!kapitel/images/**/*.html

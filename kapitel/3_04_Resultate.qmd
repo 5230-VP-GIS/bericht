@@ -2,11 +2,13 @@
 
 Die Resultate folgen den drei Unterfragen aus @sec-revision-fragestellung: zuerst das Ausmass der Änderungen, dann ihre räumliche Verteilung und zuletzt die Wirkung auf die CO~2~-Bilanz.
 
+```{=html}
 <!--
 ACHTUNG: Bilder aktualisieren sich NICHT automatisch!
 Nach dem Ausführen von 00_datenexploration, 02_matrizen, 03_raum und 04_kohlenstoff
 die PNG von Hand aus Revision/output/figures nach kapitel/images/Revision kopieren.
 -->
+```
 
 ### Ausmass der Änderungen {#sec-revision-res-ausmass}
 
@@ -14,13 +16,13 @@ die PNG von Hand aus Revision/output/figures nach kapitel/images/Revision kopier
 
 <!-- Werte aus der Tabelle «Übersicht pro Periode» in 03_raum -->
 
-| Periode | Wechsel vorher | Wechsel nachher | CC Anfangsjahr korrigiert [% Punkte] | CC Endjahr korrigiert [% Punkte] | Übergang geändert [% Wechsel] |
-|---|--:|--:|--:|--:|--:|
+| Periode | Wechsel vorher | Wechsel nachher | CC Anfangsjahr korrigiert \[% Punkte\] | CC Endjahr korrigiert \[% Punkte\] | Übergang geändert \[% Wechsel\] |
+|------------|-----------:|-----------:|-----------:|-----------:|-----------:|
 | AS85 → AS97 | 29313 | 29845 | 1.2 | 1.5 | 5.0 |
 | AS97 → AS09 | 29580 | 31409 | 1.5 | 2.2 | 11.1 |
 | AS09 → AS18 | 31637 | 34206 | 2.2 | 3.3 | 16.0 |
 
-: Kennzahlen pro Periode: Wechsel vor und nach der Revision, Anteil korrigierter CC im Anfangs- und Endjahr und Anteil geänderter Übergänge an den Punkten mit Wechsel {#tbl-revision-perioden}
+: Kennzahlen pro Periode: Wechsel vor und nach der Revision, Anteil korrigierter CC im Anfangs- und Endjahr und Anteil geänderter Übergänge an den Punkten mit Wechsel
 
 ***Entwurf: Stichworte noch in Fliesstext umwandeln und Zahlen prüfen***
 

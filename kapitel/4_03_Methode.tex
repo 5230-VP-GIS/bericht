@@ -1,0 +1,353 @@
+% Options for packages loaded elsewhere
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  nswissgerman,
+  11pt,
+  a4paper,
+  DIV=11,
+  numbers=noendperiod,
+  titlepage]{scrartcl}
+\usepackage{xcolor}
+\usepackage[top=4cm,bottom=3cm,left=2.1cm,right=1.3cm,headheight=1.1cm,headsep=1.9cm,footskip=1.9cm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{5}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{Times New Roman}
+  \setsansfont[]{Arial}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+% Make \paragraph and \subparagraph free-standing
+\makeatletter
+\ifx\paragraph\undefined\else
+  \let\oldparagraph\paragraph
+  \renewcommand{\paragraph}{
+    \@ifstar
+      \xxxParagraphStar
+      \xxxParagraphNoStar
+  }
+  \newcommand{\xxxParagraphStar}[1]{\oldparagraph*{#1}\mbox{}}
+  \newcommand{\xxxParagraphNoStar}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+  \let\oldsubparagraph\subparagraph
+  \renewcommand{\subparagraph}{
+    \@ifstar
+      \xxxSubParagraphStar
+      \xxxSubParagraphNoStar
+  }
+  \newcommand{\xxxSubParagraphStar}[1]{\oldsubparagraph*{#1}\mbox{}}
+  \newcommand{\xxxSubParagraphNoStar}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+\makeatother
+
+
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+
+
+
+\ifLuaTeX
+\usepackage[bidi=basic,shorthands=off]{babel}
+\else
+\usepackage[bidi=default,shorthands=off]{babel}
+\fi
+\ifPDFTeX
+\else
+\babelfont{rm}[]{Times New Roman}
+\fi
+\ifLuaTeX
+  \usepackage{selnolig} % disable illegal ligatures
+\fi
+
+
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+
+
+ 
+
+
+% Titelseite
+\usepackage{xcolor}
+\definecolor{akzent}{RGB}{47,160,150}
+\definecolor{grautext}{RGB}{90,90,90}
+\definecolor{graulinie}{RGB}{200,200,200}
+\makeatletter
+\renewcommand{\maketitle}{%
+  \newgeometry{top=1.8cm,bottom=1.8cm,left=2.1cm,right=2.1cm}%
+  \begin{titlepage}
+  \sffamily\centering
+  \includegraphics[height=1.0cm]{kapitel/images/logo.png}\par
+  \vspace{2.2cm}
+  {\color{akzent}\small\bfseries P\,R\,O\,J\,E\,K\,T\,B\,E\,R\,I\,C\,H\,T\par}
+  \vspace{0.15cm}
+  {\color{grautext}\small 5230 Geoinformation und Raumanalyse II\par}
+  \vspace{0.9cm}
+  {\fontsize{26pt}{32pt}\selectfont\bfseries \@title\par}
+  \vspace{0.6cm}
+  {\color{akzent}\rule{2cm}{2pt}\par}
+  \vspace{0.6cm}
+  {\large\color{grautext} \@subtitle\par}
+  \vfill
+  \includegraphics[width=0.62\textwidth,height=9cm,keepaspectratio]{kapitel/images/titelbild_chord.png}\par
+  \vfill
+  {\def\and{\unskip\enspace\textcolor{akzent}{\textbullet}\enspace}\normalsize \@author\par}
+  \vspace{0.35cm}
+  {\color{graulinie}\rule{\textwidth}{0.5pt}\par}
+  \vspace{0.25cm}
+  {\small\color{grautext} Hochschule für Architektur, Bau und Geomatik FHNW \textbar{} Institut Geomatik, Muttenz \textbar{} \@date\par}
+  \end{titlepage}%
+  \restoregeometry}
+\makeatother
+% Kopf- und Fusszeile
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\makeatletter
+\newcommand{\kurzdatum}{\two@digits{\day}.\two@digits{\month}.\two@digits{\numexpr\year-2000\relax}}
+\makeatother
+\newcommand{\kleinschrift}{\sffamily\fontsize{8pt}{9.6pt}\selectfont\color{grautext}}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyhead[L]{\includegraphics[height=0.8cm]{kapitel/images/logo_grau.png}}%
+  % Datum auf Höhe der unteren Logo-Schriftzeile
+  \fancyhead[R]{\raisebox{0.21cm}{\kleinschrift\kurzdatum}}%
+  \fancyfoot[L]{\kleinschrift Projektbericht Geoinformation und Raumanalyse II}%
+  \fancyfoot[R]{\kleinschrift Seite \thepage/\pageref{LastPage}}}
+\pagestyle{plain}
+\let\originaltoc\tableofcontents
+\renewcommand{\tableofcontents}{\originaltoc\clearpage}
+\KOMAoption{captions}{tableheading}
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\AtBeginDocument{%
+\ifdefined\contentsname
+  \renewcommand*\contentsname{Inhaltsverzeichnis}
+\else
+  \newcommand\contentsname{Inhaltsverzeichnis}
+\fi
+\ifdefined\listfigurename
+  \renewcommand*\listfigurename{Abbildungsverzeichnis}
+\else
+  \newcommand\listfigurename{Abbildungsverzeichnis}
+\fi
+\ifdefined\listtablename
+  \renewcommand*\listtablename{Tabellenverzeichnis}
+\else
+  \newcommand\listtablename{Tabellenverzeichnis}
+\fi
+\ifdefined\figurename
+  \renewcommand*\figurename{Abbildung}
+\else
+  \newcommand\figurename{Abbildung}
+\fi
+\ifdefined\tablename
+  \renewcommand*\tablename{Tabelle}
+\else
+  \newcommand\tablename{Tabelle}
+\fi
+}
+\@ifpackageloaded{float}{}{\usepackage{float}}
+\floatstyle{ruled}
+\@ifundefined{c@chapter}{\newfloat{codelisting}{h}{lop}}{\newfloat{codelisting}{h}{lop}[chapter]}
+\floatname{codelisting}{Listing}
+\newcommand*\listoflistings{\listof{codelisting}{Listingverzeichnis}}
+\makeatother
+\makeatletter
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
+\makeatother
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdflang={de-CH},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+
+\author{}
+\date{}
+\begin{document}
+
+\renewcommand*\contentsname{Inhaltsverzeichnis}
+{
+\setcounter{tocdepth}{3}
+\tableofcontents
+}
+
+\section{Methode}\label{sec-tpb-methode}
+
+\subsection{Datenaufbereitung}\label{datenaufbereitung}
+
+\subsubsection{Aufbereitung
+Arealstatistik}\label{aufbereitung-arealstatistik}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Skript:} \texttt{01\_Arealstatistik\_aufbereiten.R}
+\item
+  \textbf{Eingabedaten:}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Zeitreihe Arealstatistik
+    (\texttt{arealstatistik-zeitreihe\_2056.gpkg})
+  \item
+    Aktuelle Arealstatistik
+    (\texttt{arealstatistik\_aktuell\_2056.gpkg})
+  \end{itemize}
+\item
+  \textbf{Ausgabe:} Aggregierte Arealstatistik
+  (\texttt{Arealstatistik\_gesamt\_2056.gpkg})
+\end{itemize}
+
+Das Skript führt die Zeitreihe der Arealstatistik (Erhebungen 1979/85
+bis 2020/25) und die aktuelle Arealstatistik zu einem Datensatz mit
+einer Zeile pro Stichprobenpunkt (\texttt{RELI}) zusammen. Zuerst wird
+geprüft, ob beide Datensätze dieselben Punkte enthalten, ob die
+gemeinsamen Spalten übereinstimmen und ob der aktuelle Stand tatsächlich
+den Werten der Erhebung 2020/25 bzw. 2013/18 entspricht. Danach werden
+die Werte des aktuellen Stands als zusätzliche Spalten (\texttt{FJakt},
+\texttt{ASakt\_n}, \texttt{LCakt\_n}, \texttt{LUakt\_n}) an die
+Zeitreihe angehängt. Die Spalte \texttt{ERHEBUNG\_akt} gibt an, aus
+welcher Erhebung der aktuelle Stand eines Punktes stammt, da die
+Erhebung 2020/25 noch nicht abgeschlossen ist.
+
+\subsubsection{Aufbereitung
+Kulturflächen}\label{aufbereitung-kulturfluxe4chen}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Skript:} \texttt{01\_Kulturflächen\_aufbereiten.R}
+\item
+  \textbf{Eingabedaten:}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Kulturflächen Kanton Zürich
+    (\texttt{Landwirtschaftliche\_Kulturflachen\_-Archiv-\_-OGD.gpkg})
+  \item
+    Kantonsgrenzen Zürich
+    (\texttt{swissBOUNDARIES3D\_1\_5\_LV95\_LN02.gpkg})
+  \end{itemize}
+\item
+  \textbf{Ausgabe:} Aggregierte Kulturflächen Zürich
+  (\texttt{Kulturflaechen\_aggregiert.gpkg})
+\end{itemize}
+
+Das Skript fasst die jährlichen Layer der Kulturflächen zu einem
+Datensatz zusammen, in dem jede Fläche (\texttt{gis\_nr}) eine Zeile hat
+und pro Jahr die Kultur (\texttt{blw\_nr}, \texttt{blw\_name}) sowie die
+Betriebsnummer (\texttt{farm\_id}) als eigene Spalten stehen.
+Berücksichtigt werden nur Flächen, die vollständig innerhalb der
+Kantonsgrenze liegen. War eine Fläche in einem Jahr nicht erfasst, steht
+dort \texttt{NA}. Als Geometrie wird jeweils die Form aus dem neusten
+Jahr übernommen, in dem die Fläche vorkommt.
+
+\subsection{Landwirtschaftliche
+Nutzungskategorien}\label{landwirtschaftliche-nutzungskategorien}
+
+In den landwirtschaftlichen Kulturflächen ist die angebaute Kultur in
+den Attributen \texttt{blw\_nr} (Code) und \texttt{blw\_name}
+(Bezeichnung) hinterlegt. Für die Auswertung wurde eine
+Übersetzungstabelle mit 173 Kulturcodes erstellt. Sie enthält alle im
+Datensatz vorkommenden Codes sowie weitere, zusätzlich recherchierte
+Codes. Ein erster Entwurf der Tabelle wurde mit dem Sprachmodell Claude
+(Anthropic) erstellt. Anschliessend wurde er manuell überprüft und wo
+nötig korrigiert. Die Tabelle ordnet jede Kultur nach drei Kriterien
+ein.
+
+Das erste Kriterium ist das \textbf{Erscheinungsbild}. Es beschreibt,
+wie eine mit der jeweiligen Kultur bewirtschaftete Fläche im Sommer
+aussieht: eher wie ein Acker oder eher wie eine Wiese.
+
+Das zweite Kriterium ist die \textbf{Fruchtfolge}. Hier wird
+festgehalten, ob eine Kultur Teil einer Fruchtfolge ist. Weizen
+(\texttt{blw\_nr} 548) gehört beispielsweise zu einer Fruchtfolge,
+Nussbäume (\texttt{blw\_nr} 992) hingegen nicht.
+
+Das dritte Kriterium ist die \textbf{Dauer} der Nutzung. Dabei wird
+zwischen \emph{temporären} und \emph{dauerhaften} Kulturen
+unterschieden.
+
+Diese Einordnung beruht nicht ausschliesslich auf messbaren Kriterien.
+Sie enthält auch eine subjektive Bewertung. Die Zuordnung ist deshalb
+als begründete Einschätzung zu verstehen und nicht als objektive
+Klassierung.
+
+\subsection{Räumliche Abbildung der Nutzungsflächen durch die
+Arealstatistik}\label{ruxe4umliche-abbildung-der-nutzungsfluxe4chen-durch-die-arealstatistik}
+
+
+
+
+\end{document}
