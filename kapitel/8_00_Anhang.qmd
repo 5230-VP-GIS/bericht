@@ -79,8 +79,3 @@ Die Abbildungen zeigen die Übergangsmatrizen vor und nach der Revision sowie de
 
 ![Übergangsmatrizen, 4 Hauptbereiche](kapitel/images/Revision/matrizen_4_klassen.png){#fig-anhang-matrizen-4 width="16cm"}
 
-### CO~2~-Wirkung der Übergänge {#sec-anhang-co2 .unnumbered}
-
-@fig-anhang-co2-matrizen zeigt die CO~2~-Wirkung jedes CC-Übergangs vor und nach der Revision sowie deren Differenz.
-
-![CO~2~-Wirkung der Übergänge zwischen den CC in kt CO~2~ (+ = Emission), vor und nach der Revision sowie Differenz](kapitel/images/Revision/co2_uebergaenge_cc_17_klassen.png){#fig-anhang-co2-matrizen width="16cm"}

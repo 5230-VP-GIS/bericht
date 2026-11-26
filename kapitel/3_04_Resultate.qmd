@@ -39,34 +39,42 @@ die PNG von Hand aus Revision/output/figures nach kapitel/images/Revision kopier
 
 ### Räumliche Verteilung {#sec-revision-res-raum}
 
-@fig-revision-gruppen vergleicht die Korrekturen nach Hangneigung und Bauzone, @fig-revision-karte zeigt ihre Verteilung im Untersuchungsgebiet. @fig-revision-neigung schlüsselt auf, welche Korrekturen in welcher Neigungsklasse vorkommen. Die Anteile pro Kanton und Flugjahr zeigen @tbl-anhang-kanton und @tbl-anhang-flugjahr im Anhang.
+Zuerst werden die Korrekturen nach Hangneigung und Bauzone verglichen, dann die Art der Korrekturen und zuletzt die Unterschiede zwischen und innerhalb der Kantone.
 
-***Entwurf: Stichworte noch in Fliesstext umwandeln und Zahlen prüfen***
-
-- Hangneigung (@fig-revision-gruppen): flach (0–10°) 4.1 % korrigiert, ab 20° nur 1.2–1.3 %; geänderte Übergänge aber überall ähnlich (8.7–11.6 %)
-- Bauzone: doppelt so viele Korrekturen (6 % vs. 2.9 %), aber weniger geänderte Übergänge (7.9 % vs. 12.2 %), weil rund 80 % «Siedlung → Siedlung»
-- Kantone: Korrekturen BS, BL, LU eher hoch, AG, JU eher tief; Übergänge alle 12–13 %, nur AG 8 %; nicht durch Flugjahr erklärbar (@tbl-anhang-flugjahr im Anhang)
-- Karte (@fig-revision-karte): grosse Unterschiede innerhalb Kanton (LU Norden hoch, Süden tief); bei Übergängen AG fast ganz in den unteren Klassen
-- Art der Korrektur (@fig-revision-neigung): flach v. a. Acker ↔ Grünland (48–49 %) und Siedlung; steil v. a. Wald ↔ Grünland (30 %) und Grünland → Grünland (27 %)
-- Hypothese: Acker/Grünland bestätigt; Siedlungsrand nur teilweise (Korrekturen meist innerhalb Siedlung)
+**Hangneigung und Bauzone:** Je steiler das Gelände, desto seltener wurde korrigiert (@fig-revision-gruppen). Im flachen Gelände (0–10°) wurden 4.1 % der Punkte in mindestens einer Erhebung korrigiert, ab 20° nur 1.2–1.3 %. Der Anteil geänderter Übergänge liegt dagegen in allen Neigungsklassen nahe beieinander (8.7–11.6 %). In der Bauzone wurden doppelt so viele Punkte korrigiert wie ausserhalb (6 % gegenüber 2.9 %), aber weniger Übergänge geändert (7.9 % gegenüber 12.2 %).
 
 ![Korrigierte Punkte und geänderte Übergänge nach Hangneigung und Bauzone](kapitel/images/Revision/revision_gruppen.png){#fig-revision-gruppen width="16cm"}
 
-![Korrekturen 2018 und geänderte Übergänge AS09 → AS18 pro Sechseck von 5 km](kapitel/images/Revision/revision_karte_hex.png){#fig-revision-karte width="16cm"}
+**Art der Korrektur:** @fig-revision-neigung zeigt für die Korrekturen von 2018, zwischen welchen Hauptkategorien korrigiert wurde. Auf das Gelände ab 20° entfallen nur 7 % dieser Korrekturen. In der Bauzone sind in allen Neigungsklassen 74–81 % der Korrekturen «Siedlung → Siedlung». Ausserhalb der Bauzone sind im flachen Gelände 61 % der Korrekturen Acker ↔ Grünland, zwischen 10 und 20° noch 33 %. Ab 20° überwiegen Wald ↔ Grünland (31 %) und Grünland → Grünland (29 %). Der Anteil der Bauzone an den Korrekturen sinkt mit der Neigung von 23 % auf 5 %.
 
 ![Korrekturen 2018 nach Hangneigung, Bauzone und Art der Korrektur (Hauptkategorie vor → nach Revision)](kapitel/images/Revision/revision_korrektur_neigung.png){#fig-revision-neigung width="16cm"}
 
+**Kantone:** Bei den Korrekturen liegen Basel-Stadt, Basel-Landschaft und Luzern eher hoch, Aargau und Jura eher tief. Die Werte reichen von 2.6 % im Aargau bis 5.3 % in Basel-Stadt. Bei den geänderten Übergängen liegen über alle Perioden alle Kantone bei 12–13 %, nur der Aargau bei 8 % (@tbl-anhang-kanton im Anhang). In der Periode AS09 → AS18 liegt der Aargau auch in den Flugjahren 2015 und 2016 tiefer als Luzern, das in denselben Jahren beflogen wurde (9–11 % gegenüber 18–19 %, @tbl-anhang-flugjahr im Anhang).
+
+Die Karte zeigt die Korrekturen 2018 und die geänderten Übergänge AS09 → AS18 pro Sechseck (@fig-revision-karte). Hohe Anteile korrigierter Punkte liegen vor allem im Luzerner Mittelland, in Basel und in Teilen von Basel-Landschaft, tiefe im Aargau, im Jura und im Süden von Luzern. Innerhalb von Luzern unterscheiden sich Norden und Süden besonders stark. Bei den geänderten Übergängen liegt der Aargau fast durchgehend in den unteren Klassen. In den übrigen Kantonen wechseln hohe und tiefe Werte, ohne dass ein Kanton als Ganzes auffällt.
+
+![Korrekturen 2018 und geänderte Übergänge AS09 → AS18 pro Sechseck von 5 km](kapitel/images/Revision/revision_karte_hex.png){#fig-revision-karte width="16cm"}
+
 ### Wirkung auf die CO~2~-Bilanz {#sec-revision-res-co2}
 
-@fig-revision-co2-art zeigt, welche Übergangsarten die CO~2~-Bilanz durch die Revision am stärksten verändern. Die Wirkung pro einzelnem CC-Übergang zeigt @fig-anhang-co2-matrizen im Anhang.
+@fig-revision-co2-art zeigt, welche Übergangsarten die CO~2~-Bilanz durch die Revision am stärksten verändern. Für AS09 → AS18 zeigt @fig-revision-co2-alluvial, welche Korrekturen wie stark wirken und wie viel sich davon ausgleicht. @fig-revision-co2-matrix stellt pro {{< acr CC >}}-Übergang die Änderung der Fläche der Änderung des CO~2~ gegenüber.
 
 ***Entwurf: Stichworte noch in Fliesstext umwandeln und Zahlen prüfen***
 
 - Richtung bleibt: alle Perioden netto Emission, vor und nach Revision
 - Bilanz ändert sich wenig: −1.1 % (AS85 → AS97), −2.3 % (AS97 → AS09), +1.7 % (AS09 → AS18), in % des bewegten CO~2~
+- Gegenläufig: In den beiden älteren Perioden verringert die Revision die Emission, nur in AS09 → AS18 erhöht sie sie. Über 1985–2018 zusammen überwiegt die Verringerung (vereinfachte Rechnung). @fig-revision-co2-alluvial und @fig-revision-co2-matrix zeigen nur AS09 → AS18 und gelten nicht für die ganze Zeitreihe
 - Bewegtes CO~2~ in AS09 → AS18 +8.3 %, wegen der zusätzlichen Wechsel
 - Übergangsarten (@fig-revision-co2-art): mehr Wald → Grünland = mehr Emission (v. a. AS09 → AS18); mehr Acker → Grünland und Grünland → Wald = weniger Emission
 - Gleiche Klassen wie bei den häufigsten Korrekturen (FF-RE-1b)
 - Werte relativ angeben, da Methode vereinfacht (nicht NIR-Zahlen)
+- Alluvial (@fig-revision-co2-alluvial): geänderter Übergang in AS09 → AS18 bei 5'647 Punkten (1.1 % aller Punkte bzw. 16.0 % der Wechsel, @tbl-revision-perioden); Emission und Senke gleichen sich grösstenteils aus, netto +1.7 % des bewegten CO~2~
+- Korrekturen beim Wald (zu Dauergrünland, zu Feldgehölz) fast nur auf der Emissionsseite; Siedlung (Gebäude ↔ Kraut) und Acker ↔ Grünland gleichen sich weitgehend aus → Wald bestimmt das Netto
+- Geteilte Matrix (@fig-revision-co2-matrix): Acker → Dauergrünland mit der grössten Flächenänderung (+1'017 ha = 3.2 % der Wechsel), aber nur −0.8 % CO~2~; Wald → Dauergrünland nur +103 ha (0.3 %), aber +1.6 % CO~2~, fast die ganze Nettoänderung
+- Folgerung: Die grössten Flächenänderungen (FF-RE-1a) sind nicht die mit der grössten CO~2~-Wirkung
 
 ![Änderung der CO~2~-Bilanz durch die Revision pro Übergangsart und Periode](kapitel/images/Revision/co2_uebergangsart.png){#fig-revision-co2-art width="16cm"}
+
+![Korrekturen der Revision und ihre CO~2~-Wirkung, AS09 → AS18: Klassen der Punkte mit geändertem Übergang (Achsen 1–3, Breite = Fläche) und Änderung in % des bewegten CO~2~ (Achse 4)](kapitel/images/Revision/co2_korrekturen_alluvial.png){#fig-revision-co2-alluvial width="16cm"}
+
+![Änderung von Fläche (oben links) und CO~2~ (unten rechts) pro CC-Übergang durch die Revision, AS09 → AS18, beide in % (Fläche: aller Wechsel, CO~2~: des bewegten CO~2~)](kapitel/images/Revision/co2_flaeche_geteilte_matrix.png){#fig-revision-co2-matrix width="16cm"}
