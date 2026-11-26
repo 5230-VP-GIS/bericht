@@ -11,7 +11,31 @@ Flussdiagramm
 -->
 ```
 
-### Datenaufbereitung
+Zunächst werden die Datensätze aufbereitet und die landwirtschaftlichen Nutzungskategorien den 17 Klassen der {{< acr AS >}} des {{< acr BFS >}} zugeordnet. Aus den beobachteten Nutzungsfolgen wird eine rückwärtsgerichtete Übergangsmatrix berechnet, die als Grundlage für das Markov-Modell dient. Das Modell wird anhand von Daten aus dem Kanton Zürich und der Nordwestschweiz validiert. Anschliessend wird damit die landwirtschaftliche Nutzung für das Jahr 2016 rekonstruiert. Zum Schluss werden die rekonstruierten Nutzungskategorien an den Stichprobenpunkten mit den Klassen der {{< acr AS >}} verglichen.
+
+###Datenaufbereitung
+
+#### Aufbereitung Arealstatistik
+
+#### Aufbereitung Kulturflächen
+
+#### Landwirtschaftliche Nutzungskategorien
+
+#### Räumliche Abbildung der Nutzungsflächen durch die Arealstatistik
+
+### Rekonstuktion der landwirtschaftlichen Kulturflächen im 2016 {#sec-rekon_2016}
+
+Die Rekonstruktion der landwirtschaftlichen Kulturflächen erfolgt mit einer Markov-Kette erster Ordnung. Dabei wird die Landnutzung einer Fläche als diskreter Zustand aufgefasst, dessen Wert im nächsten Zeitschritt nur vom aktuellen Zustand abhängt (Markov-Eigenschaft). Die Wahrscheinlichkeiten für den Wechsel zwischen den einzelnen Kulturarten werden in einer Übergangsmatrix festgehalten [@iaconoMarkovChainModel2015]. Dieser Ansatz eignet sich für die Landwirtschaft besonders gut, da Fruchtfolgen und Landnutzungswechsel typischerweise stark vom Vorjahr abhängen und Markov-Ketten bereits etabliert zur Modellierung solcher Abfolgen eingesetzt werden [@campilloMarkovModelLand2011]. Zudem lassen sich die Übergangswahrscheinlichkeiten empirisch aus beobachteten Daten ableiten und zur Erzeugung konkreter Kultursequenzen verwenden [@aurbacherGeneratingCropSequences2011]. Das Modell ist vergleichsweise einfach und liefert auch bei begrenzter Datenlage nachvollziehbare Ergebnisse [@wengLandUseChange2002]. Als Einschränkung ist zu beachten, dass die Markov-Kette räumliche Zusammenhänge nicht abbildet und eine zeitlich konstante Übergangsmatrix voraussetzt [@iaconoMarkovChainModel2015].
+
+#### Übergansmatrizen berechnen
+
+#### Markov Modell
+
+#### Modellvalidierung im Kanton Zürich
+
+#### Rekonstruktion 2016
+
+### Vergleich mit der Arealstatistik
 
 #### Aufbereitung Arealstatistik
 

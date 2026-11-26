@@ -1,10 +1,10 @@
 # Unerkannte Wechsel zwischen Ackerland und Grünland {#sec-tpb}
-
 <!--
 Teilprojekt B
 
 ungefähr gleich viel Platz wie Teilprojekt A: Methode 4 bis 6 S., Resultate 2.5 bis 5 S., Diskussion ca. 1 S.
 -->
+Das zweite Teilprojekt untersucht anhand von jährlichen landwirtschaftlichen Nutztungsdaten welche Wechsel zwischen Ackerland und Grünland in der {{< acr AS >}} unsichtbar bleiben und welche Bedeutung diese für die Erfassung von Landnutzungsänderungen haben.
 
 {{< include kapitel/4_01_Fragestellung.qmd >}}
 
