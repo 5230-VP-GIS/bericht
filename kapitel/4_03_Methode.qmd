@@ -11,3 +11,133 @@ Flussdiagramm
 -->
 ```
 
+Zunächst werden die Datensätze aufbereitet und die landwirtschaftlichen Nutzungskategorien den 17 Klassen der {{< acr AS >}} des {{< acr BFS >}} zugeordnet. Aus den beobachteten Nutzungsfolgen wird eine rückwärtsgerichtete Übergangsmatrix berechnet, die als Grundlage für das Markov-Modell dient. Das Modell wird anhand von Daten aus dem Kanton Zürich und der Nordwestschweiz validiert. Anschliessend wird damit die landwirtschaftliche Nutzung für das Jahr 2016 rekonstruiert. Zum Schluss werden die rekonstruierten Nutzungskategorien an den Stichprobenpunkten mit den Klassen der {{< acr AS >}} verglichen.
+
+### Datenaufbereitung
+
+#### Aufbereitung Arealstatistik
+
+#### Aufbereitung Kulturflächen
+
+#### Landwirtschaftliche Nutzungskategorien
+
+#### Räumliche Abbildung der Nutzungsflächen durch die Arealstatistik
+
+### Rekonstuktion der landwirtschaftlichen Kulturflächen im 2016 {#sec-rekon_2016}
+
+Die Rekonstruktion der landwirtschaftlichen Kulturflächen erfolgt mit einer Markov-Kette erster Ordnung. Dabei wird die Landnutzung einer Fläche als diskreter Zustand aufgefasst, dessen Wert im nächsten Zeitschritt nur vom aktuellen Zustand abhängt (Markov-Eigenschaft). Die Wahrscheinlichkeiten für den Wechsel zwischen den einzelnen Kulturarten werden in einer Übergangsmatrix festgehalten [@iaconoMarkovChainModel2015]. Dieser Ansatz eignet sich für die Landwirtschaft besonders gut, da Fruchtfolgen und Landnutzungswechsel typischerweise stark vom Vorjahr abhängen und Markov-Ketten bereits etabliert zur Modellierung solcher Abfolgen eingesetzt werden [@campilloMarkovModelLand2011]. Zudem lassen sich die Übergangswahrscheinlichkeiten empirisch aus beobachteten Daten ableiten und zur Erzeugung konkreter Kultursequenzen verwenden [@aurbacherGeneratingCropSequences2011]. Das Modell ist vergleichsweise einfach und liefert auch bei begrenzter Datenlage nachvollziehbare Ergebnisse [@wengLandUseChange2002]. Als Einschränkung ist zu beachten, dass die Markov-Kette räumliche Zusammenhänge nicht abbildet und eine zeitlich konstante Übergangsmatrix voraussetzt [@iaconoMarkovChainModel2015].
+
+#### Übergansmatrizen berechnen
+
+Für die Rekonstruktion der landwirtschaftlichen Nutzung im Jahr 2016 wird eine rückwärtsgerichtete Übergangsmatrix verwendet. Sie enthält die Wahrscheinlichkeiten dafür, dass an einem Arealstatistik-Punkt im Vorjahr eine bestimmte Kulturgruppe vorlag, wenn die Kulturgruppe im Folgejahr bekannt ist.
+
+Zur Berechnung werden die Kulturgruppen an den Arealstatistik-Punkten im Kanton Zürich über die Jahre 2017 bis 2025 ausgewertet. Für jeden Punkt werden die Kulturgruppen direkt aufeinanderfolgender Jahre paarweise verglichen. Ein Jahresübergang fliesst in die Berechnung ein, wenn in beiden Jahren eine der elf Kulturgruppen der Fruchtfolgeflächen oder Dauergrünland vorliegt. Dabei werden sowohl Wechsel zwischen Kulturgruppen als auch der Verbleib in derselben Kulturgruppe erfasst.
+
+Die beobachteten Übergänge werden über alle Jahrespaare zusammengezählt. In der daraus erstellten Übergansmatrix stehen die Zeilen für die Kulturgruppen im früheren Jahr und die Spalten für jene im Folgejahr. Für die Rückwärtsmatrix wird jede Häufigkeit durch die Summe ihrer Spalte geteilt. Der Eintrag in der Zeile «Getreide» und der Spalte «Mais» gibt beispielsweise an, bei welchem Anteil der berücksichtigten Übergänge mit Mais im Folgejahr im Vorjahr Getreide vorlag. Jede berechenbare Spalte summiert sich zu 100 %. Die resultierende 12 × 12-Matrix ist in Abbildung … dargestellt.
+
+Das verwendete Markov-Modell erster Ordnung schätzt die Kulturgruppe von 2016 anhand der Kulturgruppe von 2017. Dabei wird angenommen, dass die aus den Jahren 2017 bis 2025 geschätzten Übergangswahrscheinlichkeiten auch für den Übergang von 2016 auf 2017 repräsentativ sind.
+
+#### Markov Modell
+
+Die im vorherigen Schritt berechnete rückwärtsgerichtete Übergangsmatrix bildet die Grundlage für die Prognose der Kulturgruppe im Vorjahr. Für eine bekannte Kulturgruppe wird die entsprechende Spalte der Matrix ausgelesen. Liegt beispielsweise an einem Arealstatistik-Punkt im bekannten Jahr die Kulturgruppe «Kunstwiese» vor, enthält diese Spalte die Wahrscheinlichkeiten aller Kulturgruppen, die am selben Punkt im Vorjahr vorgelegen haben könnten.
+
+Die möglichen Vorjahresgruppen werden nach absteigender Wahrscheinlichkeit geordnet. Die Prognosefunktion gibt standardmässig bis zu drei Kulturgruppen mit ihrem Rang und ihrer Wahrscheinlichkeit aus. So stehen neben der wahrscheinlichsten Kulturgruppe bis zu zwei Alternativen zur Verfügung. Berücksichtigt werden nur Kulturgruppen mit einer Wahrscheinlichkeit grösser als null. Fehlt die bekannte Kulturgruppe in der Matrix oder sind ihre Übergangswahrscheinlichkeiten nicht berechenbar, wird die Prognose als fehlend (NA) ausgewiesen. Bei der Validierung wird geprüft, wie häufig die tatsächlich beobachtete Vorjahresgruppe unter den drei ausgegebenen Kulturgruppen liegt.
+
+Zur Beschreibung der Prognoseunsicherheit werden in Anlehnung an Thonfeld et al. [-@thonfeldLongTermLandUse2020] die höchste Klassenwahrscheinlichkeit, die Differenz zwischen den beiden höchsten Klassenwahrscheinlichkeiten und die Shannon-Entropie berechnet. Die Entropie wird nach Fonte und Gonçalves [-@fonteIDENTIFICATIONLOWACCURACY2018] durch ihren Maximalwert ln(12) geteilt und damit auf den Wertebereich von 0 bis 1 normiert. Ergänzend wird die Summe der drei höchsten Wahrscheinlichkeiten ausgewiesen. Sie gibt an, welcher Anteil der gesamten modellierten Wahrscheinlichkeit auf die wahrscheinlichste Kulturgruppe und die beiden nächstplatzierten Alternativen entfällt.
+
+Die drei Modellfunktionen werden in einer separaten R-Datei gespeichert. Dadurch können dieselben Funktionen in den nachfolgenden Analysen wiederverwendet werden, unter anderem für die Modellvalidierung mit den Daten von Zürich und der Nordwestschweiz und für die Rekonstruktion der landwirtschaftlichen Nutzung im Jahr 2016.
+
+#### Modellvalidierung im Kanton Zürich
+
+Zur Validierung des Markov-Modells im Kanton Zürich werden die Kulturgruppen des Jahres 2021 anhand der bekannten Kulturgruppen von 2022 rekonstruiert. Für die Berechnung der rückwärtsgerichteten Übergangsmatrix werden alle Jahresübergänge ohne Beteiligung des Validierungsjahres 2021 verwendet. Die Übergänge 2020/2021 und 2021/2022 bleiben bei der Berechnung der Matrix unberücksichtigt. In die Validierung gehen Arealstatistik-Punkte ein, für die sowohl 2021 als auch 2022 eine der zwölf berücksichtigten Kulturgruppen vorliegt.
+
+Mithilfe der Markov-Funktionen (siehe Kapitel …) werden je nach Kulturgruppe im Jahr 2022 bis zu drei mögliche Kulturgruppen für 2021 prognostiziert. Die Prognosen und ihre Wahrscheinlichkeiten werden den jeweiligen Validierungspunkten zugeordnet und mit der tatsächlich beobachteten Kulturgruppe von 2021 verglichen. Die Top-1-, Top-2- und Top-3-Trefferquoten geben an, bei welchem Anteil der Punkte die beobachtete Kulturgruppe auf Rang 1, unter den ersten zwei beziehungsweise unter den ersten drei Prognosen liegt. Punkte ohne mögliche Prognose zählen als nicht getroffen. Als Referenz dient ein Modell, das für 2021 dieselbe Kulturgruppe wie 2022 annimmt. Für einen direkten Vergleich der beiden Modelle mit je einer Vorhersage pro Punkt wird die Top-1-Trefferquote der Trefferquote des Referenzmodells gegenübergestellt.
+
+Zusätzlich wird die Prognose auf Ebene der drei Nutzungsgruppen Ackerland, Kunstwiese und Dauergrünland beurteilt. Dazu werden die Wahrscheinlichkeiten der jeweils zugehörigen Kulturgruppen summiert. Die Nutzungsgruppe mit der höchsten summierten Wahrscheinlichkeit wird als Prognose gewählt und mit der beobachteten Nutzungsgruppe von 2021 verglichen.
+
+Für die Beurteilung der Kalibrierung des Modells werden die Top-1-Prognosen nach ihrer Modellwahrscheinlichkeit in Intervalle von zehn Prozentpunkten eingeteilt. Für jedes belegte Intervall wird die mittlere Modellwahrscheinlichkeit mit der beobachteten Trefferquote verglichen und in einem Kalibrierungsdiagramm dargestellt (Siehe Kapitel …). Der Expected Calibration Error (ECE) fasst die absoluten Abweichungen als gewichteten Mittelwert zusammen. Das Gewicht entspricht dem Anteil der Prognosen im jeweiligen Intervall. Der ECE wird in Prozentpunkten angegeben. Ein kleinerer Wert bedeutet, dass die Modellwahrscheinlichkeiten und die beobachteten Trefferquoten in den verwendeten Intervallen näher beieinanderliegen ([@guoCalibrationModernNeural2017], Abschnitt 2, Gleichung 3).
+
+#### Rekonstruktion 2016
+
+Für die Rekonstruktion der Kulturgruppen im Jahr 2016 wird die rückwärtsgerichtete Übergangsmatrix verwendet, die auf allen gültigen Jahresübergängen im Kanton Zürich von 2017 bis 2025 beruht. Hier fliessen auch die für die Validierung zurückgehaltenen Übergänge 2020/2021 und 2021/2022 in die Matrix ein. Die Rekonstruktion setzt voraus, dass die aus diesem Zeitraum geschätzten Übergangswahrscheinlichkeiten auch für den Übergang von 2016 auf 2017 repräsentativ sind.
+
+Einbezogen werden Arealstatistik-Punkte, denen im Jahr 2017 eine der elf Kulturgruppen der Fruchtfolgeflächen oder Dauergrünland zugeordnet ist. Punkte, die im Jahr 2017 keine Kulturgruppe haben, werden ausgeschlossen. Liegt die Kulturgruppenzuordnung beispielsweise erst im Jahr 2018 oder 2019 vor, wäre eine Rekonstruktion über mehrerer Jahresübergänge erforderlich.
+
+Für jede 2017 vorkommende Kulturgruppe werden mithilfe der Markov-Funktionen (siehe Kapitel …) bis zu drei wahrscheinliche Kulturgruppen für 2016 ermittelt und mit ihren Wahrscheinlichkeiten den jeweiligen Punkten als Attribute zugewiesen. Sind für eine Kulturgruppe keine Rückwärtswahrscheinlichkeiten berechenbar, bleibt die Prognose für die zugehörigen Punkte fehlend.
+
+Aus der vollständigen Wahrscheinlichkeitsverteilung werden je Kulturgruppe von 2017 die vier Kennzahlen zur Prognoseunsicherheit (die höchste Klassenwahrscheinlichkeit, die Differenz zwischen den beiden höchsten Klassenwahrscheinlichkeiten, die Entropie und die Summe der drei höchsten Wahrscheinlichkeiten) berechnet und den entsprechenden Punkten zugewiesen.
+
+Für die Auswertung werden die Punkte nach ihrer wahrscheinlichsten Kulturgruppe für 2016 gezählt.
+
+Auf Ebene der Nutzungsgruppen werden die Wahrscheinlichkeiten aller zugehörigen Kulturgruppen je Nutzungsgruppe summiert. Anschliessend wird geprüft, ob sich die drei Wahrscheinlichkeiten zu 1 addieren. Die wahrscheinlichste Nutzungsgruppe sowie die Wahrscheinlichkeiten für Ackerland, Kunstwiese und Dauergrünland werden als weitere Punktattribute gespeichert.
+
+### Vergleich mit der Arealstatistik
+
+Für den Vergleich mit der Arealstatistik wird zunächst das Flugjahr der Luftbilder überprüft, auf denen die Erhebung 2013/18 beruht. Anhand des Flugjahres werden zwei Vergleichsdatensätze gebildet. Für Punkte mit Flugjahr 2016 wird die rekonstruierte Kulturgruppe mit der Arealstatistik verglichen. Für Punkte mit Flugjahr 2017 wird die aus den landwirtschaftlichen Nutzungsflächen übernommene Kulturgruppe desselben Jahres direkt mit der Arealstatistik verglichen.
+
+Der Vergleich erfolgt auf Ebene der 17 Klassen der Arealstatistik-Standardnomenklatur des BFS (NOAS04_17, im Folgenden AS17). Die Kulturgruppen werden mithilfe der Zuordnungstabelle in AS17-Klassen überführt. Ist einer Kulturgruppe mehr als eine AS17-Klasse zugeordnet, wird die Klasse mit den meisten zugehörigen Nutzungscodes gewählt. So werden die Fruchtfolgegruppen einschliesslich Kunstwiese und Brache der Klasse 7 «Ackerland» zugeordnet. Dauergrünland wird der Klasse 8 «Naturwiesen und Heimweiden» zugeordnet. Die Klasse 9 «Alpwirtschaftsflächen» kann daher auf Ebene der Kulturgruppen nicht separat abgebildet werden.
+
+Für 2016 wird die wahrscheinlichste Kulturgruppe (Top 1) in eine AS17-Klasse überführt. Für 2017 wird die beobachtete Kulturgruppe entsprechend zugeordnet. Anschliessend wird für jeden Punkt geprüft, ob die zugeordnete Klasse mit der Klasse der Arealstatistik übereinstimmt. Die Übereinstimmungsquote entspricht dem Anteil der übereinstimmenden Punkte an allen vergleichbaren Punkten. Fehlt eine Klassenangabe in einer der beiden Quellen, wird der Punkt bei der Berechnung der Quote weggelassen.
+
+Für beide Jahre werden absolute und relative Konfusionsmatrizen erstellt. Die Zeilen geben die AS17-Klasse der Rekonstruktion beziehungsweise der Nutzungsflächen an, die Spalten die Klasse der Arealstatistik. Die Übereinstimmungsquote je Klasse ergibt sich aus der Anzahl übereinstimmender Punkte geteilt durch die Anzahl vergleichbarer Punkte in der jeweiligen Zeile. Für «Ackerland» wird beispielsweise berechnet, welcher Anteil der als Ackerland rekonstruierten Punkte auch in der Arealstatistik als Ackerland erfasst ist.
+
+Für 2016 wird zusätzlich untersucht, wie die Übereinstimmung mit der Prognoseunsicherheit zusammenhängt. Dazu werden die Übereinstimmungsquoten getrennt nach Intervallen der Top-1-Wahrscheinlichkeit und der normalisierten Shannon-Entropie berechnet.
+
+In einem zweiten Ansatz werden zuerst die Wahrscheinlichkeiten aller Kulturgruppen je AS17-Klasse summiert. Anschliessend wird die AS17-Klasse mit der höchsten Gesamtwahrscheinlichkeit gewählt. So kann «Ackerland» insgesamt am wahrscheinlichsten sein, obwohl Dauergrünland die wahrscheinlichste einzelne Kulturgruppe ist. Abschliessend werden die Übereinstimmungsquoten beider Ansätze auf denselben vergleichbaren Punkten gegenübergestellt.
+
+#### Aufbereitung Arealstatistik
+
+- **Skript:** `01_Arealstatistik_aufbereiten.R`
+- **Eingabedaten:**
+  - Zeitreihe Arealstatistik (`arealstatistik-zeitreihe_2056.gpkg`)
+  - Aktuelle Arealstatistik (`arealstatistik_aktuell_2056.gpkg`)
+- **Ausgabe:** Aggregierte Arealstatistik (`Arealstatistik_gesamt_2056.gpkg`)
+
+Das Skript führt die Zeitreihe der Arealstatistik (Erhebungen 1979/85 bis 2020/25) und die aktuelle Arealstatistik zu einem Datensatz mit einer Zeile pro Stichprobenpunkt (`RELI`) zusammen. Zuerst wird geprüft, ob beide Datensätze dieselben Punkte enthalten, ob die gemeinsamen Spalten übereinstimmen und ob der aktuelle Stand tatsächlich den Werten der Erhebung 2020/25 bzw. 2013/18 entspricht. Danach werden die Werte des aktuellen Stands als zusätzliche Spalten (`FJakt`, `ASakt_n`, `LCakt_n`, `LUakt_n`) an die Zeitreihe angehängt. Die Spalte `ERHEBUNG_akt` gibt an, aus welcher Erhebung der aktuelle Stand eines Punktes stammt, da die Erhebung 2020/25 noch nicht abgeschlossen ist.
+
+#### Aufbereitung Kulturflächen
+
+- **Skript:** `01_Kulturflächen_aufbereiten.R`
+- **Eingabedaten:**
+  - Kulturflächen Kanton Zürich (`Landwirtschaftliche_Kulturflachen_-Archiv-_-OGD.gpkg`)
+  - Kantonsgrenzen Zürich (`swissBOUNDARIES3D_1_5_LV95_LN02.gpkg`)
+- **Ausgabe:** Aggregierte Kulturflächen Zürich (`Kulturflaechen_aggregiert.gpkg`)
+
+Das Skript fasst die jährlichen Layer der Kulturflächen zu einem Datensatz zusammen, in dem jede Fläche (`gis_nr`) eine Zeile hat und pro Jahr die Kultur (`blw_nr`, `blw_name`) sowie die Betriebsnummer (`farm_id`) als eigene Spalten stehen. Berücksichtigt werden nur Flächen, die vollständig innerhalb der Kantonsgrenze liegen. War eine Fläche in einem Jahr nicht erfasst, steht dort `NA`. Als Geometrie wird jeweils die Form aus dem neusten Jahr übernommen, in dem die Fläche vorkommt.
+
+**Aufbereitung Nutzungsflächen Nordwestschweiz:**
+
+- **Skript:** `01_Nutzungsflaechen_NWS_aufbereiten.R`
+- **Eingabedaten:**
+  - Landwirtschaftliche Nutzungsflächen Modell v2 (`lwb_nutzungsflaechen_v2_0_2056.gpkg`)
+  - Landwirtschaftliche Nutzungsflächen Modell v3 (`lwb_nutzungsflaechen_v3_0_2056.gpkg`)
+  - Kantonsgrenzen (`swissBOUNDARIES3D_1_5_LV95_LN02.gpkg`)
+- **Ausgabe:** Nutzungsflächen Nordwestschweiz (`Nutzungsflaechen_NWS_2056.gpkg`)
+
+Das Skript führt die Nutzungsflächen aus den beiden Datenmodellen v2 und v3 zu einem Datensatz zusammen. Vorher werden die Bezeichnungen von v2 an jene von v3 angeglichen, weil v2 bei einigen Codes abgekürzte Namen verwendet. Danach werden nur die Flächen behalten, deren innerer Punkt in den Kantonen Basel-Landschaft, Basel-Stadt oder Solothurn liegt, und die Attribute auf dieselben Namen wie bei den Zürcher Kulturflächen umbenannt (`gis_nr`, `blw_nr`, `blw_name`). Das Attribut `kanton` bezeichnet den Kanton des Betriebs und nicht die Lage der Fläche, deshalb kommen im Gebiet auch Flächen von Betrieben aus anderen Kantonen vor.
+
+**Arealstatistik mit Kulturflächen anreichern:**
+
+- **Skript:** `02_Arealstatistik_mit_Kulturflächen_anreichern.R`
+- **Eingabedaten:**
+  - Aggregierte Arealstatistik (`Arealstatistik_gesamt_2056.gpkg`)
+  - Kulturflächen Kanton Zürich (`Landwirtschaftliche_Kulturflachen_-Archiv-_-OGD.gpkg`)
+  - Kantonsgrenzen Zürich (`swissBOUNDARIES3D_1_5_LV95_LN02.gpkg`)
+  - Zuordnung Nutzungskategorien (`Kulturflaechen_Nutzungskategorien_zugeordnet.csv`)
+- **Ausgabe:** Arealstatistik mit Kulturflächen (`Arealstatistik_Kulturflaechen.gpkg`)
+
+Das Skript überträgt für jeden Arealstatistik-Punkt im Kanton Zürich und jedes Jahr die Kulturfläche, in der der Punkt liegt, mit Flächennummer, Kulturcode und den zugeordneten Kategorien (Erscheinung, Dauer, Fruchtfolge). Dazu werden die Punkte jedes Jahr mit den Originalflächen genau dieses Jahres verschnitten. Liegt ein Punkt in mehreren Flächen, hat die Hauptnutzung Vorrang vor überlagernden Elementen, danach zählt die grössere Fläche. Zusätzlich wird pro Punkt festgehalten, in wie vielen Jahren er in einer Kulturfläche lag.
+
+### Landwirtschaftliche Nutzungskategorien
+
+In den landwirtschaftlichen Kulturflächen ist die angebaute Kultur in den Attributen `blw_nr` (Code) und `blw_name` (Bezeichnung) hinterlegt. Für die Auswertung wurde eine Übersetzungstabelle mit 173 Kulturcodes erstellt. Sie enthält alle im Datensatz vorkommenden Codes sowie weitere, zusätzlich recherchierte Codes. Ein erster Entwurf der Tabelle wurde mit dem Sprachmodell Claude (Anthropic) erstellt. Anschliessend wurde er manuell überprüft und wo nötig korrigiert. Die Tabelle ordnet jede Kultur nach drei Kriterien ein.
+
+Das erste Kriterium ist das **Erscheinungsbild**. Es beschreibt, wie eine mit der jeweiligen Kultur bewirtschaftete Fläche im Sommer aussieht: eher wie ein Acker oder eher wie eine Wiese.
+
+Das zweite Kriterium ist die **Fruchtfolge**. Hier wird festgehalten, ob eine Kultur Teil einer Fruchtfolge ist. Weizen (`blw_nr` 548) gehört beispielsweise zu einer Fruchtfolge, Nussbäume (`blw_nr` 992) hingegen nicht.
+
+Das dritte Kriterium ist die **Dauer** der Nutzung. Dabei wird zwischen *temporären* und *dauerhaften* Kulturen unterschieden.
+
+Diese Einordnung beruht nicht ausschliesslich auf messbaren Kriterien. Sie enthält auch eine subjektive Bewertung. Die Zuordnung ist deshalb als begründete Einschätzung zu verstehen und nicht als objektive Klassierung.
+
+### Räumliche Abbildung der Nutzungsflächen durch die Arealstatistik

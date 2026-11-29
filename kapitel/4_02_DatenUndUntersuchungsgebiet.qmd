@@ -8,6 +8,8 @@ Daten: Arealstatistik, AGIS-Kulturdaten, Parzellen aus der AV
 -->
 ```
 
+Die Untersuchung stützt sich auf jährliche landwirtschaftliche Nutzungsdaten aus den Jahren 2017 bis 2025 sowie auf die Arealstatistik der Erhebungsperiode 2013–2018.
+
 ### Verfügbarkeit landwirtschaftlicher Nutzungsdaten {#sec-tpb-datenverfuegbarkeit}
 
 Um Wechsel zwischen Ackerland und Grünland zu untersuchen, werden Daten benötigt, welche die landwirtschaftliche Nutzung jährlich und räumlich verortet festhalten. In der Schweiz entstehen solche Daten für den Vollzug der Direktzahlungen: Die Kantone erfassen seit Jahrzehnten jährlich die Kulturen der landwirtschaftlichen Betriebe als Grundlage für die Berechnung der Beiträge.
@@ -20,7 +22,7 @@ Seit 2024 werden die Kulturdaten schweizweit als Kulturflächen mit Geometrie ge
 
 Einzig der Kanton Zürich publiziert die Kulturflächen als Zeitreihe. Der Datensatz *Landwirtschaftliche Kulturflächen (Archiv)* enthält die Nutzungsflächen der Betriebe ab 2017 als Polygone mit Kulturcode [@zotero-item-229]. Er bildet die Datengrundlage dieser Arbeit, weshalb sich das Untersuchungsgebiet auf den Kanton Zürich fokussiert. Anhand dieser Zeitreihe kann untersucht werden, wie die Fruchtfolge sich Typisieren lässt, insbesondere in bezug auf die Kunstwiesen.
 
-Um zu untersuchen, wie die {{< acr AS>}} diese Kulturflächen interpretiert, müssen beide Datensätze für dasselbe Jahr räumlich miteinander verglichen werden. Im Kanton Zürich liegen die Erhebungen der {{< acr AS>}} jedoch nur für wenige Punkte im selben Zeitraum wie die Kulturflächen vor (@fig-zv-AS-KF).
+Um zu untersuchen, wie die {{< acr AS>}} diese Kulturflächen interpretiert, müssen beide Datensätze für dasselbe Jahr räumlich miteinander verglichen werden. Im Kanton Zürich liegen die Erhebungen der {{< acr AS>}} jedoch nur für wenige Punkte im selben Zeitraum wie die Kulturflächen vor (@fig-zv-AS-KF). Um zusätzliche Stichprobenpunkte in den Vergleich einzubeziehen, werden deren Kulturarten für das Jahr 2016 mithilfe einer Markov-Kette rekonstruiert (siehe @sec-rekon_2016).
 
 Seit dem 31.08.2026 ist die {{< acr AS>}} 2025 auch für die Kantone Basel-Landschaft, Basel-Stadt und Solothurn verfügbar [BFS -@zotero-item-240]. Die Luftbilder dieser Kantone wurden 2024 aufgenommen, also im ersten Jahr, in dem die Kulturflächen schweizweit mit Geometrie geführt werden. Ein Vergleich mit den schweizweiten Kulturflächen wäre damit grundsätzlich möglich. Da von diesen jedoch nur der Jahresstand 2025 öffentlich zugänglich ist, fehlt hier die zeitliche Überlappung (@fig-zv-AS-KF).
 
@@ -32,6 +34,3 @@ Seit dem 31.08.2026 ist die {{< acr AS>}} 2025 auch für die Kantone Basel-Lands
 ### Versendete Datensätze
 
 | Datensatz \| Quelle \| Verwendung \|
-
-
-
