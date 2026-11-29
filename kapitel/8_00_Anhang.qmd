@@ -1,21 +1,25 @@
 # Anhang {#sec-anhang .unnumbered}
 
+```{=html}
 <!--
 - Zuordnungstabellen
 - Datenschema
 - Link Repository, Hinweise zur Reproduzierbarkeit
 - wer hat welches Kapitel geschrieben
 -->
+```
 
 Der Anhang enthält ergänzende Tabellen und Abbildungen, auf die im Text verwiesen wird.
 
 ## Teilprojekt A: Effekt der Revision {#sec-anhang-revision .unnumbered}
 
+```{=html}
 <!--
 ACHTUNG: Bilder und Tabellen aktualisieren sich NICHT automatisch!
 Bilder von Hand aus Analyse-Repo kopieren,
 Tabellen (CSV) von Hand aus Analyse-Repo kopieren.
 -->
+```
 
 Die folgenden Tabellen und Abbildungen ergänzen @sec-revision-effekt.
 
@@ -79,3 +83,25 @@ Die Abbildungen zeigen die Übergangsmatrizen vor und nach der Revision sowie de
 
 ![Übergangsmatrizen, 4 Hauptbereiche](kapitel/images/Revision/matrizen_4_klassen.png){#fig-anhang-matrizen-4 width="16cm"}
 
+## Teilprojekt B: Wechsel zwischen Ackerland und Grünland {#sec-anhang-tpb .unnumbered}
+
+### Übersetzungstabelle der Kulturcodes {#sec-anhang-kulturcodes .unnumbered}
+
+@tbl-anhang-kulturcodes zeigt die Einordnung aller 173 Kulturcodes nach den vier Kriterien aus @sec-tpb-nutzungskategorien. Codes ohne bestimmte Nutzung und überlagernde Bäume haben keine Angabe zu Fruchtfolge und Kulturgruppe.
+
+```{r}
+#| echo: false
+#| label: tbl-anhang-kulturcodes
+#| tbl-colwidths: [6, 38, 20, 10, 10, 16]
+#| tbl-cap: "Übersetzungstabelle der Kulturcodes (`blw_nr`). Ein Strich (–) bedeutet keine Angabe."
+
+# Zuordnungstabelle aus der Datenaufbereitung, Kopie in tabellen/Agrarflaechen
+kulturcodes <- read.csv2("tabellen/Agrarflaechen/Kulturflaechen_Nutzungskategorien_zugeordnet.csv",
+                         fileEncoding = "UTF-8-BOM", colClasses = "character")
+kulturcodes <- kulturcodes[, c("blw_nr", "blw_name", "Erscheinung", "Fruchtfolge", "Dauer", "Kulturgruppe")]
+kulturcodes$blw_name <- gsub("\\s+", " ", kulturcodes$blw_name)   # doppelte Leerzeichen entfernen
+kulturcodes[kulturcodes == ""] <- NA
+options(knitr.kable.NA = "–")   # leere Felder als Strich anzeigen
+knitr::kable(kulturcodes, align = "rlllll",
+             col.names = c("Code", "Kultur", "Erscheinungsbild", "Fruchtfolge", "Dauer", "Kulturgruppe"))
+```

@@ -59,3 +59,14 @@ rsconnect/
 *.pdf
 *.html
 !kapitel/images/**/*.html
+
+# LaTeX-/Quarto-Zwischendateien (beim Rendern erzeugt)
+*.aux
+*.log
+*.toc
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.tex
+*_files/

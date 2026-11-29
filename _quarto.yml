@@ -46,6 +46,8 @@ format:
       text: |
         % Titelseite
         \usepackage{xcolor}
+        % Bildpfade auch beim Rendern einzelner Kapitel (Arbeitsordner kapitel/) finden
+        \graphicspath{{./}{../}}
         \definecolor{akzent}{RGB}{25,56,113}
         \definecolor{grautext}{RGB}{90,90,90}
         \definecolor{graulinie}{RGB}{200,200,200}
