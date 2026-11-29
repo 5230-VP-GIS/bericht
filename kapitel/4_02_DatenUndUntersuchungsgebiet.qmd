@@ -1,14 +1,6 @@
 ## Daten und Untersuchungsgebiet {#sec-tpb-daten}
 
-```{=html}
-<!--
-Kanton Zürich, welcher Zeitraum?
-
-Daten: Arealstatistik, AGIS-Kulturdaten, Parzellen aus der AV
--->
-```
-
-Die Untersuchung stützt sich auf jährliche landwirtschaftliche Nutzungsdaten aus den Jahren 2017 bis 2025 sowie auf die Arealstatistik der Erhebungsperiode 2013–2018.
+Die Untersuchung stützt sich auf die landwirtschaftlichen Nutzungsflächen des Kantons Zürich aus den Jahren 2017 bis 2025 und der Nordwestschweiz aus dem Jahr 2025 sowie auf die Arealstatistik der Erhebungsperioden 2013/18 und 2020/25.
 
 ### Verfügbarkeit landwirtschaftlicher Nutzungsdaten {#sec-tpb-datenverfuegbarkeit}
 
@@ -30,7 +22,21 @@ Seit dem 31.08.2026 ist die {{< acr AS>}} 2025 auch für die Kantone Basel-Lands
 
 ### Untersuchungsgebiete
 
+Die Untersuchung umfasst damit zwei Gebiete (@fig-untersuchungsgebiete-agrar): den Kanton Zürich, für den die Kulturflächen als Zeitreihe vorliegen, sowie die Nordwestschweiz mit den Kantonen Basel-Landschaft, Basel-Stadt und Solothurn, in denen die {{< acr AS >}} mit Flugjahr 2024 bereits erhoben wurde.
 
-### Versendete Datensätze
+![Untersuchungsgebiete Kanton Zürich und Nordwestschweiz (NWS: Kantone Basel-Landschaft, Basel-Stadt und Solothurn)](kapitel/images/Agrarflaechen/Untersuchungsgebiet_AGRAR.png){#fig-untersuchungsgebiete-agrar width="60%"}
 
-| Datensatz \| Quelle \| Verwendung \|
+### Verwendete Datensätze
+
+Für die Analyse werden die Stichprobenpunkte der {{< acr AS >}} mit den landwirtschaftlichen Nutzungsflächen beider Untersuchungsgebiete verknüpft. @tbl-agrar-daten gibt einen Überblick über die dafür verwendeten Datensätze, ihre Quellen und ihren Zweck.
+
+| Datensatz | Quelle | Verwendung |
+|--------------------|------------------------|----------------------------|
+| AS Zeitreihe | [BFS -@zotero-item-268] | Alle Erhebungen pro Punkt seit 1979/85 |
+| AS aktueller Stand | [BFS -@bundesamt_fur_statistik_bfs_arealstatistik_2026] | Jüngster Stand pro Punkt, inkl. Flugjahr 2024 in der NWS |
+| Landwirtschaftliche Kulturflächen (Archiv) | [@zotero-item-229] | Nutzungsflächen Kanton Zürich 2017–2025 |
+| Nutzungsflächen (Datenmodell v2 / v3) | [KGK -@zotero-item-241] | Nutzungsflächen NWS 2025, inkl. Nachbarkantone |
+| Kantonsgrenzen (swissBOUNDARIES3D) | [swisstopo -@zotero-item-269] | Eingrenzung der NWS, Karte der Untersuchungsgebiete |
+| Übersetzungstabelle Kulturcodes | eigene Erstellung (@tbl-anhang-kulturcodes) | Kulturcode → Erscheinungsbild, Fruchtfolge, Dauer, Kulturgruppe |
+
+: Verwendete Datensätze {#tbl-agrar-daten}
