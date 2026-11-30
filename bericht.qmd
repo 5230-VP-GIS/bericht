@@ -1,9 +1,9 @@
 ---
 title: |
-  Einflüsse von Revision und\
-  Agrarnutzungswechseln auf die\
-  CO~2~-Bilanz der Schweiz
-subtitle: "Die Arealstatistik als Datengrundlage des Treibhausgasinventars"
+  Revision der Arealstatistik\
+  und Agrarnutzungswechsel:\
+  Einfluss auf die CO~2~-Bilanz der Schweiz
+subtitle: "Zwei Analysen zur Arealstatistik als Grundlage des Treibhausgasinventars"
 author:
   - Aurelia Weickgenannt
   - Melanie Schiefermüller

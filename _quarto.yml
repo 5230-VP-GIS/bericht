@@ -58,19 +58,17 @@ format:
           \sffamily\centering
           \includegraphics[height=1.0cm]{kapitel/images/logo.png}\par
           \vspace{2.2cm}
-          {\color{akzent}\small\bfseries P\,R\,O\,J\,E\,K\,T\,B\,E\,R\,I\,C\,H\,T\par}
+          {\color{grautext}\small\bfseries P\,R\,O\,J\,E\,K\,T\,B\,E\,R\,I\,C\,H\,T\par}
           \vspace{0.15cm}
           {\color{grautext}\small 5230 Geoinformation und Raumanalyse II\par}
           \vspace{0.9cm}
-          {\fontsize{26pt}{32pt}\selectfont\bfseries \@title\par}
-          \vspace{0.6cm}
-          {\color{akzent}\rule{2cm}{2pt}\par}
-          \vspace{0.6cm}
+          {\fontsize{24pt}{30pt}\selectfont\bfseries \@title\par}
+          \vspace{0.9cm}
           {\large\color{grautext} \@subtitle\par}
           \vfill
-          \includegraphics[width=0.62\textwidth,height=9cm,keepaspectratio]{kapitel/images/Titelbild.png}\par
+          \includegraphics[width=0.8\textwidth,height=10cm,keepaspectratio]{kapitel/images/Titelbild.png}\par % breiter, damit die Seite nicht schmal wirkt
           \vfill
-          {\def\and{\unskip\enspace\textcolor{akzent}{\textbullet}\enspace}\normalsize \@author\par}
+          {\def\and{\unskip,\enspace}\normalsize \@author\par}
           \vspace{0.35cm}
           {\color{graulinie}\rule{\textwidth}{0.5pt}\par}
           \vspace{0.25cm}
