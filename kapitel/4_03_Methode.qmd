@@ -47,6 +47,9 @@ Diese Einordnung beruht nicht ausschliesslich auf messbaren Kriterien. Sie enth�
 
 ### Räumliche Abbildung der Nutzungsflächen durch die Arealstatistik
 
+::: {.callout-warning title="TODO"}
+Abschnitt noch schreiben.
+:::
 
 ### Rekonstuktion der landwirtschaftlichen Kulturflächen im 2016 {#sec-rekon_2016}
 
