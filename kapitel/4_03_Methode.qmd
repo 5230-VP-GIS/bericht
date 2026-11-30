@@ -47,9 +47,7 @@ Diese Einordnung beruht nicht ausschliesslich auf messbaren Kriterien. Sie enth�
 
 ### Räumliche Abbildung der Nutzungsflächen durch die Arealstatistik
 
-::: {.callout-warning title="TODO"}
-Abschnitt noch schreiben.
-:::
+Bevor die {{< acr AS >}} mit den Nutzungsflächen verglichen wird, wird geprüft, wie gut sie die landwirtschaftliche Fläche überhaupt abbildet. Die Prüfung erfolgt in der Nordwestschweiz, da dort beide Quellen fast zeitgleich vorliegen (Flugjahr 2024 der {{< acr AS >}}, Nutzungsflächen 2025). Unterschiede gehen deshalb vor allem auf die Erfassung durch die {{< acr AS >}} zurück und kaum auf echte Nutzungsänderungen. Im Kanton Zürich ist diese Prüfung nicht möglich, da die Nutzungsflächen im entsprechenden Zeitraum noch im Aufbau waren. Die Nutzungsflächen dienen als Referenz. Als Agrarfläche gelten die Hauptnutzungen der landwirtschaftlichen Nutzfläche (`blw_nr` 500–898) und der Sömmerungsweiden (930), ohne Wald und überlagernde Elemente. Auf der Seite der {{< acr AS >}} entspricht dies dem Hauptbereich Landwirtschaft (Klassen 6–9 der AS17). Für jeden Stichprobenpunkt wird festgestellt, ob er auf einer Agrarfläche liegt und ob die {{< acr AS >}} ihn als Landwirtschaft klassiert. Daraus ergeben sich übereinstimmende, nicht erkannte und zusätzlich als Landwirtschaft erfasste Punkte. Da jeder Punkt einer Hektare entspricht, lässt sich die Differenz der Flächensummen vollständig in diese Anteile und die Abweichung durch die Stichprobe zerlegen. Die nicht erkannten und die zusätzlichen Punkte werden anschliessend nach Kulturcode beziehungsweise nach Klasse der {{< acr AS >}} aufgeschlüsselt.
 
 ### Rekonstuktion der landwirtschaftlichen Kulturflächen im 2016 {#sec-rekon_2016}
 
