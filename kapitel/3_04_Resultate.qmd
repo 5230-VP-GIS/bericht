@@ -53,7 +53,7 @@ Zuerst werden die Korrekturen nach Hangneigung und Bauzone verglichen, dann die 
 
 Die Karte zeigt die Korrekturen 2018 und die geänderten Übergänge AS09 → AS18 pro Sechseck (@fig-revision-karte). Hohe Anteile korrigierter Punkte liegen vor allem im Luzerner Mittelland, in Basel und in Teilen von Basel-Landschaft, tiefe im Aargau, im Jura und im Süden von Luzern. Innerhalb von Luzern unterscheiden sich Norden und Süden besonders stark. Bei den geänderten Übergängen liegt der Aargau fast durchgehend in den unteren Klassen. In den übrigen Kantonen wechseln hohe und tiefe Werte, ohne dass ein Kanton als Ganzes auffällt.
 
-![Korrekturen 2018 und geänderte Übergänge AS09 → AS18 pro Sechseck von 5 km](kapitel/images/Revision/revision_karte_hex.png){#fig-revision-karte width="16cm"}
+![Korrekturen 2018 und geänderte Übergänge AS09 → AS18 pro Sechseck (5 km breit, rund 22 km²)](kapitel/images/Revision/revision_karte_hex.png){#fig-revision-karte width="16cm"}
 
 ### Wirkung auf die CO~2~-Bilanz {#sec-revision-res-co2}
 
