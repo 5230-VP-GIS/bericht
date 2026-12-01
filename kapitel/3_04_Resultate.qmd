@@ -50,9 +50,9 @@ Zuerst werden die Korrekturen nach Hangneigung und Bauzone verglichen, dann die 
 
 **Kantone:** Bei den Korrekturen liegen Basel-Stadt, Basel-Landschaft und Luzern eher hoch, Aargau und Jura eher tief. Die Werte reichen von 2.6 % im Aargau bis 5.3 % in Basel-Stadt. Bei den geänderten Übergängen liegen über alle Perioden alle Kantone bei 12–13 %, nur der Aargau bei 8 % (@tbl-anhang-kanton im Anhang). In der Periode AS09 → AS18 liegt der Aargau auch in den Flugjahren 2015 und 2016 tiefer als Luzern, das in denselben Jahren beflogen wurde (9–11 % gegenüber 18–19 %, @tbl-anhang-flugjahr im Anhang).
 
-Die Karte zeigt die Korrekturen 2018 und die geänderten Übergänge AS09 → AS18 pro Sechseck (@fig-revision-karte). Hohe Anteile korrigierter Punkte liegen vor allem im Luzerner Mittelland, in Basel und in Teilen von Basel-Landschaft, tiefe im Aargau, im Jura und im Süden von Luzern. Innerhalb von Luzern unterscheiden sich Norden und Süden besonders stark. Bei den geänderten Übergängen liegt der Aargau fast durchgehend in den unteren Klassen. In den übrigen Kantonen wechseln hohe und tiefe Werte, ohne dass ein Kanton als Ganzes auffällt.
+Auf der Karte liegen hohe Anteile korrigierter Punkte vor allem im Luzerner Mittelland, in Basel und in Teilen von Basel-Landschaft, tiefe im Aargau, im Jura und im Süden von Luzern (@fig-revision-karte). Innerhalb von Luzern unterscheiden sich Norden und Süden besonders stark. Bei den geänderten Übergängen liegt der Aargau fast durchgehend in den unteren Klassen. In den übrigen Kantonen wechseln hohe und tiefe Werte, ohne dass ein Kanton als Ganzes auffällt.
 
-![Korrekturen 2018 und geänderte Übergänge AS09 → AS18 pro Sechseck (5 km breit, rund 22 km²)](kapitel/images/Revision/revision_karte_hex.png){#fig-revision-karte width="16cm"}
+![Anteil korrigierter Punkte 2018 (links) und geänderter Übergänge AS09 → AS18 (rechts) pro Sechseck (5 km breit, rund 22 km²)](kapitel/images/Revision/revision_karte_hex.png){#fig-revision-karte width="16cm"}
 
 ### Wirkung auf die CO~2~-Bilanz {#sec-revision-res-co2}
 
