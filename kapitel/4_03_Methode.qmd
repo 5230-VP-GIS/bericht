@@ -47,7 +47,6 @@ Diese Einordnung beruht nicht ausschliesslich auf messbaren Kriterien. Sie enth�
 
 ### Räumliche Abbildung der Nutzungsflächen durch die Arealstatistik
 
-
 ### Rekonstuktion der landwirtschaftlichen Kulturflächen im 2016 {#sec-rekon_2016}
 
 Die Rekonstruktion der landwirtschaftlichen Kulturflächen erfolgt mit einer Markov-Kette erster Ordnung. Dabei wird die Landnutzung einer Fläche als diskreter Zustand aufgefasst, dessen Wert im nächsten Zeitschritt nur vom aktuellen Zustand abhängt (Markov-Eigenschaft). Die Wahrscheinlichkeiten für den Wechsel zwischen den einzelnen Kulturarten werden in einer Übergangsmatrix festgehalten [@iaconoMarkovChainModel2015]. Dieser Ansatz eignet sich für die Landwirtschaft besonders gut, da Fruchtfolgen und Landnutzungswechsel typischerweise stark vom Vorjahr abhängen und Markov-Ketten bereits etabliert zur Modellierung solcher Abfolgen eingesetzt werden [@campilloMarkovModelLand2011]. Zudem lassen sich die Übergangswahrscheinlichkeiten empirisch aus beobachteten Daten ableiten und zur Erzeugung konkreter Kultursequenzen verwenden [@aurbacherGeneratingCropSequences2011]. Das Modell ist vergleichsweise einfach und liefert auch bei begrenzter Datenlage nachvollziehbare Ergebnisse [@wengLandUseChange2002]. Als Einschränkung ist zu beachten, dass die Markov-Kette räumliche Zusammenhänge nicht abbildet und eine zeitlich konstante Übergangsmatrix voraussetzt [@iaconoMarkovChainModel2015].
@@ -62,7 +61,7 @@ Die beobachteten Übergänge werden über alle Jahrespaare zusammengezählt. In 
 
 Das verwendete Markov-Modell erster Ordnung schätzt die Kulturgruppe von 2016 anhand der Kulturgruppe von 2017. Dabei wird angenommen, dass die aus den Jahren 2017 bis 2025 geschätzten Übergangswahrscheinlichkeiten auch für den Übergang von 2016 auf 2017 repräsentativ sind.
 
-#### Markov Modell
+#### Markov Modell {#sec-markov}
 
 Die im vorherigen Schritt berechnete rückwärtsgerichtete Übergangsmatrix bildet die Grundlage für die Prognose der Kulturgruppe im Vorjahr. Für eine bekannte Kulturgruppe wird die entsprechende Spalte der Matrix ausgelesen. Liegt beispielsweise an einem Arealstatistik-Punkt im bekannten Jahr die Kulturgruppe «Kunstwiese» vor, enthält diese Spalte die Wahrscheinlichkeiten aller Kulturgruppen, die am selben Punkt im Vorjahr vorgelegen haben könnten.
 
@@ -76,7 +75,7 @@ Die drei Modellfunktionen werden in einer separaten R-Datei gespeichert. Dadurch
 
 Zur Validierung des Markov-Modells im Kanton Zürich werden die Kulturgruppen des Jahres 2021 anhand der bekannten Kulturgruppen von 2022 rekonstruiert. Für die Berechnung der rückwärtsgerichteten Übergangsmatrix werden alle Jahresübergänge ohne Beteiligung des Validierungsjahres 2021 verwendet. Die Übergänge 2020/2021 und 2021/2022 bleiben bei der Berechnung der Matrix unberücksichtigt. In die Validierung gehen Arealstatistik-Punkte ein, für die sowohl 2021 als auch 2022 eine der zwölf berücksichtigten Kulturgruppen vorliegt.
 
-Mithilfe der Markov-Funktionen (siehe Kapitel …) werden je nach Kulturgruppe im Jahr 2022 bis zu drei mögliche Kulturgruppen für 2021 prognostiziert. Die Prognosen und ihre Wahrscheinlichkeiten werden den jeweiligen Validierungspunkten zugeordnet und mit der tatsächlich beobachteten Kulturgruppe von 2021 verglichen. Die Top-1-, Top-2- und Top-3-Trefferquoten geben an, bei welchem Anteil der Punkte die beobachtete Kulturgruppe auf Rang 1, unter den ersten zwei beziehungsweise unter den ersten drei Prognosen liegt. Punkte ohne mögliche Prognose zählen als nicht getroffen. Als Referenz dient ein Modell, das für 2021 dieselbe Kulturgruppe wie 2022 annimmt. Für einen direkten Vergleich der beiden Modelle mit je einer Vorhersage pro Punkt wird die Top-1-Trefferquote der Trefferquote des Referenzmodells gegenübergestellt.
+Mithilfe der Markov-Funktionen (siehe Kapitel @sec-markov) werden je nach Kulturgruppe im Jahr 2022 bis zu drei mögliche Kulturgruppen für 2021 prognostiziert. Die Prognosen und ihre Wahrscheinlichkeiten werden den jeweiligen Validierungspunkten zugeordnet und mit der tatsächlich beobachteten Kulturgruppe von 2021 verglichen. Die Top-1-, Top-2- und Top-3-Trefferquoten geben an, bei welchem Anteil der Punkte die beobachtete Kulturgruppe auf Rang 1, unter den ersten zwei beziehungsweise unter den ersten drei Prognosen liegt. Punkte ohne mögliche Prognose zählen als nicht getroffen. Als Referenz dient ein Modell, das für 2021 dieselbe Kulturgruppe wie 2022 annimmt. Für einen direkten Vergleich der beiden Modelle mit je einer Vorhersage pro Punkt wird die Top-1-Trefferquote der Trefferquote des Referenzmodells gegenübergestellt.
 
 Zusätzlich wird die Prognose auf Ebene der drei Nutzungsgruppen Ackerland, Kunstwiese und Dauergrünland beurteilt. Dazu werden die Wahrscheinlichkeiten der jeweils zugehörigen Kulturgruppen summiert. Die Nutzungsgruppe mit der höchsten summierten Wahrscheinlichkeit wird als Prognose gewählt und mit der beobachteten Nutzungsgruppe von 2021 verglichen.
 
@@ -88,7 +87,7 @@ Für die Rekonstruktion der Kulturgruppen im Jahr 2016 wird die rückwärtsgeric
 
 Einbezogen werden Arealstatistik-Punkte, denen im Jahr 2017 eine der elf Kulturgruppen der Fruchtfolgeflächen oder Dauergrünland zugeordnet ist. Punkte, die im Jahr 2017 keine Kulturgruppe haben, werden ausgeschlossen. Liegt die Kulturgruppenzuordnung beispielsweise erst im Jahr 2018 oder 2019 vor, wäre eine Rekonstruktion über mehrerer Jahresübergänge erforderlich.
 
-Für jede 2017 vorkommende Kulturgruppe werden mithilfe der Markov-Funktionen (siehe Kapitel …) bis zu drei wahrscheinliche Kulturgruppen für 2016 ermittelt und mit ihren Wahrscheinlichkeiten den jeweiligen Punkten als Attribute zugewiesen. Sind für eine Kulturgruppe keine Rückwärtswahrscheinlichkeiten berechenbar, bleibt die Prognose für die zugehörigen Punkte fehlend.
+Für jede 2017 vorkommende Kulturgruppe werden mithilfe der Markov-Funktionen (siehe Kapitel @sec-markov) bis zu drei wahrscheinliche Kulturgruppen für 2016 ermittelt und mit ihren Wahrscheinlichkeiten den jeweiligen Punkten als Attribute zugewiesen. Sind für eine Kulturgruppe keine Rückwärtswahrscheinlichkeiten berechenbar, bleibt die Prognose für die zugehörigen Punkte fehlend.
 
 Aus der vollständigen Wahrscheinlichkeitsverteilung werden je Kulturgruppe von 2017 die vier Kennzahlen zur Prognoseunsicherheit (die höchste Klassenwahrscheinlichkeit, die Differenz zwischen den beiden höchsten Klassenwahrscheinlichkeiten, die Entropie und die Summe der drei höchsten Wahrscheinlichkeiten) berechnet und den entsprechenden Punkten zugewiesen.
 
