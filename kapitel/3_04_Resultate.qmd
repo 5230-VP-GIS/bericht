@@ -22,16 +22,15 @@ die PNG von Hand aus Revision/output/figures nach kapitel/images/Revision kopier
 | AS97 → AS09 | 29580 | 31409 | 1.5 | 2.2 | 11.1 |
 | AS09 → AS18 | 31637 | 34206 | 2.2 | 3.3 | 16.0 |
 
-: Kennzahlen pro Periode: Wechsel vor und nach der Revision, Anteil korrigierter CC im Anfangs- und Endjahr und Anteil geänderter Übergänge an den Punkten mit Wechsel
+: Kennzahlen pro Periode: Wechsel vor und nach der Revision, Anteil korrigierter CC im Anfangs- und Endjahr und Anteil geänderter Übergänge an den Punkten mit Wechsel {#tbl-revision-perioden}
 
-***Entwurf: Stichworte noch in Fliesstext umwandeln und Zahlen prüfen***
+**Korrigierte Punkte:** Je jünger die Erhebung, desto mehr Punkte wurden korrigiert (@fig-revision-punkte, oben). In den 72 Grundkategorien weichen in 1979/85 8'177 Punkte ab (1.6 %), in 2013/18 22'531 (4.4 %). In den 17 Klassen sind es in 2013/18 noch 14'298 Punkte, gut ein Drittel der Korrekturen bleibt also innerhalb einer Klasse. Zählt man jeden Punkt nur in der Erhebung, in der er zum ersten Mal abweicht (unten), weichen insgesamt 22'541 Punkte (4.4 %) mindestens einmal ab. Davon weicht gut ein Drittel bereits in 1979/85 ab (8'177), ein weiteres Drittel erst in 2013/18 (7'376).
 
-- Korrigierte Punkte (@fig-revision-punkte): am meisten in 2013/18, am wenigsten in 1979/85; feinere Stufe (72) = mehr Korrekturen als 17 Klassen
-- CC korrigiert im Endjahr: 1.5 % (AS85 → AS97) bis 3.3 % (AS09 → AS18) der Punkte
-- Übergänge mit Wechsel geändert: 5.0 % → 11.1 % → 16.0 % (AS09 → AS18 = jeder sechste)
-- Art der Änderung (über alle Perioden): 65 % neue Wechsel, 19 % entfernt, 16 % andere Klasse → Revision erhöht die Flächenänderungen
-- Matrizen (@fig-revision-matrizen-cc): grösste Differenzen bei Acker (21) ↔ Grünland (31) und innerhalb Siedlung (5x); in Abbildung prüfen
-- Hypothese «vor allem jüngste Periode» bestätigt
+**Kennzahlen pro Periode:** Nach der Revision gibt es in jeder Periode mehr Wechsel als vorher, in AS09 → AS18 rund 8 % mehr (34'206 statt 31'637, @tbl-revision-perioden). Der Anteil der Punkte, deren {{< acr CC >}} im Endjahr korrigiert wurde, steigt von 1.5 % (AS85 → AS97) auf 3.3 % (AS09 → AS18). Bei den Übergängen ist der Anstieg deutlich stärker: Der Anteil geänderter Übergänge steigt von 5.0 % über 11.1 % auf 16.0 % der Wechsel. In AS09 → AS18 ist damit jeder sechste Übergang mit Wechsel von der Revision betroffen. Weil in einer Periode nur 6–7 % der Punkte überhaupt wechseln, fällt eine Korrektur weniger Punkte bei den Übergängen stark ins Gewicht.
+
+Über alle Perioden sind 65 % der geänderten Übergänge neue Wechsel, die es nur nach der Revision gibt. 19 % sind Wechsel, die durch die Revision wegfallen, und rund 15 % Wechsel mit anderer Anfangs- oder End-{{< acr CC >}}. Die Revision fügt also deutlich mehr Wechsel hinzu, als sie entfernt.
+
+**Übergangsmatrizen:** Die Differenzmatrizen zeigen in allen drei Perioden dasselbe Muster (@fig-revision-matrizen-cc). Die grösste Zunahme hat der Übergang Ackerland → Dauergrünland (+313, +1'388 und +1'017 Punkte), gleichzeitig nehmen die Punkte ab, die Ackerland bleiben (−1'200, −2'553 und −3'569). In AS09 → AS18 kommen weitere neue Wechsel hinzu, vor allem Dauergrünland → Ackerland (+396), Kraut- und Strauchvegetation in Siedlungen → Bäume in Siedlungen (+129), Dauergrünland → Feldgehölze (+125) und produktiver Wald → Dauergrünland (+103). Abnahmen ausserhalb der Diagonale sind klein, die grösste beträgt −47 Punkte (Dauergrünland → Gebäude und Anlagen, AS85 → AS97).
 
 ![Revidierte Punkte pro Erhebung und Stufe der NOAS04: oben alle Abweichungen, unten nur die Erhebung, in der ein Punkt zum ersten Mal abweicht](kapitel/images/Revision/exploration_revidierte_punkte.png){#fig-revision-punkte width="15cm"}
 
@@ -59,19 +58,15 @@ Die Karte zeigt die Korrekturen 2018 und die geänderten Übergänge AS09 → AS
 
 @fig-revision-co2-art zeigt, welche Übergangsarten die CO~2~-Bilanz durch die Revision am stärksten verändern. Für AS09 → AS18 zeigt @fig-revision-co2-alluvial, welche Korrekturen wie stark wirken und wie viel sich davon ausgleicht. @fig-revision-co2-matrix stellt pro {{< acr CC >}}-Übergang die Änderung der Fläche der Änderung des CO~2~ gegenüber.
 
-***Entwurf: Stichworte noch in Fliesstext umwandeln und Zahlen prüfen***
+Alle Werte sind relativ angegeben, in Prozent des bewegten CO~2~ vor der Revision, weil die Berechnung gegenüber dem Inventar vereinfacht ist (@sec-revision-methode-kohlenstoff).
 
-- Richtung bleibt: alle Perioden netto Emission, vor und nach Revision
-- Bilanz ändert sich wenig: −1.1 % (AS85 → AS97), −2.3 % (AS97 → AS09), +1.7 % (AS09 → AS18), in % des bewegten CO~2~
-- Gegenläufig: In den beiden älteren Perioden verringert die Revision die Emission, nur in AS09 → AS18 erhöht sie sie. Über 1985–2018 zusammen überwiegt die Verringerung (vereinfachte Rechnung). @fig-revision-co2-alluvial und @fig-revision-co2-matrix zeigen nur AS09 → AS18 und gelten nicht für die ganze Zeitreihe
-- Bewegtes CO~2~ in AS09 → AS18 +8.3 %, wegen der zusätzlichen Wechsel
-- Übergangsarten (@fig-revision-co2-art): mehr Wald → Grünland = mehr Emission (v. a. AS09 → AS18); mehr Acker → Grünland und Grünland → Wald = weniger Emission
-- Gleiche Klassen wie bei den häufigsten Korrekturen (FF-RE-1b)
-- Werte relativ angeben, da Methode vereinfacht (nicht NIR-Zahlen)
-- Alluvial (@fig-revision-co2-alluvial): geänderter Übergang in AS09 → AS18 bei 5'647 Punkten (1.1 % aller Punkte bzw. 16.0 % der Wechsel, @tbl-revision-perioden); Emission und Senke gleichen sich grösstenteils aus, netto +1.7 % des bewegten CO~2~
-- Korrekturen beim Wald (zu Dauergrünland, zu Feldgehölz) fast nur auf der Emissionsseite; Siedlung (Gebäude ↔ Kraut) und Acker ↔ Grünland gleichen sich weitgehend aus → Wald bestimmt das Netto
-- Geteilte Matrix (@fig-revision-co2-matrix): Acker → Dauergrünland mit der grössten Flächenänderung (+1'017 ha = 3.2 % der Wechsel), aber nur −0.8 % CO~2~; Wald → Dauergrünland nur +103 ha (0.3 %), aber +1.6 % CO~2~, fast die ganze Nettoänderung
-- Folgerung: Die grössten Flächenänderungen (FF-RE-1a) sind nicht die mit der grössten CO~2~-Wirkung
+**Bilanz pro Periode:** In allen drei Perioden sind die Übergänge netto eine Emission, vor wie nach der Revision. Die Revision ändert also die Richtung der Bilanz nicht. Die Netto-Bilanz ändert sich um −1.1 % (AS85 → AS97), −2.3 % (AS97 → AS09) und +1.7 % (AS09 → AS18). In den beiden älteren Perioden verringert die Revision die Emission, nur in der jüngsten erhöht sie sie. Über alle drei Perioden zusammen überwiegt die Verringerung (−0.7 %). Stärker als die Bilanz ändert sich die Menge des bewegten CO~2~: Sie nimmt in AS85 → AS97 um 1.1 %, in AS97 → AS09 um 2.2 % und in AS09 → AS18 um 8.3 % zu, ähnlich wie die Zahl der Wechsel.
+
+**Übergangsarten:** In AS09 → AS18 erhöht vor allem Wald → Grünland die Emission (+2.7 %, einschliesslich Feldgehölze), dazu Wald → Siedlung (+0.8 %) und Grünland → Ackerland (+0.3 %, @fig-revision-co2-art). Ackerland → Grünland (−0.9 %), Grünland → Wald (−0.6 %) und Feuchtgebiete → Wald (−0.4 %) verringern sie. Zusammen erhöhen alle Übergangsarten die Emission um 4.3 % und verringern sie um 2.6 %, die Abnahmen gleichen also rund 60 % der Zunahmen aus. In den älteren Perioden wirkt Wald → Grünland schwächer (+0.3 % und +0.5 %), dort überwiegen Ackerland → Grünland (bis −1.3 %) und Siedlung → Siedlung (bis −0.7 %).
+
+**Korrekturen in AS09 → AS18:** Einen geänderten Übergang haben 5'647 Punkte, 1.1 % aller Punkte (@fig-revision-co2-alluvial). Bei 40 davon wurde die Klasse 2009 korrigiert, bei allen übrigen nur die Klasse 2018. Korrekturen, an denen Wald beteiligt ist, betreffen nur 519 dieser Punkte (9 %), erhöhen die Emission aber um 2.4 %. Am stärksten wirken die Korrekturen von Wald zu Dauergrünland und zu Feldgehölz. Die übrigen 5'128 Punkte verringern die Emission um 0.7 %. Bei der Siedlung (Gebäude ↔ Kraut- und Strauchvegetation) und bei Ackerland ↔ Dauergrünland gibt es Korrekturen in beide Richtungen, die sich weitgehend ausgleichen (netto −0.4 % bzw. −0.5 %).
+
+**Fläche und Wirkung pro Übergang:** Die Übergänge mit der grössten Flächenänderung sind nicht jene mit der grössten Wirkung (@fig-revision-co2-matrix). Ackerland → Dauergrünland nimmt um 1'017 ha zu (3.2 % der Wechsel), verringert die Emission aber nur um 0.8 %. Produktiver Wald → Dauergrünland nimmt nur um 103 ha zu (0.3 %), erhöht die Emission aber um 1.6 %, fast so viel wie die ganze Netto-Änderung (+1.7 %). Ähnlich wirkt produktiver Wald → Feldgehölze mit +55 ha (0.2 %) und +0.9 %. Dauergrünland → Ackerland nimmt um 396 ha zu (1.3 %) und erhöht die Emission um 0.3 %.
 
 ![Änderung der CO~2~-Bilanz durch die Revision pro Übergangsart und Periode](kapitel/images/Revision/co2_uebergangsart.png){#fig-revision-co2-art width="16cm"}
 
