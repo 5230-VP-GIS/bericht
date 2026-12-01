@@ -1,0 +1,7 @@
+<!-- Abbildungs- und Tabellenverzeichnis -->
+
+```{=latex}
+\KOMAoptions{listof=totoc}
+\listoffigures
+\listoftables
+```

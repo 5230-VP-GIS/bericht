@@ -28,6 +28,8 @@ date: today
 
 {{< include kapitel/6_00_Literaturverzeichnis.qmd >}}
 
+{{< include kapitel/6_01_Verzeichnisse.qmd >}}
+
 {{< include kapitel/7_00_Hilfsmittelverzeichnis.qmd >}}
 
 {{< include kapitel/8_00_Anhang.qmd >}}

@@ -6,16 +6,35 @@ Verwendete Software mit Version und KI-Tools angeben
 -->
 ```
 
+Das Verzeichnis nennt die verwendeten KI-Hilfsmittel, die Software und die Repositories mit dem Code der Auswertungen.
+
+## KI-Hilfsmittel {.unnumbered}
+
+KI wurde als Hilfsmittel eingesetzt, Inhalte und Ergebnisse wurden von den Autorinnen und Autoren geprüft.
+
+```{=latex}
+\begingroup\renewcommand{\arraystretch}{1.8}
+```
+
 | KI und Version | Einsatzform | Betroffene Teile der Arbeit | Datum |
 |---------------|---------------------------|---------------|---------------|
-| Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Dialogpartner bei der Konzepterstellung: Eingrenzung der Fragestellung, Aufgabenteilung und Zeitplan, Formulierungsvorschläge, Entwürfe für Flussdiagramm und Mockups. Von Autoren/Autorinnen überarbeitet. | Konzept | Oktober 2026 |
-| Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Unterstützung bei der Literaturrecherche (Hinweise auf Dokumente von BFS, BAFU/NIR und IPCC) und beim Zitieren mit Zotero und Quarto. Quellen von Autoren/Autorinnen selbst gelesen und geprüft. | Grundlagen, Literaturverzeichnis | Oktober–November 2026 |
+| Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Dialogpartner bei der Konzepterstellung: Eingrenzung der Fragestellung, Aufgabenteilung und Zeitplan, Formulierungsvorschläge, Entwürfe für Flussdiagramm und Mockups. | Konzept | Oktober 2026 |
+| Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Unterstützung bei der Literaturrecherche (Hinweise auf Dokumente von BFS, BAFU/NIR und IPCC) und beim Zitieren mit Zotero und Quarto. Quellen von Autoren/Autorinnen selbst gelesen und geprüft. | Grundlagen, Literaturverzeichnis | Oktober–Dezember 2026 |
 | Claude Opus 5.5 (Anthropic) | Unterstützung beim Erstellen der Nachschlagetabelle der Kohlenstoffvorräte (NIR Tab. 6-4). Werte von der Autorin mit der Originaltabelle abgeglichen. | Lookup-Tabelle, Notebook 04b_kohlenstoff_lookup | Oktober 2026 |
-| Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Erstellung, Erklärung und Fehlersuche von R-Code für Datenaufbereitung, Auswertung und Grafiken. Code von Autoren/Autorinnen ausgeführt, geprüft und angepasst. | Analyse-Notebooks | Oktober–November 2026 |
-| Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Dialogpartner zum Verständnis von Begriffen, Methoden und Ergebnissen. Interpretation von Autoren/Autorinnen selbst vorgenommen. | Ganze Arbeit | Oktober–November 2026 |
-| Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Formulierungsvorschläge, Kürzung und sprachliche Überarbeitung von Texten. Von Autoren/Autorinnen überarbeitet. | Konzept, Bericht | Oktober–November 2026 |
+| Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Erstellung, Erklärung und Fehlersuche von R-Code für Datenaufbereitung, Auswertung und Grafiken. | Analyse-Notebooks | Oktober–Dezember 2026 |
+| Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Dialogpartner zum Verständnis von Begriffen, Methoden und Ergebnissen. Interpretation von Autoren/Autorinnen selbst vorgenommen. | Ganze Arbeit | Oktober–Dezember 2026 |
+| Claude Opus 5.5 (Anthropic) | Vorschläge zur Gestaltung von Grafiken und Bericht und Fehlersuche beim Rendern mit Quarto. | Abbildungen, Bericht | November–Dezember 2026 |
+| Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Formulierungsvorschläge, Kürzung und sprachliche Überarbeitung von Texten. | Konzept, Bericht | Oktober–Dezember 2026 |
 
 : KI-Hilfsmittel
+
+```{=latex}
+\endgroup
+```
+
+## Software {.unnumbered}
+
+Die Auswertungen wurden in R erstellt, der Bericht mit Quarto.
 
 | Software / R-Paket | Version | Einsatzform | Betroffene Teile |
 |----|----|----|----|
@@ -36,6 +55,14 @@ Verwendete Software mit Version und KI-Tools angeben
 | circlize | 0.4.18 | Sehnendiagramm | Titelbild |
 | leaflet | 2.2.3 | Interaktive Karte | Datenerkundung |
 
-: Software und R-Pakete, verwendet von Oktober bis November 2026
+: Software und R-Pakete, verwendet von Oktober bis Dezember 2026
+
+## Repositories {#sec-repositories .unnumbered}
+
+Der Code der Auswertungen und der Quelltext dieses Berichts liegen auf GitHub:
+
+- Teilprojekt Revision: <https://github.com/5230-VP-GIS/Revision>
+- Teilprojekt Agrarnutzungswechsel: <https://github.com/5230-VP-GIS/Agrarnutzungswechsel>
+- Bericht: <https://github.com/5230-VP-GIS/bericht>
 
 <!-- Pakete bisher nur aus Teilprojekt A; Teilprojekt B bitte ergänzen -->
