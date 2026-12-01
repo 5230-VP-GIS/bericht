@@ -1,6 +1,6 @@
 ## Resultate {#sec-tpb-resultate}
 
-Die Resultate sind nach den Unterfragen aus dem Kapitel @sec-revision-fragestellung gegliedert. Zunächst werden die Fruchtfolgemuster, die typische Dauer von Kunstwiesen und ihre Einbindung in die Fruchtfolgen dargestellt. Anschliessend folgen die Resultate der Modellvalidierung, der Rekonstruktion für das Jahr 2016 und des Vergleichs mit der {{< arc AS >}}.
+Die Resultate sind nach den Unterfragen aus dem Kapitel @sec-revision-fragestellung gegliedert. Zunächst werden die Fruchtfolgemuster, die typische Dauer von Kunstwiesen und ihre Einbindung in die Fruchtfolgen dargestellt. Anschliessend folgen die Resultate der Modellvalidierung, der Rekonstruktion für das Jahr 2016 und des Vergleichs mit der {{< acr AS >}}.
 
 ### Fruchtfolgemuster
 
@@ -10,7 +10,7 @@ Die Resultate sind nach den Unterfragen aus dem Kapitel @sec-revision-fragestell
 
 Für die Modellvalidierung im Kanton Zürich wurde die rückwärtsgerichtete Übergangsmatrix aus 320’175 Jahresübergängen berechnet. Die Trefferquoten wurden anhand der separat ausgewerteten Übergänge von 2021 auf 2022 bestimmt. Die Top-1-Trefferquote betrug 73.3 %, diejenige des Referenzmodells 61.1 %. Die beiden Trefferquoten unterschieden sich damit um 12.2 Prozentpunkte. Bei Berücksichtigung der zwei beziehungsweise drei wahrscheinlichsten Kulturgruppen lagen die Trefferquoten bei 85.8 % und 90.1 % (siehe Abbildung @fig-prognosegenau).
 
-![Prognosegenauigkeit der Rekonstuktion von 2016](images/Agrarflaechen/Modellvalidierung_Zuerich/01_Prognosegenauigkeit.png){#fig-prognosegenau}
+![Prognosegenauigkeit der Rekonstuktion von 2016](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/01_Prognosegenauigkeit.png){#fig-prognosegenau}
 
 #### Punkte mit und ohne Kulturgruppenwechsel
 
@@ -18,7 +18,7 @@ Die Top-1-Trefferquote des Markov-Modells lag bei Punkten ohne Kulturgruppenwech
 
 Das Referenzmodell erreichte bei Punkten ohne Wechsel eine Trefferquote von 100 % und bei Punkten mit Wechsel eine Trefferquote von 0 %. Diese Werte ergeben sich aus seiner Annahme, dass die Kulturgruppe in beiden Jahren gleich bleibt.
 
-![Genauigkeit der Kulturartenwechsel](images/Agrarflaechen/Modellvalidierung_Zuerich/02_Genauigkeit_Kulturartenwechsel.png){#fig-genauigkeit-kulturartenwechsel}
+![Genauigkeit der Kulturartenwechsel](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/02_Genauigkeit_Kulturartenwechsel.png){#fig-genauigkeit-kulturartenwechsel}
 
 #### Ergebnisse nach Kultur- und Nutzungsgruppe
 
@@ -32,17 +32,17 @@ Bei Körnerleguminosen liegt die beobachtete Kulturgruppe in rund 5 % der Fälle
 
 Bei Kartoffeln und Sonnenblumen ist die beobachtete Kulturgruppe in keinem Fall unter den ersten drei Prognosen.
 
-![Progonosegenauigkeit der Kulturarten](images/Agrarflaechen/Modellvalidierung_Zuerich/03_Genauigkeit_Kulturgruppen.png){#fig-genau-kulturarten}
+![Progonosegenauigkeit der Kulturarten](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/03_Genauigkeit_Kulturgruppen.png){#fig-genau-kulturarten}
 
 Auf Ebene der Nutzungsgruppen erreichten alle drei Ansätze eine Gesamttrefferquote von 90,5 %. Die Trefferquote für Dauergrünland beträgt 99,1 %, für Ackerland 88,3 % und für Kunstwiese 62,2 %. Dies ist in Abbildung … gut zu sehen.
 
-![Genauigkeit der Nutzungsgruppen](images/Agrarflaechen/Modellvalidierung_Zuerich/04_Genauigkeit_Nutzungsgruppen.png){#fig-genau-nutzungsgruppen}
+![Genauigkeit der Nutzungsgruppen](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/04_Genauigkeit_Nutzungsgruppen.png){#fig-genau-nutzungsgruppen}
 
 #### Kalibrierung
 
-Der {{< arc ECE >}} der Top-1-Prognosen für das Validierungsjahr 2021 beträgt 40.6 Prozentpunkte. Abbildung … stellt für jedes Wahrscheinlichkeitsintervall die mittlere Modellwahrscheinlichkeit der beobachteten Trefferquote gegenüber. Die beobachteten Trefferquoten der Top-1-Prognosen für das Validierungsjahr 2021 liegen in allen dargestellten Wahrscheinlichkeitsintervallen nahe an den mittleren Modellwahrscheinlichkeiten. Die grösste sichtbare Abweichung zeigt sich im Intervall von 40 bis 50 %. Dort liegt die mittlere Modellwahrscheinlichkeit bei rund 46 % und die beobachtete Trefferquote bei rund 48 %. Im Intervall mit den meisten Validierungspunkten liegen beide Werte bei rund 99 %.
+Der {{< acr ECE >}} der Top-1-Prognosen für das Validierungsjahr 2021 beträgt 40.6 Prozentpunkte. Abbildung … stellt für jedes Wahrscheinlichkeitsintervall die mittlere Modellwahrscheinlichkeit der beobachteten Trefferquote gegenüber. Die beobachteten Trefferquoten der Top-1-Prognosen für das Validierungsjahr 2021 liegen in allen dargestellten Wahrscheinlichkeitsintervallen nahe an den mittleren Modellwahrscheinlichkeiten. Die grösste sichtbare Abweichung zeigt sich im Intervall von 40 bis 50 %. Dort liegt die mittlere Modellwahrscheinlichkeit bei rund 46 % und die beobachtete Trefferquote bei rund 48 %. Im Intervall mit den meisten Validierungspunkten liegen beide Werte bei rund 99 %.
 
-![Kalibrierung des Modells](images/Agrarflaechen/Modellvalidierung_Zuerich/05_Kalibrierung.png){#fig-kalibrierung}
+![Kalibrierung des Modells](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/05_Kalibrierung.png){#fig-kalibrierung}
 
 ### Rekonstuktion der Fruchtfolge für 2016
 
