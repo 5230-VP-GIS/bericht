@@ -47,6 +47,35 @@ Diese Einordnung beruht nicht ausschliesslich auf messbaren Kriterien. Sie enth�
 
 ### Räumliche Abbildung der Nutzungsflächen durch die Arealstatistik
 
+Bevor die {{< acr AS >}} mit den Nutzungsflächen verglichen wird, wird geprüft, wie gut sie die landwirtschaftliche Fläche überhaupt abbildet. Die Prüfung erfolgt in der Nordwestschweiz, da dort beide Quellen fast zeitgleich vorliegen (Flugjahr 2024 der {{< acr AS >}}, Nutzungsflächen 2025). Unterschiede gehen deshalb vor allem auf die Erfassung durch die {{< acr AS >}} zurück und kaum auf echte Nutzungsänderungen. Im Kanton Zürich ist diese Prüfung nicht möglich, da die Nutzungsflächen im entsprechenden Zeitraum noch im Aufbau waren. Die Nutzungsflächen dienen als Referenz. Als Agrarfläche gelten die Hauptnutzungen der landwirtschaftlichen Nutzfläche (`blw_nr` 500–898) und der Sömmerungsweiden (930), ohne Wald und überlagernde Elemente. Auf der Seite der {{< acr AS >}} entspricht dies dem Hauptbereich Landwirtschaft (Klassen 6–9 der AS17). Für jeden Stichprobenpunkt wird festgestellt, ob er auf einer Agrarfläche liegt und ob die {{< acr AS >}} ihn als Landwirtschaft klassiert. Daraus ergeben sich übereinstimmende, nicht erkannte und zusätzlich als Landwirtschaft erfasste Punkte. Da jeder Punkt einer Hektare entspricht, lässt sich die Differenz der Flächensummen vollständig in diese Anteile und die Abweichung durch die Stichprobe zerlegen. Die nicht erkannten und die zusätzlichen Punkte werden anschliessend nach Kulturcode beziehungsweise nach Klasse der {{< acr AS >}} aufgeschlüsselt.
+
+### Typisierung Fruchtfolge
+
+Die Typisierung der Fruchtfolge beruht auf den {{< acr AS >}}-Punkten im Kanton Zürich, denen für die Jahre 2017 bis 2025 je eine Kulturgruppe zugewiesen ist (@sec-tpb-nutzungskategorien). Codes ohne bestimmte Nutzung werden wie ein fehlendes Jahr behandelt. Für jeden Punkt wird die Sequenz der Kulturgruppen vom ersten bis zum letzten beobachteten Jahr gebildet. Je nach Erfassungsbeginn der Gemeinde ist sie 5 bis 9 Jahre lang.
+
+**Auswahl der Punkte.** In die Typisierung gehen Punkte ein, die in mindestens fünf Jahren in einer Fruchtfolgefläche liegen und deren Zeitreihe keine Lücke aufweist. Jahre mit Dauergrünland oder anderer Nutzung bleiben in der Sequenz enthalten, damit auch Wechsel zwischen Acker und Grünland Teil der Muster sind.
+
+**Fruchtfolgetypen.** Die Punkte werden nicht mit einem Clusterverfahren, sondern nach festen, fachlich begründeten Regeln in acht Typen eingeteilt. Das Clusterverfahren scheiterte daran, das die Abfolgen kaum unterscheidbar waren. Grundlage ist der Kulturanteil, also der Anteil der Jahre einer Sequenz, in denen eine Kulturgruppe vorliegt. Die Reihenfolge der Kulturen spielt dafür keine Rolle. Die Kulturgruppen werden dazu zu sechs Merkmalen zusammengefasst: Kunstwiese, Gemüse, Hackfrucht (Rüben, Kartoffeln), Raps/Leguminosen (Raps, Sonnenblumen, Körnerleguminosen), Getreide/Mais sowie Nicht-Fruchtfolgefläche (Dauergrünland, andere Nutzung). Die Regeln werden der Reihe nach geprüft, und ein Punkt erhält den ersten Typ, dessen Bedingung er erfüllt (@tbl-ff-typen). Prägende und seltene Nutzungen stehen deshalb vorne. Die Schwellen sind so gewählt, dass sie bei den meist sieben- bis achtjährigen Sequenzen ganzen Anbaujahren entsprechen. So verlangen 20 % bzw. 25 % mindestens zwei Anbaujahre, was bei Rüben, Kartoffeln und Raps dem üblichen Anbaurhythmus von drei bis vier Jahren entspricht. Um die Abhängigkeit von den Schwellen zu prüfen, wird jede Schwelle einzeln um 12,5 Prozentpunkte (ein Jahr bei acht Jahren) erhöht und gesenkt.
+
+| Typ | Regel |
+|---|---|
+| T1 Acker–Grünland-Wechsel | Nicht-Fruchtfolgefläche ≥ 25 % |
+| T2 Gemüsebau | Gemüse ≥ 25 % |
+| T3 Langjährige Kunstwiese | Kunstwiese ≥ 60 % |
+| T4 Futterbau-Fruchtfolge | Kunstwiese ≥ 25 % |
+| T5 Vielseitiger Ackerbau | Hackfrucht ≥ 20 % und Raps/Leguminosen ≥ 20 % |
+| T6 Hackfruchtfolge | Hackfrucht ≥ 20 % |
+| T7 Ackerbau mit Raps/Leguminosen | Raps/Leguminosen ≥ 20 % |
+| T8 Getreide–Mais-Fruchtfolge | alle übrigen Punkte |
+
+: Regeln der Fruchtfolgetypen, in der Reihenfolge ihrer Prüfung {#tbl-ff-typen}
+
+**Abfolgen.** Ergänzend zu den Typen wird die Reihenfolge der Kulturen direkt über alle ausgewählten Punkte ausgezählt. Eine Übergangsmatrix zeigt, welche Kulturgruppe im Folgejahr auf eine Kulturgruppe folgt. Für häufige Dreierfolgen werden gleiche aufeinanderfolgende Jahre zusammengefasst, sodass nur die Abfolge der Kulturen und nicht ihre Dauer zählt. Für die Nutzungswechsel werden die Kulturgruppen zu Fruchtfolgefläche, Dauergrünland und anderer Nutzung zusammengefasst. Hier werden alle Punkte mit mindestens einem Jahr in einer Fruchtfolgefläche berücksichtigt, damit auch Flächen erfasst sind, die die Fruchtfolgefläche verlassen.
+
+**Kunstwiesen.** Eine Kunstwiesenphase umfasst ein oder mehrere direkt aufeinanderfolgende Jahre mit Kunstwiese und steht für eine temporäre Kunstwiese. Berücksichtigt werden alle Punkte mit mindestens einem Jahr Kunstwiese. Beginnt eine Phase im ersten beobachteten Jahr, ist ihre tatsächliche Dauer unbekannt (links zensiert). Solche Phasen werden von der Dauerschätzung ausgeschlossen, da sie die Dauer systematisch unterschätzen würden. Phasen, die 2025 noch andauern, sind rechts zensiert. Die Dauer wird deshalb mit der Kaplan-Meier-Methode geschätzt und als Median sowie als mittlere Dauer bis zur längsten beobachtbaren Dauer von acht Jahren (restricted mean) angegeben. Zusätzlich werden die Kulturgruppe im Jahr vor (Vorkultur) und nach der Phase (Folgenutzung) ausgezählt und die Folgenutzung nach der Dauer der Kunstwiese aufgeschlüsselt.
+
+
+
 ### Rekonstuktion der landwirtschaftlichen Kulturflächen im 2016 {#sec-rekon_2016}
 
 Die Rekonstruktion der landwirtschaftlichen Kulturflächen erfolgt mit einer Markov-Kette erster Ordnung. Dabei wird die Landnutzung einer Fläche als diskreter Zustand aufgefasst, dessen Wert im nächsten Zeitschritt nur vom aktuellen Zustand abhängt (Markov-Eigenschaft). Die Wahrscheinlichkeiten für den Wechsel zwischen den einzelnen Kulturarten werden in einer Übergangsmatrix festgehalten [@iaconoMarkovChainModel2015]. Dieser Ansatz eignet sich für die Landwirtschaft besonders gut, da Fruchtfolgen und Landnutzungswechsel typischerweise stark vom Vorjahr abhängen und Markov-Ketten bereits etabliert zur Modellierung solcher Abfolgen eingesetzt werden [@campilloMarkovModelLand2011]. Zudem lassen sich die Übergangswahrscheinlichkeiten empirisch aus beobachteten Daten ableiten und zur Erzeugung konkreter Kultursequenzen verwenden [@aurbacherGeneratingCropSequences2011]. Das Modell ist vergleichsweise einfach und liefert auch bei begrenzter Datenlage nachvollziehbare Ergebnisse [@wengLandUseChange2002]. Als Einschränkung ist zu beachten, dass die Markov-Kette räumliche Zusammenhänge nicht abbildet und eine zeitlich konstante Übergangsmatrix voraussetzt [@iaconoMarkovChainModel2015].
