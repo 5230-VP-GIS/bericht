@@ -58,7 +58,7 @@ Die Typisierung der Fruchtfolge beruht auf den {{< acr AS >}}-Punkten im Kanton 
 **Fruchtfolgetypen.** Die Punkte werden nicht mit einem Clusterverfahren, sondern nach festen, fachlich begründeten Regeln in acht Typen eingeteilt. Das Clusterverfahren scheiterte daran, das die Abfolgen kaum unterscheidbar waren. Grundlage ist der Kulturanteil, also der Anteil der Jahre einer Sequenz, in denen eine Kulturgruppe vorliegt. Die Reihenfolge der Kulturen spielt dafür keine Rolle. Die Kulturgruppen werden dazu zu sechs Merkmalen zusammengefasst: Kunstwiese, Gemüse, Hackfrucht (Rüben, Kartoffeln), Raps/Leguminosen (Raps, Sonnenblumen, Körnerleguminosen), Getreide/Mais sowie Nicht-Fruchtfolgefläche (Dauergrünland, andere Nutzung). Die Regeln werden der Reihe nach geprüft, und ein Punkt erhält den ersten Typ, dessen Bedingung er erfüllt (@tbl-ff-typen). Prägende und seltene Nutzungen stehen deshalb vorne. Die Schwellen sind so gewählt, dass sie bei den meist sieben- bis achtjährigen Sequenzen ganzen Anbaujahren entsprechen. So verlangen 20 % bzw. 25 % mindestens zwei Anbaujahre, was bei Rüben, Kartoffeln und Raps dem üblichen Anbaurhythmus von drei bis vier Jahren entspricht. Um die Abhängigkeit von den Schwellen zu prüfen, wird jede Schwelle einzeln um 12,5 Prozentpunkte (ein Jahr bei acht Jahren) erhöht und gesenkt.
 
 | Typ | Regel |
-|---|---|
+|------------------------------------|------------------------------------|
 | T1 Acker–Grünland-Wechsel | Nicht-Fruchtfolgefläche ≥ 25 % |
 | T2 Gemüsebau | Gemüse ≥ 25 % |
 | T3 Langjährige Kunstwiese | Kunstwiese ≥ 60 % |
@@ -68,13 +68,11 @@ Die Typisierung der Fruchtfolge beruht auf den {{< acr AS >}}-Punkten im Kanton 
 | T7 Ackerbau mit Raps/Leguminosen | Raps/Leguminosen ≥ 20 % |
 | T8 Getreide–Mais-Fruchtfolge | alle übrigen Punkte |
 
-: Regeln der Fruchtfolgetypen, in der Reihenfolge ihrer Prüfung {#tbl-ff-typen}
+: Regeln der Fruchtfolgetypen, in der Reihenfolge ihrer Prüfung
 
 **Abfolgen.** Ergänzend zu den Typen wird die Reihenfolge der Kulturen direkt über alle ausgewählten Punkte ausgezählt. Eine Übergangsmatrix zeigt, welche Kulturgruppe im Folgejahr auf eine Kulturgruppe folgt. Für häufige Dreierfolgen werden gleiche aufeinanderfolgende Jahre zusammengefasst, sodass nur die Abfolge der Kulturen und nicht ihre Dauer zählt. Für die Nutzungswechsel werden die Kulturgruppen zu Fruchtfolgefläche, Dauergrünland und anderer Nutzung zusammengefasst. Hier werden alle Punkte mit mindestens einem Jahr in einer Fruchtfolgefläche berücksichtigt, damit auch Flächen erfasst sind, die die Fruchtfolgefläche verlassen.
 
 **Kunstwiesen.** Eine Kunstwiesenphase umfasst ein oder mehrere direkt aufeinanderfolgende Jahre mit Kunstwiese und steht für eine temporäre Kunstwiese. Berücksichtigt werden alle Punkte mit mindestens einem Jahr Kunstwiese. Beginnt eine Phase im ersten beobachteten Jahr, ist ihre tatsächliche Dauer unbekannt (links zensiert). Solche Phasen werden von der Dauerschätzung ausgeschlossen, da sie die Dauer systematisch unterschätzen würden. Phasen, die 2025 noch andauern, sind rechts zensiert. Die Dauer wird deshalb mit der Kaplan-Meier-Methode geschätzt und als Median sowie als mittlere Dauer bis zur längsten beobachtbaren Dauer von acht Jahren (restricted mean) angegeben. Zusätzlich werden die Kulturgruppe im Jahr vor (Vorkultur) und nach der Phase (Folgenutzung) ausgezählt und die Folgenutzung nach der Dauer der Kunstwiese aufgeschlüsselt.
-
-
 
 ### Rekonstuktion der landwirtschaftlichen Kulturflächen im 2016 {#sec-rekon_2016}
 
@@ -108,7 +106,7 @@ Mithilfe der Markov-Funktionen (siehe Kapitel @sec-markov) werden je nach Kultur
 
 Zusätzlich wird die Prognose auf Ebene der drei Nutzungsgruppen Ackerland, Kunstwiese und Dauergrünland beurteilt. Dazu werden die Wahrscheinlichkeiten der jeweils zugehörigen Kulturgruppen summiert. Die Nutzungsgruppe mit der höchsten summierten Wahrscheinlichkeit wird als Prognose gewählt und mit der beobachteten Nutzungsgruppe von 2021 verglichen.
 
-Für die Beurteilung der Kalibrierung des Modells werden die Top-1-Prognosen nach ihrer Modellwahrscheinlichkeit in Intervalle von zehn Prozentpunkten eingeteilt. Für jedes belegte Intervall wird die mittlere Modellwahrscheinlichkeit mit der beobachteten Trefferquote verglichen und in einem Kalibrierungsdiagramm dargestellt (Siehe Kapitel …). Der Expected Calibration Error (ECE) fasst die absoluten Abweichungen als gewichteten Mittelwert zusammen. Das Gewicht entspricht dem Anteil der Prognosen im jeweiligen Intervall. Der ECE wird in Prozentpunkten angegeben. Ein kleinerer Wert bedeutet, dass die Modellwahrscheinlichkeiten und die beobachteten Trefferquoten in den verwendeten Intervallen näher beieinanderliegen ([@guoCalibrationModernNeural2017], Abschnitt 2, Gleichung 3).
+Für die Beurteilung der Kalibrierung des Modells werden die Top-1-Prognosen nach ihrer Modellwahrscheinlichkeit in Intervalle von zehn Prozentpunkten eingeteilt. Für jedes belegte Intervall wird die mittlere Modellwahrscheinlichkeit mit der beobachteten Trefferquote verglichen und in einem Kalibrierungsdiagramm dargestellt (Siehe Kapitel …). Der {{< arc ECE>}} fasst die absoluten Abweichungen als gewichteten Mittelwert zusammen. Das Gewicht entspricht dem Anteil der Prognosen im jeweiligen Intervall. Der {{< arc ECE>}} wird in Prozentpunkten angegeben. Ein kleinerer Wert bedeutet, dass die Modellwahrscheinlichkeiten und die beobachteten Trefferquoten in den verwendeten Intervallen näher beieinanderliegen ([@guoCalibrationModernNeural2017], Abschnitt 2, Gleichung 3).
 
 #### Rekonstruktion 2016
 
