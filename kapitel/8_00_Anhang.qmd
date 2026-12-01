@@ -35,13 +35,18 @@ Die folgenden Tabellen und Abbildungen ergänzen @sec-revision-effekt.
 # Tabelle aus 03_raum (output/tables), Kopie in tabellen/Revision
 gebiet <- read.csv("tabellen/Revision/untersuchungsgebiet.csv", fileEncoding = "UTF-8")
 gebiet$n <- format(gebiet$n, big.mark = "'", trim = TRUE)   # Tausender mit Apostroph
+gebiet$gruppe <- dplyr::case_when(                          # Höhenzonen mit Höhe wie in 3.3
+  gebiet$gruppe == "Z1" ~ "Z1 (bis 600 m)",
+  gebiet$gruppe == "Z2" ~ "Z2 (601–1200 m)",
+  gebiet$gruppe == "Z3" ~ "Z3 (über 1200 m)",
+  TRUE ~ gebiet$gruppe)
 knitr::kable(gebiet, digits = 1, align = "llrr",
              col.names = c("Merkmal", "Gruppe", "Punkte", "Anteil [%]"))
 ```
 
 ### Geänderte Übergänge nach Kanton und Flugjahr {#sec-anhang-kantone .unnumbered}
 
-@tbl-anhang-kanton zeigt den Anteil geänderter Übergänge pro Kanton und Periode, @tbl-anhang-flugjahr für AS09 → AS18 zusätzlich nach Flugjahr.
+@tbl-anhang-kanton zeigt den Anteil geänderter Übergänge pro Kanton und Periode, @tbl-anhang-flugjahr für AS09 → AS18 zusätzlich nach Flugjahr. Ein Strich (–) bedeutet, dass der Kanton in diesem Jahr nicht beflogen wurde.
 
 ```{r}
 #| echo: false
@@ -55,7 +60,7 @@ knitr::kable(kanton, digits = 1)
 ```{r}
 #| echo: false
 #| label: tbl-anhang-flugjahr
-#| tbl-cap: "Anteil geänderter Übergänge [% der Wechsel] in AS09 → AS18 nach Kanton und Flugjahr; – = Kanton in diesem Jahr nicht beflogen"
+#| tbl-cap: "Anteil geänderter Übergänge [% der Wechsel] in AS09 → AS18 nach Kanton und Flugjahr"
 
 options(knitr.kable.NA = "–")   # leere Felder als Strich anzeigen
 flugjahr <- read.csv("tabellen/Revision/kanton_flugjahr.csv", fileEncoding = "UTF-8",
