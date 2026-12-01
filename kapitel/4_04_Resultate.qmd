@@ -1,2 +1,13 @@
 ## Resultate {#sec-tpb-resultate}
 
+Die Resultate sind nach den Unterfragen aus dem Kapitel @sec-revision-fragestellung gegliedert. Zunächst werden die Fruchtfolgemuster, die typische Dauer von Kunstwiesen und ihre Einbindung in die Fruchtfolgen dargestellt. Anschliessend folgen die Resultate der Modellvalidierung, der Rekonstruktion für das Jahr 2016 und des Vergleichs mit der {{< arc AS >}}.
+
+### Fruchtfolgemuster
+
+### Kunstwiesen und ihre Fruchtfolgen
+
+### Modellvalidierung mit Daten aus Zürich
+
+### Rekonstuktion der Fruchtfolge für 2016
+
+### Vergleich mit der Arealstatsitik
