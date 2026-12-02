@@ -6,7 +6,7 @@ Teilprojekt A (Manuel, Melanie)
 grob: Methode 4 bis 6 Seiten, Resultate 2.5 bis 5 Seiten, Diskussion gut 1 Seite
 -->
 
-Das erste Teilprojekt untersucht, wie stark die Revision der {{< acr AS >}} die Übergänge zwischen den {{< acr CC >}} und deren CO~2~-Bilanz verändert.
+Das erste Teilprojekt untersucht, wie stark die Revision der {{< acr AS >}} die Übergänge zwischen den {{< acr CC >}} und deren {{< acr CO2 >}}-Bilanz verändert.
 
 {{< include kapitel/3_01_FragestellungUndHypothesen.qmd >}}
 

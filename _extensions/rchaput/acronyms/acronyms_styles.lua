@@ -45,11 +45,19 @@ local styles = {}
 
 -- Local helper function to create either a Str or a Link,
 -- depending on whether we want to insert links.
+-- Eigene Ergänzung (Bericht): CO2 mit tiefgestellter 2 ausgeben (CO~2~)
+local function as_inlines(content)
+    if not content:find("CO2", 1, true) then
+        return pandoc.Inlines{ pandoc.Str(content) }
+    end
+    return pandoc.read((content:gsub("CO2", "CO~2~")), "markdown").blocks[1].content
+end
+
 local function create_element(content, key, insert_links)
     if insert_links then
-        return pandoc.Link(content, Helpers.key_to_link(key))
+        return pandoc.Link(as_inlines(content), Helpers.key_to_link(key))
     else
-        return pandoc.Str(content)
+        return pandoc.Span(as_inlines(content))
     end
 end
 

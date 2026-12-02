@@ -2,12 +2,12 @@
 
 Das {{< acr BFS >}} hat den Effekt der Revision bisher nur für die Zustände einzelner Erhebungen ausgewiesen. Für das Treibhausgasinventar zählen aber die Übergänge zwischen zwei Erhebungen, und diese ändern sich auch durch Korrekturen früherer Erhebungen. Es wird daher folgende Frage untersucht:
 
-***Wie stark verändert die laufende Revision der {{< acr AS >}} die Übergänge zwischen den {{< acr CC >}} des Treibhausgasinventars für 1985–2018, und wie stark verändert sich dadurch die CO~2~-Bilanz dieser Übergänge?***
+***Wie stark verändert die laufende Revision der {{< acr AS >}} die Übergänge zwischen den {{< acr CC >}} des Treibhausgasinventars für 1985–2018, und wie stark verändert sich dadurch die {{< acr CO2 >}}-Bilanz dieser Übergänge?***
 
 Die Frage wird in drei Unterfragen aufgeteilt:
 
 - **FF-RE-1a (Ausmass):** Wie viele Übergänge verschwinden, entstehen neu oder wechseln die Klasse?
 - **FF-RE-1b (Raum):** Wo wurde besonders viel korrigiert, und hängt das von Kanton, Hangneigung oder Bauzone ab?
-- **FF-RE-1c (CO~2~):** Um wie viel Prozent verändert die Revision die CO~2~-Bilanz der Übergänge?
+- **FF-RE-1c ({{< acr CO2 >}}):** Um wie viel Prozent verändert die Revision die {{< acr CO2 >}}-Bilanz der Übergänge?
 
 Erwartet wird, dass die Revision vor allem die jüngste Periode betrifft, weil das {{< acr BFS >}} die Erhebung 2013/18 am häufigsten korrigiert hat (3.2 % gegenüber 1.3 % in 1979/85) [BFS -@zotero-item-196, Tab. 1]. Räumlich wird erwartet, dass sich der Anteil korrigierter Punkte zwischen Siedlung und offenem Land unterscheidet.

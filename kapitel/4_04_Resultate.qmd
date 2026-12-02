@@ -8,12 +8,12 @@ In der Nordwestschweiz weist die {{< acr AS >}} (Flugjahr 2024) 53’133 ha als 
 
 | Teil | Fläche (ha) | Anteil an der Referenz |
 |--------------------------------------------------|----------:|----------:|
-| Nicht erkannt (Agrarfläche, in der AS anders klassiert) | −3’986 | −7,2 % |
-| Zusätzlich (in der AS Landwirtschaft, keine Agrarfläche) | 1’579 | 2,8 % |
+| Nicht erkannt (Agrarfläche, in der {{< acr AS >}} anders klassiert) | −3’986 | −7,2 % |
+| Zusätzlich (in der {{< acr AS >}} Landwirtschaft, keine Agrarfläche) | 1’579 | 2,8 % |
 | Stichprobe (Punkte gegenüber Polygonfläche) | −80 | −0,1 % |
-| Differenz AS − Nutzungsflächen | −2’487 | −4,5 % |
+| Differenz {{< acr AS >}} − Nutzungsflächen | −2’487 | −4,5 % |
 
-: Zerlegung der Differenz zwischen der Landwirtschaftsfläche der AS und der Agrarfläche der Nutzungsflächen (Referenz: 55’620 ha) in der Nordwestschweiz {#tbl-abdeckung-zerlegung}
+: Zerlegung der Differenz zwischen der Landwirtschaftsfläche der {{< acr AS >}} und der Agrarfläche der Nutzungsflächen (Referenz: 55’620 ha) in der Nordwestschweiz {#tbl-abdeckung-zerlegung}
 
 Die Netto-Differenz setzt sich aus zwei gegenläufigen Abweichungen zusammen. Von den 55’540 Punkten auf einer Agrarfläche klassiert die {{< acr AS >}} 92,8 % als Landwirtschaft. Die nicht erkannten Punkte liegen zu 90,0 % auf Dauergrünland oder Sömmerungsweiden, Ackerkulturen machen nur 2,1 % aus. Die {{< acr AS >}} klassiert diese Punkte meist als Wald und Gehölze (77,8 %) und seltener als Siedlung (18,7 %). Von den zusätzlich als Landwirtschaft erfassten Punkten liegen 98,4 % auf keiner Nutzungsfläche. Es handelt sich vor allem um Naturwiesen und Heimweiden (61,2 %) sowie um Obst-, Reb- und Gartenbau (21,3 %).
 
@@ -96,8 +96,8 @@ Bei der Modellvalidierung für 2021 im Kanton Zürich betrug die Top-1-Trefferqu
 
 ### Vergleich mit der Arealstatsitik
 
-Bei rund 87,6 % der 5’502 verglichenen Arealstatistikpunkte stimmt die für 2016 rekonstruierte AS17-Klasse mit der Zuordnung der Arealstatistik überein. @fig-abw-as17 zeigt die Anzahl der abweichenden Zuordnungen nach rekonstruierter Klasse. Rund 520 Punkte wurden als Naturwiesen und Heimweiden (Klasse 8) rekonstruiert, obwohl ihnen die Arealstatistik eine andere Klasse zuordnet. Beim Ackerland (Klasse 7) betrifft dies rund 160 Punkte. Die hellgrünen Balken zeigen die Abweichungen beim Vergleich der BLW-Kulturflächen von 2017 mit der Arealstatistik. Von den 2’160 verglichenen Punkten weichen rund 160 Zuordnungen bei Naturwiesen und Heimweiden und rund 50 bei Ackerland ab. 
-Da die verglichenen Punkte in der Rekonstruktion und in den harmonisierten BLW-Daten ausschliesslich den AS17-Klassen 7 (Ackerland) und 8 (Naturwiesen und Heimweiden) zugeordnet sind, erscheinen nur für diese beiden Klassen Balken.
+Bei rund 87,6 % der 5’502 verglichenen Arealstatistikpunkte stimmt die für 2016 rekonstruierte AS17-Klasse mit der Zuordnung der Arealstatistik überein. @fig-abw-as17 zeigt die Anzahl der abweichenden Zuordnungen nach rekonstruierter Klasse. Rund 520 Punkte wurden als Naturwiesen und Heimweiden (Klasse 8) rekonstruiert, obwohl ihnen die Arealstatistik eine andere Klasse zuordnet. Beim Ackerland (Klasse 7) betrifft dies rund 160 Punkte. Die hellgrünen Balken zeigen die Abweichungen beim Vergleich der {{< acr BLW >}}-Kulturflächen von 2017 mit der Arealstatistik. Von den 2’160 verglichenen Punkten weichen rund 160 Zuordnungen bei Naturwiesen und Heimweiden und rund 50 bei Ackerland ab. 
+Da die verglichenen Punkte in der Rekonstruktion und in den harmonisierten {{< acr BLW >}}-Daten ausschliesslich den AS17-Klassen 7 (Ackerland) und 8 (Naturwiesen und Heimweiden) zugeordnet sind, erscheinen nur für diese beiden Klassen Balken.
 
 ![Abweichungen zwischen den AS_17 Klassen](kapitel/images/Agrarflaechen/Vergleich_AS/01_Abweichungen_Klassen.png){#fig-abw-as17 width="70%"}
 

@@ -103,6 +103,40 @@ knitr::kable(boden, digits = 1, align = "llrr",
              col.names = c("Periode", "Bodenänderung", "Netto-Bilanz vor Revision [%]", "Änderung durch Revision [%]"))
 ```
 
+### Plausibilisierung {#sec-anhang-plausibilisierung .unnumbered}
+
+@tbl-anhang-plaus-bfs vergleicht den Anteil korrigierter Punkte mit den Angaben des {{< acr BFS >}}, @tbl-anhang-plaus-nir die Flächen pro {{< acr CC >}} mit dem {{< acr NIR >}} (@sec-revision-methode-plausibilisierung).
+
+```{r}
+#| echo: false
+#| label: tbl-anhang-plaus-bfs
+#| tbl-cap: "Anteil korrigierter Punkte pro Erhebung (72 Grundkategorien): Gebiet und alle bisher revidierten Kantone [BFS -@zotero-item-196, Tab. 1]"
+
+# Tabelle aus 05_plausibilisierung (output/tables), Kopie in tabellen/Revision
+plaus_bfs <- read.csv("tabellen/Revision/plausibilisierung_bfs.csv", fileEncoding = "UTF-8")
+knitr::kable(plaus_bfs, digits = 1, align = "lrr",
+             col.names = c("Erhebung", "Gebiet [%]", "BFS [%]"))
+```
+
+```{r}
+#| echo: false
+#| label: tbl-anhang-plaus-nir
+#| tbl-cap: "Flächenanteil pro CC 2018 und relative Veränderung: Gebiet (1985–2018) und ganze Schweiz (1990–2018) [BAFU -@SwitzerlandsNationalInventory, Tab. 6-7]"
+
+# Tabelle aus 05_plausibilisierung (output/tables), Kopie in tabellen/Revision
+plaus_nir <- read.csv("tabellen/Revision/plausibilisierung_nir.csv", fileEncoding = "UTF-8")
+cc_namen <- c("12" = "Produktiver Wald", "13" = "Unproduktiver Wald", "21" = "Ackerland",
+              "31" = "Dauergrünland", "32" = "Gebüsch", "33" = "Reben u. ä.", "34" = "Feldgehölze",
+              "35" = "Obstanlagen", "36" = "Steiniges Grünland", "37" = "Unproduktives Grünland",
+              "41" = "Gewässer", "42" = "Unproduktive Feuchtgebiete", "51" = "Gebäude, Anlagen",
+              "52" = "Krautige Vegetation Siedlung", "53" = "Gebüsch Siedlung",
+              "54" = "Bäume Siedlung", "61" = "Übrige Flächen")
+plaus_nir$cc <- paste(plaus_nir$cc, cc_namen[as.character(plaus_nir$cc)])
+knitr::kable(plaus_nir, digits = 1, align = "lrrrr",
+             col.names = c("CC", "Anteil Gebiet [%]", "Anteil Schweiz [%]",
+                           "Veränderung Gebiet [%]", "Veränderung Schweiz [%]"))
+```
+
 ## Teilprojekt B: Wechsel zwischen Ackerland und Grünland {#sec-anhang-tpb .unnumbered}
 
 ### Übersetzungstabelle der Kulturcodes {#sec-anhang-kulturcodes .unnumbered}

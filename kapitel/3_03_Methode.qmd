@@ -1,6 +1,6 @@
 ## Methode {#sec-revision-methode}
 
-Zuerst werden beide Fassungen aufbereitet und jedem Punkt {{< acr CC >}} und Lagemerkmale zugewiesen. Darauf bauen die Auswertungen zum Ausmass (FF-RE-1a), zu den räumlichen Mustern (FF-RE-1b) und zur CO~2~-Bilanz (FF-RE-1c) auf. Zum Schluss werden die Ergebnisse mit Angaben des {{< acr BFS >}} und des {{< acr NIR >}} plausibilisiert. Alle Auswertungen erfolgen in R, die Nummern in @fig-revision-fluss entsprechen den Notebooks im Repository (<https://github.com/5230-VP-GIS/Revision>).
+Zuerst werden beide Fassungen aufbereitet und jedem Punkt {{< acr CC >}} und Lagemerkmale zugewiesen. Darauf bauen die Auswertungen zum Ausmass (FF-RE-1a), zu den räumlichen Mustern (FF-RE-1b) und zur {{< acr CO2 >}}-Bilanz (FF-RE-1c) auf. Zum Schluss werden die Ergebnisse mit Angaben des {{< acr BFS >}} und des {{< acr NIR >}} plausibilisiert. Alle Auswertungen erfolgen in R, die Nummern in @fig-revision-fluss entsprechen den Notebooks im Repository (<https://github.com/5230-VP-GIS/Revision>).
 
 In der Methode, den Resultaten und der Diskussion gelten folgende Begriffe:
 
@@ -47,7 +47,7 @@ Die räumliche Auswertung (FF-RE-1b) prüft, ob die Revision je nach Lage unters
 
 ### CO~2~-Bilanz {#sec-revision-methode-kohlenstoff}
 
-Für die CO~2~-Bilanz (FF-RE-1c) wird jedem Wechsel eine Vorratsänderung zugeordnet, einmal vor und einmal nach der Revision. Tab. 6-4 des {{< acr NIR >}} enthält Kohlenstoffvorräte pro Zustand, nicht pro Übergang.
+Für die {{< acr CO2 >}}-Bilanz (FF-RE-1c) wird jedem Wechsel eine Vorratsänderung zugeordnet, einmal vor und einmal nach der Revision. Tab. 6-4 des {{< acr NIR >}} enthält Kohlenstoffvorräte pro Zustand, nicht pro Übergang.
 
 **Vorräte:** Die Vorräte umfassen Biomasse, Totholz, Streu und Mineralboden [BAFU -@SwitzerlandsNationalInventory, Tab. 6-4, S. 341]. Organische Böden machen nur einen kleinen Teil der Fläche aus und werden nicht berücksichtigt. Wald ist nach LFI-Region und Höhenzone aufgeteilt, Ackerland und Grünland nach Höhenzone, die übrigen {{< acr CC >}} haben einen Wert. Weil sich die Vorräte von Wald, Ackerland und Dauergrünland über die Jahre ändern, gelten pro Periode die Werte des Endjahres. Diese Zeitreihen stammen für Wald aus Tab. 6-16 und 6-17 (S. 367 und 372), für Ackerland aus Tab. 6-23 (S. 397) und für Dauergrünland aus Tab. 6-26 und 6-27 (S. 412 und 416) [BAFU -@SwitzerlandsNationalInventory].
 
@@ -55,23 +55,23 @@ Für die CO~2~-Bilanz (FF-RE-1c) wird jedem Wechsel eine Vorratsänderung zugeor
 
 $$\Delta C = C_{\text{neue CC}} - C_{\text{alte CC}}$$
 
-Ein Punkt steht für eine Hektare, die Vorräte in t C/ha gelten darum direkt pro Punkt. Punkte ohne Wechsel tragen nichts bei. Wie im Inventar wird die Vorratsänderung in CO~2~ umgerechnet, wobei eine Abnahme des Vorrats als Emission und eine Zunahme als Senke gilt (@sec-treibhausgasinventar):
+Ein Punkt steht für eine Hektare, die Vorräte in t {{< acr C >}}/ha gelten darum direkt pro Punkt. Punkte ohne Wechsel tragen nichts bei. Wie im Inventar wird die Vorratsänderung in {{< acr CO2 >}} umgerechnet, wobei eine Abnahme des Vorrats als Emission und eine Zunahme als Senke gilt (@sec-treibhausgasinventar):
 
 $$\text{CO}_2 = -\Delta C \cdot \frac{44}{12}$$
 
-Positive Werte bedeuten damit eine Emission, negative eine Senke. Der Faktor 44/12 ist das Verhältnis der Molmassen von CO~2~ und Kohlenstoff und verändert die relativen Ergebnisse nicht.
+Positive Werte bedeuten damit eine Emission, negative eine Senke. Der Faktor 44/12 ist das Verhältnis der Molmassen von {{< acr CO2 >}} und {{< acr C >}} und verändert die relativen Ergebnisse nicht.
 
 **Kennzahlen:** Pro Periode und Fassung werden zwei Summen gebildet:
 
-- **Netto:** Summe aller CO~2~-Werte, also die Bilanz, in der sich Emissionen und Senken teilweise aufheben.
-- **Brutto:** Summe der Beträge, also wie viel CO~2~ insgesamt bewegt wird.
+- **Netto:** Summe aller {{< acr CO2 >}}-Werte, also die Bilanz, in der sich Emissionen und Senken teilweise aufheben.
+- **Brutto:** Summe der Beträge, also wie viel {{< acr CO2 >}} insgesamt bewegt wird.
 
-Die Wirkung der Revision wird als Änderung der Netto-Bilanz (revidiert − original) in Prozent des bewegten CO~2~ (brutto, original) angegeben, zusätzlich die Änderung des bewegten CO~2~ selbst.
+Die Wirkung der Revision wird als Änderung der Netto-Bilanz (revidiert − original) in Prozent des bewegten {{< acr CO2 >}} (brutto, original) angegeben, zusätzlich die Änderung des bewegten {{< acr CO2 >}} selbst.
 
-**Darstellung:** @fig-revision-co2-art zeigt, welche Übergangsarten die Bilanz verschieben. Dafür werden die Übergänge zu Hauptkategorien zusammengefasst, etwa Wald → Grünland. Die Änderung ist wie oben in Prozent des bewegten CO~2~ angegeben. Dargestellt sind die acht Übergangsarten mit der grössten Änderung. Für AS09 → AS18 zeigen zwei weitere Abbildungen mehr Einzelheiten: das Alluvialdiagramm, wie sich die Übergangsarten verschieben, die geteilte Matrix die einzelnen {{< acr CC >}}. Diese Periode wird gewählt, weil das {{< acr BFS >}} die Erhebung 2013/18 am häufigsten korrigiert hat (@sec-revision-fragestellung) und weil ihre Wechsel über die Verteilung der Bodenänderung auf 20 Jahre (@sec-treibhausgasinventar) noch in den aktuellen und kommenden Inventarjahren nachwirken. Für alle drei Perioden wären diese Abbildungen nicht mehr lesbar.
+**Darstellung:** @fig-revision-co2-art zeigt, welche Übergangsarten die Bilanz verschieben. Dafür werden die Übergänge zu Hauptkategorien zusammengefasst, etwa Wald → Grünland. Die Änderung ist wie oben in Prozent des bewegten {{< acr CO2 >}} angegeben. Dargestellt sind die acht Übergangsarten mit der grössten Änderung. Für AS09 → AS18 zeigen zwei weitere Abbildungen mehr Einzelheiten: das Alluvialdiagramm, wie sich die Übergangsarten verschieben, die geteilte Matrix die einzelnen {{< acr CC >}}. Diese Periode wird gewählt, weil das {{< acr BFS >}} die Erhebung 2013/18 am häufigsten korrigiert hat (@sec-revision-fragestellung) und weil ihre Wechsel über die Verteilung der Bodenänderung auf 20 Jahre (@sec-treibhausgasinventar) noch in den aktuellen und kommenden Inventarjahren nachwirken. Für alle drei Perioden wären diese Abbildungen nicht mehr lesbar.
 
-- **Alluvialdiagramm** (@fig-revision-co2-alluvial): Es zeigt nur die Punkte mit geändertem Übergang. Die ersten beiden Achsen zeigen den Übergang vor und nach der Revision als Übergangsart, «kein Wechsel» ist eine eigene Klasse. Ob die Revision einen Wechsel hinzufügt oder entfernt, zeigen so die Bänder selbst. Auf der dritten Achse entspricht die Breite der Bänder der Änderung in % des bewegten CO~2~. Der Farbton hebt drei Gruppen hervor: Bänder, an denen Wald beteiligt ist, Wechsel zwischen Ackerland und Grünland sowie Bänder mit Siedlung, alle übrigen sind grau. Die Helligkeit zeigt die CO~2~-Wirkung pro ha, also wie stark sich ein Band zwischen der zweiten und der dritten Achse auffächert (unter 50, 50 bis 199 und ab 200 t CO~2~ pro ha). Übergangsarten mit wenig Fläche und Wirkung sind zu «übrige Wechsel» zusammengefasst.
-- **Geteilte Matrix** (@fig-revision-co2-matrix): Sie ist aufgebaut wie die Differenzmatrix der Übergänge, jede Zelle ist aber diagonal in Fläche und CO~2~ geteilt. Damit beide Hälften dieselbe Farbskala nutzen, sind beide als Anteil angegeben: die Fläche in % aller Wechsel, das CO~2~ in % des bewegten CO~2~, jeweils vor der Revision. Die Farbstufen haben feste Grenzen (0.2, 0.5, 1 und 2 %), damit gleiche Farben in beiden Hälften dasselbe bedeuten. Übergänge mit weniger als 10 ha und weniger als 0.1 % des bewegten CO~2~ bleiben weiss.
+- **Alluvialdiagramm** (@fig-revision-co2-alluvial): Es zeigt nur die Punkte mit geändertem Übergang. Die ersten beiden Achsen zeigen den Übergang vor und nach der Revision als Übergangsart, «kein Wechsel» ist eine eigene Klasse. Ob die Revision einen Wechsel hinzufügt oder entfernt, zeigen so die Bänder selbst. Auf der dritten Achse entspricht die Breite der Bänder der Änderung in % des bewegten {{< acr CO2 >}}. Der Farbton hebt drei Gruppen hervor: Bänder, an denen Wald beteiligt ist, Wechsel zwischen Ackerland und Grünland sowie Bänder mit Siedlung, alle übrigen sind grau. Die Helligkeit zeigt die {{< acr CO2 >}}-Wirkung pro ha, also wie stark sich ein Band zwischen der zweiten und der dritten Achse auffächert (unter 50, 50 bis 199 und ab 200 t {{< acr CO2 >}} pro ha). Übergangsarten mit wenig Fläche und Wirkung sind zu «übrige Wechsel» zusammengefasst.
+- **Geteilte Matrix** (@fig-revision-co2-matrix): Sie ist aufgebaut wie die Differenzmatrix der Übergänge, jede Zelle ist aber diagonal in Fläche und {{< acr CO2 >}} geteilt. Damit beide Hälften dieselbe Farbskala nutzen, sind beide als Anteil angegeben: die Fläche in % aller Wechsel, das {{< acr CO2 >}} in % des bewegten {{< acr CO2 >}}, jeweils vor der Revision. Die Farbstufen haben feste Grenzen (0.2, 0.5, 1 und 2 %), damit gleiche Farben in beiden Hälften dasselbe bedeuten. Übergänge mit weniger als 10 ha und weniger als 0.1 % des bewegten {{< acr CO2 >}} bleiben weiss.
 
 **Vereinfachungen:** Die Berechnung ist gegenüber dem Inventar vereinfacht. Die Verteilung der Wechsel auf die Jahre zwischen zwei Erhebungen und die Anpassung des Bodens über 20 Jahre (@sec-treibhausgasinventar) werden nicht nachgebildet. Um die Wirkung dieser Vereinfachung abzuschätzen, wird die Bilanz zusätzlich mit einem Teil der Bodenänderung berechnet. Liegt ein Wechsel im Mittel in der Mitte der Periode, ist der Boden bis zu ihrem Ende erst während einer halben Periodenlänge angepasst, also zu rund 30 % (Perioden von rund 12 Jahren) bzw. 22.5 % (AS09 → AS18, rund 9 Jahre). Als Extremfall wird der Boden ganz weggelassen.
 
@@ -80,6 +80,6 @@ Die Wirkung der Revision wird als Änderung der Netto-Bilanz (revidiert − orig
 Die Ergebnisse werden mit zwei unabhängigen Quellen verglichen. Weil das Gebiet nur sechs Kantone umfasst, wird keine genaue Übereinstimmung erwartet, aber dieselbe Grössenordnung und Richtung.
 
 - **Korrigierte Punkte:** Der Anteil korrigierter Punkte pro Erhebung (72 Grundkategorien) wird mit den Angaben des {{< acr BFS >}} für alle bisher revidierten Kantone verglichen [BFS -@zotero-item-196, Tab. 1].
-- **Flächen pro CC:** Der Anteil jeder {{< acr CC >}} im Jahr 2018 und ihre relative Veränderung seit 1985 werden mit den Flächen der ganzen Schweiz im {{< acr NIR >}} verglichen [BAFU -@SwitzerlandsNationalInventory, Tab. 6-7]. Weil die Tabelle des {{< acr NIR >}} erst 1990 beginnt, wird dort die Veränderung 1990–2018 verwendet.
+- **Flächen pro {{< acr CC >}}:** Der Anteil jeder {{< acr CC >}} im Jahr 2018 und ihre relative Veränderung seit 1985 werden mit den Flächen der ganzen Schweiz im {{< acr NIR >}} verglichen [BAFU -@SwitzerlandsNationalInventory, Tab. 6-7]. Weil die Tabelle des {{< acr NIR >}} erst 1990 beginnt, wird dort die Veränderung 1990–2018 verwendet.
 
 Die Ergebnisse der Plausibilisierung werden in der Diskussion aufgegriffen (@sec-revision-diskussion).
