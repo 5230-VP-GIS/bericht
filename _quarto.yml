@@ -38,8 +38,7 @@ format:
       - headheight=1.1cm # Höhe der Kopfzeile (Logo)
       - headsep=1.9cm # Abstand Kopfzeile -> Text
       - footskip=1.9cm # Abstand Text -> Fusszeile
-    toc: true
-    toc-depth: 3
+    toc: false # Inhaltsverzeichnis manuell nach der Zusammenfassung (bericht.qmd)
     fig-pos: "H"
     colorlinks: false
     include-in-header:
@@ -94,6 +93,9 @@ format:
           \fancyfoot[L]{\kleinschrift Projektbericht Geoinformation und Raumanalyse II}%
           \fancyfoot[R]{\kleinschrift Seite \thepage/\pageref{LastPage}}}
         \pagestyle{plain}
+        % Inhaltsverzeichnis: Punktlinien auch bei Kapiteln, kleinere Abstände
+        \DeclareTOCStyleEntry[beforeskip=.4em plus 1pt,linefill=\TOCLineLeaderFill]{section}{section}
+        \setcounter{tocdepth}{3}
         \let\originaltoc\tableofcontents
         \renewcommand{\tableofcontents}{\originaltoc\clearpage}
 

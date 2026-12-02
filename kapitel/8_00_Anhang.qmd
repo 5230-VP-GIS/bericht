@@ -70,7 +70,9 @@ knitr::kable(flugjahr, digits = 1)
 
 ### Exploration {#sec-anhang-exploration .unnumbered}
 
-Die Abbildungen zeigen die Flugjahre pro Erhebung und den Anteil erstmals korrigierter Punkte, wie in @sec-revision-methode-ausmass beschrieben.
+Die Abbildungen zeigen die korrigierten Punkte pro Erhebung, die Flugjahre pro Erhebung und den Anteil erstmals korrigierter Punkte (@sec-revision-methode-ausmass).
+
+![Korrigierte Punkte pro Erhebung und Stufe der {{< acr NOAS04 >}}: oben alle Abweichungen, unten nur die Erhebung, in der ein Punkt zum ersten Mal abweicht](kapitel/images/Revision/exploration_revidierte_punkte.png){#fig-anhang-punkte width="15cm"}
 
 ![Flugjahr pro Punkt in den fünf Erhebungen (Fassung nach der Revision)](kapitel/images/Revision/exploration_flugjahre.png){#fig-anhang-flugjahre width="16cm"}
 
@@ -78,7 +80,9 @@ Die Abbildungen zeigen die Flugjahre pro Erhebung und den Anteil erstmals korrig
 
 ### Übergangsmatrizen der Nomenklaturstufen {#sec-anhang-matrizen .unnumbered}
 
-Die Abbildungen zeigen die Übergangsmatrizen vor und nach der Revision sowie deren Differenz für die Stufen der Standardnomenklatur.
+Die Abbildungen zeigen die Übergangsmatrizen vor und nach der Revision sowie deren Differenz für die 17 {{< acr CC >}} und für die Stufen der Standardnomenklatur.
+
+![Übergangsmatrizen der {{< acr CC >}} vor und nach der Revision sowie Differenz (revidiert − unrevidiert), Anzahl Punkte pro Übergang. Die Periode AS18 → AS25 liegt nur in der revidierten Fassung vor und ist ohne Differenz gezeigt.](kapitel/images/Revision/matrizen_cc_17_klassen.png){#fig-anhang-matrizen-cc fig-scap="Übergangsmatrizen der CC" width="16cm"}
 
 ![Übergangsmatrizen, 72 Grundkategorien](kapitel/images/Revision/matrizen_72_klassen.png){#fig-anhang-matrizen-72 width="16cm"}
 
@@ -105,23 +109,12 @@ knitr::kable(boden, digits = 1, align = "llrr",
 
 ### Plausibilisierung {#sec-anhang-plausibilisierung .unnumbered}
 
-@tbl-anhang-plaus-bfs vergleicht den Anteil korrigierter Punkte mit den Angaben des {{< acr BFS >}}, @tbl-anhang-plaus-nir die Flächen pro {{< acr CC >}} mit dem {{< acr NIR >}} (@sec-revision-methode-plausibilisierung).
-
-```{r}
-#| echo: false
-#| label: tbl-anhang-plaus-bfs
-#| tbl-cap: "Anteil korrigierter Punkte pro Erhebung (72 Grundkategorien): Gebiet und alle bisher revidierten Kantone [BFS -@zotero-item-196, Tab. 1]"
-
-# Tabelle aus 05_plausibilisierung (output/tables), Kopie in tabellen/Revision
-plaus_bfs <- read.csv("tabellen/Revision/plausibilisierung_bfs.csv", fileEncoding = "UTF-8")
-knitr::kable(plaus_bfs, digits = 1, align = "lrr",
-             col.names = c("Erhebung", "Gebiet [%]", "BFS [%]"))
-```
+@tbl-anhang-plaus-nir vergleicht die Flächen pro {{< acr CC >}} mit dem {{< acr NIR >}} (@sec-revision-methode-plausibilisierung).
 
 ```{r}
 #| echo: false
 #| label: tbl-anhang-plaus-nir
-#| tbl-cap: "Flächenanteil pro CC 2018 und relative Veränderung: Gebiet (1985–2018) und ganze Schweiz (1990–2018) [BAFU -@SwitzerlandsNationalInventory, Tab. 6-7]"
+#| tbl-cap: "Flächenanteil pro CC in AS18 und relative Veränderung: Gebiet (AS85–AS18) und ganze Schweiz (1990–2018) [BAFU -@SwitzerlandsNationalInventory, Tab. 6-7]"
 
 # Tabelle aus 05_plausibilisierung (output/tables), Kopie in tabellen/Revision
 plaus_nir <- read.csv("tabellen/Revision/plausibilisierung_nir.csv", fileEncoding = "UTF-8")
@@ -160,6 +153,6 @@ knitr::kable(kulturcodes, align = "rlllll",
              col.names = c("Code", "Kultur", "Erscheinungsbild", "Fruchtfolge", "Dauer", "Kulturgruppe"))
 ```
 
-### Verfügbarkeit der landwirtschaftlichen Nutzungsflächen
+### Verfügbarkeit der landwirtschaftlichen Nutzungsflächen {.unnumbered}
 
 ![Kulturflächen Einführung nach Gemeinde](kapitel/images/Agrarflaechen/Kulturflächen_Einführung_nach_Gemeinde.png){#fig-anhang-kultur_gem}

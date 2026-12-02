@@ -8,7 +8,7 @@ Das Untersuchungsgebiet umfasst die Kantone Aargau, Basel-Landschaft, Basel-Stad
 
 ![Lage des Untersuchungsgebiets in der Schweiz](kapitel/images/Revision/untersuchungsgebiet.png){#fig-revision-gebiet width="10cm"}
 
-Ausgewertet werden die drei Perioden zwischen den vier abgeschlossenen Erhebungen. Sie werden nach dem Endjahr der Erhebung benannt: AS85 → AS97 (1979/85 → 1992/97), AS97 → AS09 und AS09 → AS18. Die fünfte Erhebung (2020/25) wurde bereits nach dem neuen Verfahren erhoben und liegt nur in einer Fassung vor. Sie kann darum nicht verglichen werden.
+Ausgewertet werden die drei Perioden zwischen den vier abgeschlossenen Erhebungen: AS85 → AS97, AS97 → AS09 und AS09 → AS18 (Benennung in @sec-arealstatistik). Die fünfte Erhebung AS25 wurde bereits nach dem neuen Verfahren erhoben und liegt nur in einer Fassung vor. Sie kann darum nicht verglichen werden.
 
 ### Datengrundlagen {#sec-revision-datengrundlagen}
 
@@ -19,8 +19,8 @@ Ausgewertet werden die drei Perioden zwischen den vier abgeschlossenen Erhebunge
 | {{< acr AS >}} vor / nach Revision | [BFS -@bundesamtfuerstatistikbfsArealstatistikSchweizZeitreihe2026; -@zotero-item-268] | Nutzung und Bedeckung pro Punkt |
 | {{< acr CC >}}-Zuordnung | [BAFU -@SwitzerlandsNationalInventory, Tab. 6-5] | Nutzung × Bedeckung → 17 {{< acr CC >}} |
 | Kohlenstoffvorräte | [BAFU -@SwitzerlandsNationalInventory, Tab. 6-4] | t {{< acr C >}}/ha pro {{< acr CC >}}, Höhenzone, LFI-Region |
-| Kantonsgrenzen | [swisstopo -@zotero-item-269] | Gebiet, Kanton pro Punkt |
-| {{< acr DHM25 >}} | [swisstopo -@zotero-item-270] | Höhe, Höhenzone, Neigung |
+| Kantonsgrenzen | [©swisstopo -@zotero-item-269] | Gebiet, Kanton pro Punkt |
+| {{< acr DHM25 >}} | [©swisstopo -@zotero-item-270] | Höhe, Höhenzone, Neigung |
 | LFI-Regionen | [WSL -@zotero-item-271] | Waldvorrat nach Region |
 | Bauzonen (harmonisiert) | [ARE -@zotero-item-272] | in / ausserhalb Bauzone |
 

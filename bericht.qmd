@@ -14,6 +14,11 @@ date: today
 
 {{< include kapitel/0_01_Zusammenfassung.qmd >}}
 
+```{=latex}
+\clearpage
+\tableofcontents
+```
+
 {{< include kapitel/0_02_Abkuerzungsverzeichnis.qmd >}}
 
 {{< include kapitel/1_00_Einleitung.qmd >}}
