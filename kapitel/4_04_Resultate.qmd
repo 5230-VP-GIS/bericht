@@ -4,18 +4,18 @@ Die Resultate sind nach den Unterfragen @sec-tpb-fragestellung gegliedert. Zunä
 
 ### Räumliche Abbildung der Nutzungsflächen durch die Arealstatistik {#sec-tpb-res-abdeckung}
 
-In der Nordwestschweiz weist die {{< acr AS >}} (Flugjahr 2024) 53’133 ha als Landwirtschaft aus, die Nutzungsflächen (2025) 55’620 ha Agrarfläche. Die {{< acr AS >}} unterschätzt die Agrarfläche damit um 2’487 ha oder 4,5 % (@tbl-abdeckung-zerlegung). Die Stichprobe trägt mit 80 ha kaum zu dieser Differenz bei. Die vollständige Auswertung ist in der Dokumentation der Skripte enthalten ([Räumliche Abdeckung](https://5230-vp-gis.github.io/Agrarnutzungswechsel/02_Räumliche_Abdeckung_AS.html)).
+In der Nordwestschweiz weist die {{< acr AS >}} (Flugjahr 2024) 53’133 ha als Landwirtschaft aus, die Nutzungsflächen (2025) 55’620 ha Agrarfläche. Die Landwirtschaftsfläche der {{< acr AS >}} liegt damit um 2’487 ha oder 4,5 % unter der Agrarfläche der Nutzungsflächen (@tbl-abdeckung-zerlegung). Die Stichprobe trägt mit 80 ha kaum zu dieser Differenz bei. Die vollständige Auswertung ist in der Dokumentation der Skripte enthalten ([Räumliche Abdeckung](https://5230-vp-gis.github.io/Agrarnutzungswechsel/02_Räumliche_Abdeckung_AS.html)).
 
 | Teil | Fläche (ha) | Anteil an der Referenz |
 |-----------------------------------|-----------------:|-----------------:|
-| Nicht erkannt (Agrarfläche, in der {{< acr AS >}} anders klassiert) | −3’986 | −7,2 % |
-| Zusätzlich (in der {{< acr AS >}} Landwirtschaft, keine Agrarfläche) | 1’579 | 2,8 % |
+| Agrarfläche, in der {{< acr AS >}} nicht als Landwirtschaft klassiert | −3’986 | −7,2 % |
+| In der {{< acr AS >}} Landwirtschaft, keine Agrarfläche | 1’579 | 2,8 % |
 | Stichprobe (Punkte gegenüber Polygonfläche) | −80 | −0,1 % |
 | Differenz {{< acr AS >}} − Nutzungsflächen | −2’487 | −4,5 % |
 
 : Zerlegung der Differenz zwischen der Landwirtschaftsfläche der {{< acr AS >}} und der Agrarfläche der Nutzungsflächen (Referenz: 55’620 ha) in der Nordwestschweiz {#tbl-abdeckung-zerlegung}
 
-Die Netto-Differenz setzt sich aus zwei gegenläufigen Abweichungen zusammen. Von den 55’540 Punkten auf einer Agrarfläche klassiert die {{< acr AS >}} 92,8 % als Landwirtschaft. Die nicht erkannten Punkte liegen zu 90,0 % auf Dauergrünland oder Sömmerungsweiden, Ackerkulturen machen nur 2,1 % aus. Die {{< acr AS >}} klassiert diese Punkte meist als Wald und Gehölze (77,8 %) und seltener als Siedlung (18,7 %). Von den zusätzlich als Landwirtschaft erfassten Punkten liegen 98,4 % auf keiner Nutzungsfläche. Es handelt sich vor allem um Naturwiesen und Heimweiden (61,2 %) sowie um Obst-, Reb- und Gartenbau (21,3 %).
+Die Netto-Differenz setzt sich aus zwei gegenläufigen Abweichungen zusammen. Von den 55’540 Punkten auf einer Agrarfläche klassiert die {{< acr AS >}} 92,8 % als Landwirtschaft. Die übrigen Punkte liegen zu 90,0 % auf Dauergrünland oder Sömmerungsweiden, Ackerkulturen machen nur 2,1 % aus. Die {{< acr AS >}} klassiert diese Punkte meist als Wald und Gehölze (77,8 %) und seltener als Siedlung (18,7 %). Umgekehrt liegen 98,4 % der Punkte, welche die {{< acr AS >}} zusätzlich als Landwirtschaft klassiert, ausserhalb jeder Nutzungsfläche. Es handelt sich vor allem um Naturwiesen und Heimweiden (61,2 %) sowie um Obst-, Reb- und Gartenbau (21,3 %).
 
 ### Typisierung der Fruchtfolge {#sec-tpb-res-typisierung}
 
@@ -80,7 +80,7 @@ Die räumliche Verteilung der rekonstruierten Kulturgruppen und ihrer Entropie z
 
 ### Vergleich mit der Arealstatistik
 
-Bei rund 87,7 % der 5’502 verglichenen Arealstatistikpunkte stimmt die für 2016 rekonstruierte AS17-Klasse mit der Zuordnung der Arealstatistik überein.
+Von den 7’662 rekonstruierten Punkten wurden 5’502 im Jahr 2016 beflogen und werden mit der Arealstatistik verglichen. Bei 87,7 % davon stimmt die für 2016 rekonstruierte AS17-Klasse mit der Zuordnung der Arealstatistik überein.
 Die Übernahme der beobachteten Kulturgruppe von 2017 führt an allen 5’502 verglichenen Punkten zur gleichen AS17-Zuordnung wie die Top-1-Markov-Rekonstruktion. Beide Ansätze erreichen damit dieselbe Übereinstimmung mit der Arealstatistik.
 
 Von den 522 Punkten, die als Naturwiesen und Heimweiden rekonstruiert wurden und von der Arealstatistik abweichen, ordnet die Arealstatistik 189 dem Ackerland zu (36,2 %). Weitere 134 Punkte (25,7 %) entfallen auf Wald und Gehölze (siehe @tbl-abweichungen-dauergruenland).
@@ -96,7 +96,7 @@ Von den 522 Punkten, die als Naturwiesen und Heimweiden rekonstruiert wurden und
 
 : Abweichende Zuordnungen der als Naturwiesen und Heimweiden rekonstruierten Punkte für 2016 {#tbl-abweichungen-dauergruenland}
 
-Im direkten Vergleich für 2017 ordnet die Arealstatistik 33 der 271 in den BLW-Daten als Kunstwiese erfassten Punkte (12,2 %) den Naturwiesen und Heimweiden zu. Bei Getreide und Mais liegt dieser Anteil bei rund 1 %. Insgesamt stimmt die AS17-Zuordnung bei 86,3 % der Kunstwiesenpunkte mit der Arealstatistik überein, gegenüber 98,9 % bei Getreide und 99,1 % bei Mais (siehe @tbl-uebereinstimmung-as-bo).
+Im direkten Vergleich für 2017 ordnet die Arealstatistik 33 der 271 in den BLW-Daten als Kunstwiese erfassten Punkte (12,2 %) den Naturwiesen und Heimweiden zu. Bei Getreide und Mais liegt dieser Anteil bei rund 1 %. Insgesamt stimmt die AS17-Zuordnung bei 86,3 % der Kunstwiesenpunkte mit der Arealstatistik überein, gegenüber 98,9 % bei Getreide und 99,1 % bei Mais (siehe @tbl-uebereinstimmung-as-bo). Die tiefste Übereinstimmung zeigt im direkten Vergleich jedoch das Dauergrünland (68,5 %): Die Arealstatistik ordnet 91 der 495 in den BLW-Daten als Dauergrünland erfassten Punkte (18,4 %) dem Ackerland zu. Bei der Rekonstruktion 2016 sind es 189 von 3’338 Punkten (5,7 %).
 
 | Beobachtete Kulturgruppe 2017 | Rekonstruktion 2016 | Direkter Vergleich 2017 |
 |---|---:|---:|
