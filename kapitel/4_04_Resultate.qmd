@@ -1,10 +1,24 @@
 ## Resultate {#sec-tpb-resultate}
 
-Die Resultate sind nach den Unterfragen aus dem Kapitel @sec-revision-fragestellung gegliedert. Zunächst werden die Fruchtfolgemuster, die typische Dauer von Kunstwiesen und ihre Einbindung in die Fruchtfolgen dargestellt. Anschliessend folgen die Resultate der Modellvalidierung, der Rekonstruktion für das Jahr 2016 und des Vergleichs mit der {{< acr AS >}}.
+Die Resultate sind nach den Unterfragen @sec-tpb-fragestellung gegliedert. Zunächst wird die Typisierung der Fruchtfolge dargestellt, einschliesslich der Dauer von Kunstwiesen und ihrer Einbindung in die Fruchtfolgen. Anschliessend folgen die Resultate der Modellvalidierung, der Rekonstruktion für das Jahr 2016 und des Vergleichs mit der {{< acr AS >}}.
 
-### Fruchtfolgemuster
+### Typisierung der Fruchtfolge {#sec-tpb-res-typisierung}
 
-### Kunstwiesen und ihre Fruchtfolgen
+In die Typisierung gehen 34’809 {{< acr AS >}}-Punkte im Kanton Zürich ein, was rund 34’800 ha entspricht. Die vollständige Auswertung mit allen Tabellen und Grafiken ist in der Dokumentation der Skripte enthalten ([Typisierung der Fruchtfolge](https://5230-vp-gis.github.io/Agrarnutzungswechsel/03_Typisierung_ZH.html)).
+
+**Fruchtfolgetypen.** Die acht Typen lassen sich drei Gruppen zuordnen (@fig-ff-mosaik). Ackerfruchtfolgen (T5–T8) umfassen 50 % der Punkte. Getreide und Mais bilden darin fast überall die Basis, regelmässig ergänzt durch Hackfrüchte (T6, 14 %), Raps oder Leguminosen (T7, 14 %) oder beides (T5, 5 %). Getreide–Mais-Fruchtfolgen ohne weitere regelmässige Kulturen (T8) machen 18 % aus. Fruchtfolgen mit Kunstwiese umfassen 39 % der Punkte: Bei 29 % ist eine mehrjährige Kunstwiese festes Glied der Fruchtfolge (T4), bei 10 % ist die Fläche überwiegend Kunstwiese (T3). Gemüsebau (T2, 8 %) und Acker–Grünland-Wechsel (T1, 3 %) bilden die übrigen Fälle. In den Ackertypen wechselt die Kultur fast jedes Jahr (0.82–0.98 Wechsel pro Übergang), bei langjähriger Kunstwiese nur bei 0.32 der Übergänge. Werden die Schwellen einzeln um ein Anbaujahr verschoben, wechseln im Mittel 8.6 % der Punkte den Typ, wobei vor allem die Anteile von T3 bis T8 schwanken.
+
+![Anteil der Fruchtfolgetypen (Höhe) und Anteil der Kulturgruppen an den beobachteten Jahren je Typ (Breite), 2017–2025](kapitel/images/Agrarflaechen/Typisierung_Fruchtfolge/02_Mosaik_Typen.png){#fig-ff-mosaik}
+
+**Abfolgen.** Bei allen 13 Kulturgruppen ist Getreide oder Mais die häufigste Folgekultur, wenn die Kultur wechselt. Rüben, Kartoffeln, Raps, Sonnenblumen und Körnerleguminosen stehen höchstens in 2 % der Fälle zwei Jahre hintereinander, Kunstwiese bleibt dagegen in 60 % der Fälle im Folgejahr bestehen. Die verbreitetsten Dreierfolgen sind Getreide → Mais → Getreide (in 23 % der Punkte), Kunstwiese → Mais → Getreide (18 %) und Getreide → Raps → Getreide (18 %).
+
+**Nutzungswechsel.** Von den 37’890 Punkten mit mindestens einem Jahr in einer Fruchtfolgefläche bleiben 89.6 % über den ganzen Zeitraum in der Fruchtfolgefläche. Die übrigen wechseln meist zwischen Fruchtfolgefläche und Dauergrünland (4’080 von 4’725 Wechseln). Wechsel von Dauergrünland in die Fruchtfolgefläche (2’407) sind dabei häufiger als in die Gegenrichtung (1’673).
+
+**Dauer der Kunstwiesen.** Insgesamt wurden 29’789 Kunstwiesenphasen identifiziert, bei 21’449 davon ist der Beginn bekannt. Für diese Phasen ergibt die Kaplan-Meier-Schätzung eine mediane Dauer von 2 Jahren und eine mittlere Dauer von mindestens 2.8 Jahren (restricted mean bis 8 Jahre) (@fig-kw-dauer). Nach einem Jahr bestehen noch 70 % der Kunstwiesen, nach zwei Jahren 40 %, nach drei Jahren 23 % und nach fünf Jahren 13 %.
+
+![Anteil der noch bestehenden Kunstwiesen nach Jahren seit ihrem Beginn (Kaplan-Meier-Schätzung), Phasen mit bekanntem Beginn 2018–2025](kapitel/images/Agrarflaechen/Typisierung_Fruchtfolge/06_Kaplan_Meier_Kunstwiese.png){#fig-kw-dauer}
+
+**Vorkultur und Folgenutzung.** Vor einer Kunstwiese steht meist Getreide (68 %) oder Mais (16 %). Auf eine Kunstwiese folgt meist Mais (63 %) oder Getreide (19 %). Insgesamt folgt auf 95 % der beendeten Kunstwiesen eine Ackerkultur, auf 5 % Dauergrünland und auf 0.3 % eine andere Nutzung. Die häufigste vollständige Abfolge ist Getreide → Kunstwiese → Mais mit 46.6 % der Phasen mit beobachtetem Beginn und Ende.
 
 ### Modellvalidierung mit Daten aus Zürich
 
