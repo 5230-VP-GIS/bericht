@@ -3,7 +3,7 @@ title: |
   Revision der Arealstatistik\
   und Agrarnutzungswechsel:\
   zwei Analysen zur Datengrundlage der CO~2~-Bilanz
-subtitle: "Effekt der Revision und Zuordnung von Kunstwiesen im Kanton Zürich"
+subtitle: "Effekt der Revision und Zuordnung von Kunstwiesen"
 author:
   - Aurelia Weickgenannt
   - Melanie Schiefermüller
