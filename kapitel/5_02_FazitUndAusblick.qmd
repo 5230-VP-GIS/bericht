@@ -5,11 +5,17 @@ Beide Fragestellungen kurz beantworten
 Ausblick: weitere Kantone, zeitliche Interpolation etc
 -->
 
+**Fazit:** Beide Teilprojekte zeigen, dass Wechsel zwischen Ackerland und Grünland in der {{< acr AS >}} unsicher erfasst sind.
+
+**Teilprojekt A:** Die Revision verändert die Übergänge viel stärker als die einzelnen Erhebungen. In der jüngsten Periode AS09 → AS18 wurden nur 3.3 % der Punkte korrigiert, aber 16 % der Wechsel haben sich geändert. Meist fügt die Revision dabei neue Wechsel hinzu, am häufigsten von Ackerland zu Dauergrünland. Die {{< acr CO2 >}}-Bilanz ändert sich dagegen wenig, um höchstens rund 3 % des bewegten {{< acr CO2 >}}, weil sich die Korrekturen in beide Richtungen weitgehend ausgleichen. Wie stark ein Wechsel wirkt, hängt weniger von seiner Fläche ab als vom Unterschied der Kohlenstoffvorräte: Wenige zusätzliche Wechsel vom Wald zum Grünland wirken stärker als viele Wechsel vom Ackerland zum Grünland.
+
+**Teilprojekt B:** Im Kanton Zürich ist die Kunstwiese ein fester Teil der Fruchtfolge. Sie bleibt meist nur rund zwei Jahre bestehen, danach folgt fast immer wieder eine Ackerkultur. Mit einem Markov-Modell lässt sich die Kulturgruppe des Vorjahres in 73 % der Fälle richtig zurückrechnen, häufiger als mit der Annahme, dass sie gleich bleibt (61 %). Die für 2016 rekonstruierte Nutzung stimmt bei 88 % der Punkte mit der {{< acr AS >}} überein. Die {{< acr AS >}} ordnet jedoch rund 12 % der Kunstwiesen den Naturwiesen zu. Dadurch können in der {{< acr AS >}} Wechsel zwischen Ackerland und Grünland entstehen, die es in Wirklichkeit nicht gegeben hat.
+
 **Ausblick:** Folgende Schritte könnten die Ergebnisse vertiefen:
 
 - **Weitere Kantone:** Die Auswertung der Revision auf weitere Kantone ausdehnen, sobald diese revidiert sind, insbesondere auf den Alpenraum, der im Gebiet fehlt.
 - **Inventarmethode:** Die {{< acr CO2 >}}-Wirkung mit der Methode des Inventars berechnen, also mit der Verteilung der Wechsel auf die einzelnen Jahre und der Bodenänderung über 20 Jahre. So liesse sich die Änderung einzelner Inventarjahre beziffern.
 - **Räumliche Autokorrelation:** Prüfen, ob die Korrekturen räumlich gehäuft auftreten (z. B. mit Moran's I). Gehäufte Korrekturen sind nicht unabhängig, was die Vergleiche nach Gruppen und Kantonen relativiert.
-- **Ursachen der Korrekturen:** Den Anteil korrigierter Punkte nach der Lageverschiebung durch den Bezugsrahmenwechsel LV03 → LV95 (0 bis 1.6 m) und nach weiteren Strata auswerten, etwa der Nähe zu Grenzen der Bodenbedeckung. So liessen sich unechte Veränderungen durch die Punktlage von Interpretationsfehlern trennen.
+- **Ursachen der Korrekturen:** Den Anteil korrigierter Punkte nach der Lageverschiebung durch den Bezugsrahmenwechsel {{< acr LV03 >}} → {{< acr LV95 >}} (0 bis 1.6 m) und nach weiteren Strata auswerten, etwa der Nähe zu Grenzen der Bodenbedeckung. So liessen sich unechte Veränderungen durch die Punktlage von Interpretationsfehlern trennen.
 - **Kunstwiesen in der Revision:** Die durch die Revision hinzugefügten Wechsel Ackerland → Dauergrünland mit jährlichen Nutzungsflächen derselben Kantone vergleichen, um zu prüfen, wie viele davon Kunstwiesen sind.
 - **Fruchtfolge pro Betrieb:** Die Kulturfolgen pro Betrieb bündeln statt pro Punkt auszuwerten. Da die Fruchtfolge auf Betriebsebene geplant wird, könnten die Fruchtfolgetypen und die Übergangswahrscheinlichkeiten des Markov-Modells robuster werden, auch bei kurzen Zeitreihen.
