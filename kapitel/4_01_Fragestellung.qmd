@@ -2,7 +2,7 @@
 
 Wie in (@sec-ausgangslage) erläutert, können Wechsel zwischen Ackerland und Grünland zwischen zwei Erhebungen der Arealstatistik unerkannt bleiben. Ein weiterer Fall betrifft die Zuordnung zum Zeitpunkt der Luftbildaufnahme, etwa wenn eine Kunstwiese in der Arealstatistik als Dauerwiese erfasst ist. Um solche Abweichungen zu untersuchen, werden zunächst Fruchtfolgemuster und die Rolle von Kunstwiesen anhand der jährlichen landwirtschaftlichen Nutzungsdaten analysiert. Darauf aufbauend wird die Nutzung für 2016 rekonstruiert und mit der Arealstatistik verglichen.
 
-Daraus ergibt sich folgende Forschugnsfrage:
+Daraus ergibt sich folgende Forschungsfrage:
 
 **Wie zuverlässig lässt sich die landwirtschaftliche Nutzung im Jahr 2016 anhand beobachteter Fruchtfolgemuster rekonstruieren, und welche Abweichungen zeigen sich beim Vergleich mit der Arealstatistik 2013–2018, insbesondere bei Kunstwiesen?**
 

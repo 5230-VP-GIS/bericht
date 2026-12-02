@@ -46,14 +46,14 @@ Für die Modellvalidierung im Kanton Zürich wurde die rückwärtsgerichtete Üb
 | Top 2          | 85,8%        |
 | Top 3          | 90,1%        |
 
-: Terfferquoten der Modellvalidierung für 2021 im Kanton Zürich {#tbl-trefferquoten}
+: Trefferquoten der Modellvalidierung für 2021 im Kanton Zürich {#tbl-trefferquoten}
 
 **Punkte mit und ohne Kulturgruppenwechsel:** Die Top-1-Trefferquote des Markov-Modells lag bei Punkten ohne Kulturgruppenwechsel zwischen 2021 und 2022 bei 93,4 %, bei Punkten mit einem Wechsel bei 41,5 % (siehe @fig-genauigkeit-kulturartenwechsel). Bei Punkten mit einem Wechsel lag die beobachtete Kulturgruppe von 2021 in 64,7 % der Fälle unter den zwei wahrscheinlichsten Prognosen und in 75,9 % der Fälle unter den drei wahrscheinlichsten. Bei Punkten ohne Wechsel betrugen beide Trefferquoten gerundet 99,1 %.
 ![Genauigkeit der Kulturartenwechsel](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/02_Genauigkeit_Kulturgruppenwechsel.png){#fig-genauigkeit-kulturartenwechsel width="70%"}
 
 **Ergebnisse nach Kultur- und Nutzungsgruppe:** Die Trefferquoten unterscheiden sich stark je nach beobachteter Kulturgruppe (@fig-genau-kulturarten). Gut rekonstruiert werden Dauergrünland (Top 1 rund 99 %) und Getreide (fast immer unter den ersten zwei Prognosen), seltene Kulturen wie Raps, Körnerleguminosen, Kartoffeln und Sonnenblumen dagegen kaum oder erst auf Rang 3.
 
-![Progonosegenauigkeit der Kulturarten](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/03_Genauigkeit_Kulturgruppen.png){#fig-genau-kulturarten width="80%"}
+![Prognosegenauigkeit der Kulturarten](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/03_Genauigkeit_Kulturgruppen.png){#fig-genau-kulturarten width="80%"}
 
 Auf Ebene der übergeordneten Nutzungsgruppen erreichen das Referenzmodell, die Zuordnung anhand der wahrscheinlichsten Kulturgruppe und die Zuordnung anhand der summierten Kulturgruppenwahrscheinlichkeiten jeweils eine Gesamttrefferquote von 90,5 % (@fig-genau-nutzungsgruppen).
 
@@ -63,7 +63,7 @@ Auf Ebene der übergeordneten Nutzungsgruppen erreichen das Referenzmodell, die 
 
 ![Kalibrierung des Modells](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/05_Kalibrierung.png){#fig-kalibrierung width="60%"}
 
-### Rekonstuktion der Kulturgruppen für 2016
+### Rekonstruktion der Kulturgruppen für 2016
 
 Für das Jahr 2016 werden die Kulturgruppen an 7'662 Arealstatistikpunkten rekonstruiert. Für alle diese Punkte liegt im Jahr 2017 eine Zuordnung zu einer Kulturgruppe vor. Das Modell ordnet rund die Hälfte der Punkte dem Dauergrünland zu (3'837 Punkte, 50,1 %). Danach folgen Getreide (1'508 Punkte, 19,7 %) und Mais (1'318 Punkte, 17,2 %). Am seltensten wird Brache vorhergesagt (19 Punkte, 0,2 %). @fig-kulturgruppe-top1 zeigt die Verteilung der Top-1-Prognosen nach Kulturgruppe.
 
@@ -74,7 +74,7 @@ Auf Ebene der übergeordneten Nutzungsgruppen sind 50,1 % der Punkte in der Nutz
 Die räumliche Verteilung der rekonstruierten Kulturgruppen und ihrer Entropie zeigt @fig-karten-rekonstruktion-2016 im Anhang.
 
 @fig-prognosewahr zeigt die Verteilung der Modellwahrscheinlichkeiten für die jeweils wahrscheinlichste Kulturgruppe (Top 1). Bei 4’061 der 7’662 rekonstruierten Arealstatistikpunkte (53,0 %) lag diese Wahrscheinlichkeit über 90 %. Die zweithäufigste Klasse war der Bereich von 30,1 bis 40 % mit 2’223 Punkten (29,0 %).
-![Prognosewahrscheinlichkeiten für die Rekonstuktion der Kultrugruppen 2016](kapitel/images/Agrarflaechen/Rekonstuktion_2016/04_Prognosewahrscheinlichkeiten.png){#fig-prognosewahr width="70%"}
+![Prognosewahrscheinlichkeiten für die Rekonstruktion der Kulturgruppen 2016](kapitel/images/Agrarflaechen/Rekonstuktion_2016/04_Prognosewahrscheinlichkeiten.png){#fig-prognosewahr width="70%"}
 
 ### Vergleich mit der Arealstatistik
 
@@ -110,7 +110,7 @@ Die Übereinstimmung mit der Arealstatistik steigt nicht mit der Modellsicherhei
 ::: {#fig-as-uebereinstimmung layout-ncol="2"}
 ![Übereinstimmung der Wahrscheinlichkeiten](kapitel/images/Agrarflaechen/Vergleich_AS/02_Uebereinstimmung_Wahrscheinlichkeit.png){#fig-as-wahrscheinlichkeit}
 
-![Übereinstimmgung der Entropie](kapitel/images/Agrarflaechen/Vergleich_AS/03_Uebereinstimmung_Entropie.png){#fig-as-entropie}
+![Übereinstimmung der Entropie](kapitel/images/Agrarflaechen/Vergleich_AS/03_Uebereinstimmung_Entropie.png){#fig-as-entropie}
 
 Übereinstimmung der Rekonstruktion 2016 mit der Arealstatistik im Kanton Zürich.
 :::
