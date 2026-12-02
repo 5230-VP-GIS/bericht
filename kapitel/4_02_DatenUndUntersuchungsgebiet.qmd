@@ -28,6 +28,10 @@ Die Untersuchung umfasst damit zwei Gebiete (@fig-untersuchungsgebiete-agrar): d
 
 Für die Analyse werden die Stichprobenpunkte der {{< acr AS >}} mit den landwirtschaftlichen Nutzungsflächen beider Untersuchungsgebiete verknüpft. @tbl-agrar-daten gibt einen Überblick über die dafür verwendeten Datensätze, ihre Quellen und ihren Zweck.
 
+```{=latex}
+\begingroup\renewcommand{\arraystretch}{1.6}
+```
+
 | Datensatz | Quelle | Verwendung |
 |--------------------|------------------------|----------------------------|
 | {{< acr AS >}} Zeitreihe | [BFS -@zotero-item-268] | Alle Erhebungen pro Punkt seit 1979/85 |
@@ -38,3 +42,7 @@ Für die Analyse werden die Stichprobenpunkte der {{< acr AS >}} mit den landwir
 | Übersetzungstabelle Kulturcodes | eigene Erstellung (@tbl-anhang-kulturcodes) | Kulturcode → Erscheinungsbild, Fruchtfolge, Dauer, Kulturgruppe |
 
 : Verwendete Datensätze {#tbl-agrar-daten}
+
+```{=latex}
+\endgroup
+```

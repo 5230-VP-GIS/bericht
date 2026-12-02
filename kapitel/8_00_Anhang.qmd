@@ -166,7 +166,7 @@ knitr::kable(kulturcodes, align = "rlllll",
 
 ### Räumliche Verteilung der Rekonstruktion 2016
 
-@fig-raum-kultur zeigt die räumliche Verteilung der für 2016 rekonstruierten Kulturgruppen im Kanton Zürich. Die Punkte konzentrieren sich auf mehrere Gebiete, was die Verfügbarkeit der Ausgangsdaten widerspiegelt: Da für 2017 nur in wenigen Gemeinden Nutzungsflächen vorlagen (@fig-anhang-kultur_gem), war die Rekonstruktion auf diese Punkte beschränkt. Im Süden und Südosten des Kantons ordnet das Modell grössere Ansammlungen von Punkten dem Dauergrünland zu. Dort liegen auch viele Punkte in der tiefsten Entropieklasse (0,0–0,2, @fig-raum-kultur-entropie), die Modellwahrscheinlichkeit konzentriert sich also auf wenige Kulturgruppen.
+@fig-raum-kultur zeigt die räumliche Verteilung der für 2016 rekonstruierten Kulturgruppen im Kanton Zürich. Die Punkte konzentrieren sich auf mehrere Gebiete, was die Verfügbarkeit der Ausgangsdaten widerspiegelt: Da für 2017 nur in wenigen Gemeinden Nutzungsflächen vorlagen (@fig-anhang-kultur_gem), war die Rekonstruktion auf diese Punkte beschränkt. Im Süden und Südosten des Kantons ordnet das Modell grössere Ansammlungen von Punkten dem Dauergrünland zu. Dort liegen auch viele Punkte in der tiefsten Entropieklasse (0.0–0.2, @fig-raum-kultur-entropie), die Modellwahrscheinlichkeit konzentriert sich also auf wenige Kulturgruppen.
 
 ::: {#fig-karten-rekonstruktion-2016 layout-ncol="2"}
 ![Rekonstruierte Kulturgruppen](kapitel/images/Agrarflaechen/Rekonstuktion_2016/02_Karte_Kulturgruppen_2016.png){#fig-raum-kultur}
