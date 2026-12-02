@@ -1,35 +1,50 @@
 ## Resultate {#sec-tpb-resultate}
 
-Die Resultate sind nach den Unterfragen @sec-tpb-fragestellung gegliedert. Zunächst wird die Typisierung der Fruchtfolge dargestellt, einschliesslich der Dauer von Kunstwiesen und ihrer Einbindung in die Fruchtfolgen. Anschliessend folgen die Resultate der Modellvalidierung, der Rekonstruktion für das Jahr 2016 und des Vergleichs mit der {{< acr AS >}}.
+Die Resultate sind nach den Unterfragen @sec-tpb-fragestellung gegliedert. Zunächst wird gezeigt, wie gut die {{< acr AS >}} die landwirtschaftlichen Nutzungsflächen abbildet. Danach folgt die Typisierung der Fruchtfolge, einschliesslich der Dauer von Kunstwiesen und ihrer Einbindung in die Fruchtfolgen. Anschliessend folgen die Resultate der Modellvalidierung, der Rekonstruktion für das Jahr 2016 und des Vergleichs mit der {{< acr AS >}}.
+
+### Räumliche Abbildung der Nutzungsflächen durch die Arealstatistik {#sec-tpb-res-abdeckung}
+
+In der Nordwestschweiz weist die {{< acr AS >}} (Flugjahr 2024) 53’133 ha als Landwirtschaft aus, die Nutzungsflächen (2025) 55’620 ha Agrarfläche. Die {{< acr AS >}} unterschätzt die Agrarfläche damit um 2’487 ha oder 4,5 % (@tbl-abdeckung-zerlegung). Die Stichprobe trägt mit 80 ha kaum zu dieser Differenz bei. Die vollständige Auswertung ist in der Dokumentation der Skripte enthalten ([Räumliche Abdeckung](https://5230-vp-gis.github.io/Agrarnutzungswechsel/02_Räumliche_Abdeckung_AS.html)).
+
+| Teil | Fläche (ha) | Anteil an der Referenz |
+|--------------------------------------------------|----------:|----------:|
+| Nicht erkannt (Agrarfläche, in der AS anders klassiert) | −3’986 | −7,2 % |
+| Zusätzlich (in der AS Landwirtschaft, keine Agrarfläche) | 1’579 | 2,8 % |
+| Stichprobe (Punkte gegenüber Polygonfläche) | −80 | −0,1 % |
+| Differenz AS − Nutzungsflächen | −2’487 | −4,5 % |
+
+: Zerlegung der Differenz zwischen der Landwirtschaftsfläche der AS und der Agrarfläche der Nutzungsflächen (Referenz: 55’620 ha) in der Nordwestschweiz {#tbl-abdeckung-zerlegung}
+
+Die Netto-Differenz setzt sich aus zwei gegenläufigen Abweichungen zusammen. Von den 55’540 Punkten auf einer Agrarfläche klassiert die {{< acr AS >}} 92,8 % als Landwirtschaft. Die nicht erkannten Punkte liegen zu 90,0 % auf Dauergrünland oder Sömmerungsweiden, Ackerkulturen machen nur 2,1 % aus. Die {{< acr AS >}} klassiert diese Punkte meist als Wald und Gehölze (77,8 %) und seltener als Siedlung (18,7 %). Von den zusätzlich als Landwirtschaft erfassten Punkten liegen 98,4 % auf keiner Nutzungsfläche. Es handelt sich vor allem um Naturwiesen und Heimweiden (61,2 %) sowie um Obst-, Reb- und Gartenbau (21,3 %).
 
 ### Typisierung der Fruchtfolge {#sec-tpb-res-typisierung}
 
-In die Typisierung gehen 34’809 {{< acr AS >}}-Punkte im Kanton Zürich ein, was rund 34’800 ha entspricht. Die vollständige Auswertung mit allen Tabellen und Grafiken ist in der Dokumentation der Skripte enthalten ([Typisierung der Fruchtfolge](https://5230-vp-gis.github.io/Agrarnutzungswechsel/03_Typisierung_ZH.html)).
+Dieser Abschnitt beantwortet die Unterfragen FF-AG-1a (Fruchtfolgetypen, Abfolgen und Nutzungswechsel) und FF-AG-1b (Dauer, Vorkultur und Folgenutzung der Kunstwiesen). In die Typisierung gehen 34’809 {{< acr AS >}}-Punkte im Kanton Zürich ein (je rund 1 ha). Die vollständige Auswertung mit allen Tabellen und Grafiken ist in der Dokumentation der Skripte enthalten ([Typisierung der Fruchtfolge](https://5230-vp-gis.github.io/Agrarnutzungswechsel/03_Typisierung_ZH.html)).
 
-**Fruchtfolgetypen.** Die acht Typen lassen sich drei Gruppen zuordnen (@fig-ff-mosaik). Ackerfruchtfolgen (T5–T8) umfassen 50 % der Punkte. Getreide und Mais bilden darin fast überall die Basis, regelmässig ergänzt durch Hackfrüchte (T6, 14 %), Raps oder Leguminosen (T7, 14 %) oder beides (T5, 5 %). Getreide–Mais-Fruchtfolgen ohne weitere regelmässige Kulturen (T8) machen 18 % aus. Fruchtfolgen mit Kunstwiese umfassen 39 % der Punkte: Bei 29 % ist eine mehrjährige Kunstwiese festes Glied der Fruchtfolge (T4), bei 10 % ist die Fläche überwiegend Kunstwiese (T3). Gemüsebau (T2, 8 %) und Acker–Grünland-Wechsel (T1, 3 %) bilden die übrigen Fälle. In den Ackertypen wechselt die Kultur fast jedes Jahr (0.82–0.98 Wechsel pro Übergang), bei langjähriger Kunstwiese nur bei 0.32 der Übergänge. Werden die Schwellen einzeln um ein Anbaujahr verschoben, wechseln im Mittel 8.6 % der Punkte den Typ, wobei vor allem die Anteile von T3 bis T8 schwanken.
+**Fruchtfolgetypen.** @fig-ff-mosaik zeigt die acht identifizierten Fruchtfolgetypen mit ihrem Anteil an den Punkten und der Zusammensetzung ihrer Kulturgruppen. Der häufigste Typ ist die Futterbau-Fruchtfolge (T4) mit 29 % der Punkte, der seltenste der Acker–Grünland-Wechsel (T1) mit 3 %. Werden die Schwellen einzeln um ein Anbaujahr verschoben, wechseln im Mittel 9 % der Punkte den Typ. Am stärksten schwankt dabei der Anteil von T4, nämlich zwischen 17 und 39 %.
 
 ![Anteil der Fruchtfolgetypen (Höhe) und Anteil der Kulturgruppen an den beobachteten Jahren je Typ (Breite), 2017–2025](kapitel/images/Agrarflaechen/Typisierung_Fruchtfolge/02_Mosaik_Typen.png){#fig-ff-mosaik}
 
-**Abfolgen.** Bei allen 13 Kulturgruppen ist Getreide oder Mais die häufigste Folgekultur, wenn die Kultur wechselt. Rüben, Kartoffeln, Raps, Sonnenblumen und Körnerleguminosen stehen höchstens in 2 % der Fälle zwei Jahre hintereinander, Kunstwiese bleibt dagegen in 60 % der Fälle im Folgejahr bestehen. Die verbreitetsten Dreierfolgen sind Getreide → Mais → Getreide (in 23 % der Punkte), Kunstwiese → Mais → Getreide (18 %) und Getreide → Raps → Getreide (18 %).
+**Abfolgen.** Bei allen 13 Kulturgruppen ist Getreide oder Mais die häufigste Folgekultur, wenn die Kultur wechselt. Rüben, Kartoffeln, Raps, Sonnenblumen und Körnerleguminosen stehen höchstens in 2 % der Fälle zwei Jahre hintereinander. Die verbreitetsten Dreierfolgen sind Getreide → Mais → Getreide, die bei 23 % der Punkte mindestens einmal vorkommt, sowie Kunstwiese → Mais → Getreide und Getreide → Raps → Getreide mit je 18 %.
 
-**Nutzungswechsel.** Von den 37’890 Punkten mit mindestens einem Jahr in einer Fruchtfolgefläche bleiben 89.6 % über den ganzen Zeitraum in der Fruchtfolgefläche. Die übrigen wechseln meist zwischen Fruchtfolgefläche und Dauergrünland (4’080 von 4’725 Wechseln). Wechsel von Dauergrünland in die Fruchtfolgefläche (2’407) sind dabei häufiger als in die Gegenrichtung (1’673).
+**Nutzungswechsel.** Für die Nutzungswechsel werden alle 37’890 Punkte mit mindestens einem Jahr in einer Fruchtfolgefläche betrachtet. Davon bleiben 90 % über den ganzen Zeitraum in der Fruchtfolgefläche. Die übrigen wechseln meist zwischen Fruchtfolgefläche und Dauergrünland (4’080 von 4’725 Wechseln). Wechsel von Dauergrünland in die Fruchtfolgefläche (2’407) sind dabei häufiger als in die Gegenrichtung (1’673).
 
-**Dauer der Kunstwiesen.** Insgesamt wurden 29’789 Kunstwiesenphasen identifiziert, bei 21’449 davon ist der Beginn bekannt. Für diese Phasen ergibt die Kaplan-Meier-Schätzung eine mediane Dauer von 2 Jahren und eine mittlere Dauer von mindestens 2.8 Jahren (restricted mean bis 8 Jahre) (@fig-kw-dauer). Nach einem Jahr bestehen noch 70 % der Kunstwiesen, nach zwei Jahren 40 %, nach drei Jahren 23 % und nach fünf Jahren 13 %.
+**Dauer der Kunstwiesen.** An allen Punkten mit mindestens einem Jahr Kunstwiese gibt es 29’789 Kunstwiesenphasen, bei 21’449 davon ist der Beginn bekannt. Für diese Phasen ergibt die Kaplan-Meier-Schätzung in @fig-kw-dauer eine mediane Dauer von 2 Jahren und eine mittlere Dauer von mindestens 2,8 Jahren (restricted mean bis 8 Jahre). Nach einem Jahr bestehen noch 70 % der Kunstwiesen, nach zwei Jahren 40 %, nach drei Jahren 23 % und nach fünf Jahren 13 %.
 
 ![Anteil der noch bestehenden Kunstwiesen nach Jahren seit ihrem Beginn (Kaplan-Meier-Schätzung), Phasen mit bekanntem Beginn 2018–2025](kapitel/images/Agrarflaechen/Typisierung_Fruchtfolge/06_Kaplan_Meier_Kunstwiese.png){#fig-kw-dauer}
 
-**Vorkultur und Folgenutzung.** Vor einer Kunstwiese steht meist Getreide (68 %) oder Mais (16 %). Auf eine Kunstwiese folgt meist Mais (63 %) oder Getreide (19 %). Insgesamt folgt auf 95 % der beendeten Kunstwiesen eine Ackerkultur, auf 5 % Dauergrünland und auf 0.3 % eine andere Nutzung. Die häufigste vollständige Abfolge ist Getreide → Kunstwiese → Mais mit 46.6 % der Phasen mit beobachtetem Beginn und Ende.
+**Vorkultur und Folgenutzung.** Vor einer Kunstwiese steht meist Getreide (68 %) oder Mais (16 %). Auf eine Kunstwiese folgt meist Mais (63 %) oder Getreide (19 %). Insgesamt folgt auf 95 % der beendeten Kunstwiesen eine Ackerkultur, auf 5 % Dauergrünland und auf weniger als 1 % eine andere Nutzung. Die häufigste vollständige Abfolge ist Getreide → Kunstwiese → Mais mit 47 % der Phasen mit beobachtetem Beginn und Ende.
 
 ### Modellvalidierung mit Daten aus Zürich
 
-Für die Modellvalidierung im Kanton Zürich wurde die rückwärtsgerichtete Übergangsmatrix aus 320’175 Jahresübergängen berechnet. Die Trefferquoten wurden anhand der separat ausgewerteten Übergänge von 2021 auf 2022 bestimmt. Die Top-1-Trefferquote betrug 73.3 %, diejenige des Referenzmodells 61.1 %. Die beiden Trefferquoten unterschieden sich damit um 12.2 Prozentpunkte. Bei Berücksichtigung der zwei beziehungsweise drei wahrscheinlichsten Kulturgruppen lagen die Trefferquoten bei 85.8 % und 90.1 % (siehe @tbl-trefferquoten).
+Für die Modellvalidierung im Kanton Zürich wurde die rückwärtsgerichtete Übergangsmatrix aus 320’175 Jahresübergängen berechnet. Die Trefferquoten wurden anhand der separat ausgewerteten Übergänge von 2021 auf 2022 bestimmt. Die Top-1-Trefferquote betrug 73,3 %, diejenige des Referenzmodells 61,1 %. Die beiden Trefferquoten unterschieden sich damit um 12,2 Prozentpunkte. Bei Berücksichtigung der zwei beziehungsweise drei wahrscheinlichsten Kulturgruppen lagen die Trefferquoten bei 85,8 % und 90,1 % (siehe @tbl-trefferquoten).
 
 | Prognose       | Trefferquote |
 |----------------|--------------|
-| Referenzmodell | 61.1%        |
-| Top 1          | 73.3%        |
-| Top 2          | 85.8%        |
-| Top 3          | 90.1%        |
+| Referenzmodell | 61,1%        |
+| Top 1          | 73,3%        |
+| Top 2          | 85,8%        |
+| Top 3          | 90,1%        |
 
 : Terfferquoten der Modellvalidierung für 2021 im Kanton Zürich {#tbl-trefferquoten}
 
@@ -47,29 +62,29 @@ Auf Ebene der Nutzungsgruppen erreichten alle drei Ansätze eine Gesamttrefferqu
 
 ![Genauigkeit der Nutzungsgruppen](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/04_Genauigkeit_Nutzungsgruppen.png){#fig-genau-nutzungsgruppen width="60%"}
 
-**Kalibrierung:** Der {{< acr ECE >}} der Top-1-Prognosen für das Validierungsjahr 2021 beträgt 40.6 Prozentpunkte. @fig-kalibrierung stellt für jedes Wahrscheinlichkeitsintervall die mittlere Modellwahrscheinlichkeit der beobachteten Trefferquote gegenüber. Die beobachteten Trefferquoten der Top-1-Prognosen für das Validierungsjahr 2021 liegen in allen dargestellten Wahrscheinlichkeitsintervallen nahe an den mittleren Modellwahrscheinlichkeiten. Die grösste sichtbare Abweichung zeigt sich im Intervall von 40 bis 50 %. Dort liegt die mittlere Modellwahrscheinlichkeit bei rund 46 % und die beobachtete Trefferquote bei rund 48 %. Im Intervall mit den meisten Validierungspunkten liegen beide Werte bei rund 99 %.
+**Kalibrierung:** Der {{< acr ECE >}} der Top-1-Prognosen für das Validierungsjahr 2021 beträgt 40,6 Prozentpunkte. @fig-kalibrierung stellt für jedes Wahrscheinlichkeitsintervall die mittlere Modellwahrscheinlichkeit der beobachteten Trefferquote gegenüber. Die beobachteten Trefferquoten der Top-1-Prognosen für das Validierungsjahr 2021 liegen in allen dargestellten Wahrscheinlichkeitsintervallen nahe an den mittleren Modellwahrscheinlichkeiten. Die grösste sichtbare Abweichung zeigt sich im Intervall von 40 bis 50 %. Dort liegt die mittlere Modellwahrscheinlichkeit bei rund 46 % und die beobachtete Trefferquote bei rund 48 %. Im Intervall mit den meisten Validierungspunkten liegen beide Werte bei rund 99 %.
 
 ![Kalibrierung des Modells](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/05_Kalibrierung.png){#fig-kalibrierung width="60%"}
 
 ### Rekonstuktion der Kulturgruppen für 2016
 
-Für das Jahr 2016 werden die Kulturgruppen an 7'662 Arealstatistikpunkten rekonstruiert. Für alle diese Punkte liegt im Jahr 2017 eine Zuordnung zu einer Kulturgruppe vor. Das Modell ordnet rund die Hälfte der Punkte dem Dauergrünland zu (3'837 Punkte, 50.1 %). Danach folgen Getreide (1'508 Punkte, 19.7 %) und Mais (1'318 Punkte, 17.2 %). Am seltensten wird Brache vorhergesagt (19 Punkte, 0.2 %). @fig-kulturgruppe-top1 zeigt die Verteilung der Top-1-Prognosen nach Kulturgruppe.
+Für das Jahr 2016 werden die Kulturgruppen an 7'662 Arealstatistikpunkten rekonstruiert. Für alle diese Punkte liegt im Jahr 2017 eine Zuordnung zu einer Kulturgruppe vor. Das Modell ordnet rund die Hälfte der Punkte dem Dauergrünland zu (3'837 Punkte, 50,1 %). Danach folgen Getreide (1'508 Punkte, 19,7 %) und Mais (1'318 Punkte, 17,2 %). Am seltensten wird Brache vorhergesagt (19 Punkte, 0,2 %). @fig-kulturgruppe-top1 zeigt die Verteilung der Top-1-Prognosen nach Kulturgruppe.
 
 ![Verteilung der Top-1 Prognose auf die Kulturgruppen](kapitel/images/Agrarflaechen/Rekonstuktion_2016/01_Kulturgruppen_2016.png){#fig-kulturgruppe-top1 width="60%"}
 
-Auf Ebene der übergeordneten Nutzungsgruppen sind 50.1 % der Punkte in der Nutzungsgruppe Dauergrünland (3'837 Punkte), 39.9 % im Ackerland (3'057 Punkte) und 10.0 % in Kunstwiesen (768 Punkte).
+Auf Ebene der übergeordneten Nutzungsgruppen sind 50,1 % der Punkte in der Nutzungsgruppe Dauergrünland (3'837 Punkte), 39,9 % im Ackerland (3'057 Punkte) und 10,0 % in Kunstwiesen (768 Punkte).
 
 @fig-raum-kultur zeigt die räumliche Verteilung der für 2016 rekonstruierten Kulturgruppen im Kanton Zürich. Die dargestellten Arealstatistikpunkte konzentrieren sich auf mehrere Gebiete im Kanton. Diese räumlichen Häufungen spiegeln die Verfügbarkeit der Ausgangsdaten wider. Da für 2017 nur in wenigen Gemeinden Angaben zu den landwirtschaftlichen Nutzungsflächen vorlagen (siehe Kapitel …, Abbildung …), war die Rekonstruktion für 2016 auf Punkte mit diesen Angaben beschränkt. Besonders im Süden und Südosten des Kantons finden sich grössere Ansammlungen von Punkten, die das Modell dem Dauergrünland zuordnete.
 
 ![Räumliche Verteilung der rekonstuierten Kulturgruppen, eingefärbt nach ihrer Kulturgruppe](kapitel/images/Agrarflaechen/Rekonstuktion_2016/02_Karte_Kulturgruppen_2016.png){#fig-raum-kultur width="60%"}
 
-@fig-raum-kultur-entropie zeigt die normalisierte Entropie der Kulturgruppenprognosen. In den Gebieten im Süden und Südosten, in denen das Modell häufig Dauergrünland vorhersagte, liegen viele Punkte in der tiefsten Entropieklasse (0.0–0.2). Die Modellwahrscheinlichkeit konzentriert sich an diesen Punkten somit stärker auf wenige Kulturgruppen.
+@fig-raum-kultur-entropie zeigt die normalisierte Entropie der Kulturgruppenprognosen. In den Gebieten im Süden und Südosten, in denen das Modell häufig Dauergrünland vorhersagte, liegen viele Punkte in der tiefsten Entropieklasse (0,0–0,2). Die Modellwahrscheinlichkeit konzentriert sich an diesen Punkten somit stärker auf wenige Kulturgruppen.
 
 ![Räumliche Verteilung der rekonstuierten Kulturgruppen, eingefärbt nach ihrer Entropie](kapitel/images/Agrarflaechen/Rekonstuktion_2016/03_Karte_Entropie_2016.png){#fig-raum-kultur-entropie width="60%"}
 
-@fig-prognosewahr zeigt die Verteilung der Modellwahrscheinlichkeiten für die jeweils wahrscheinlichste Kulturgruppe (Top 1). Bei 4’061 der 7’662 rekonstruierten Arealstatistikpunkte (53.0 %) lag diese Wahrscheinlichkeit über 90 %. Die zweithäufigste Klasse war der Bereich von 30.1 bis 40 % mit 2’223 Punkten (29.0 %).
+@fig-prognosewahr zeigt die Verteilung der Modellwahrscheinlichkeiten für die jeweils wahrscheinlichste Kulturgruppe (Top 1). Bei 4’061 der 7’662 rekonstruierten Arealstatistikpunkte (53,0 %) lag diese Wahrscheinlichkeit über 90 %. Die zweithäufigste Klasse war der Bereich von 30,1 bis 40 % mit 2’223 Punkten (29,0 %).
 
-Bei der Modellvalidierung für 2021 im Kanton Zürich betrug die Top-1-Trefferquote 73.3 %. Die Kalibrierung zeigte zudem, dass die Modellwahrscheinlichkeiten in den untersuchten Wahrscheinlichkeitsklassen nahe an den beobachteten Trefferquoten lagen (vgl. @fig-kalibrierung). Die für 2016 dargestellten Wahrscheinlichkeiten geben an, wie sicher das Modell die jeweils vorhergesagte Kulturgruppe einschätzt.
+Bei der Modellvalidierung für 2021 im Kanton Zürich betrug die Top-1-Trefferquote 73,3 %. Die Kalibrierung zeigte zudem, dass die Modellwahrscheinlichkeiten in den untersuchten Wahrscheinlichkeitsklassen nahe an den beobachteten Trefferquoten lagen (vgl. @fig-kalibrierung). Die für 2016 dargestellten Wahrscheinlichkeiten geben an, wie sicher das Modell die jeweils vorhergesagte Kulturgruppe einschätzt.
 
 ![Prognosewahrscheinlichkeiten für die Rekonstuktion der Kultrugruppen 2016](kapitel/images/Agrarflaechen/Rekonstuktion_2016/04_Prognosewahrscheinlichkeiten.png){#fig-prognosewahr width="70%"}
 
