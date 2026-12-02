@@ -5,6 +5,12 @@ Beide Fragestellungen kurz beantworten
 Ausblick: weitere Kantone, zeitliche Interpolation etc
 -->
 
+**Fazit:** Beide Teilprojekte zeigen, dass Wechsel zwischen Ackerland und Grünland in der {{< acr AS >}} unsicher erfasst sind.
+
+**Teilprojekt A:** Die Revision verändert die Übergänge viel stärker als die einzelnen Erhebungen. In der jüngsten Periode AS09 → AS18 wurden nur 3.3 % der Punkte korrigiert, aber 16 % der Wechsel haben sich geändert. Meist fügt die Revision dabei neue Wechsel hinzu, am häufigsten von Ackerland zu Dauergrünland. Die {{< acr CO2 >}}-Bilanz ändert sich dagegen wenig, um höchstens rund 3 % des bewegten {{< acr CO2 >}}, weil sich die Korrekturen in beide Richtungen weitgehend ausgleichen. Wie stark ein Wechsel wirkt, hängt weniger von seiner Fläche ab als vom Unterschied der Kohlenstoffvorräte: Wenige zusätzliche Wechsel vom Wald zum Grünland wirken stärker als viele Wechsel vom Ackerland zum Grünland.
+
+**Teilprojekt B:** Im Kanton Zürich ist die Kunstwiese ein fester Teil der Fruchtfolge. Sie bleibt meist nur rund zwei Jahre bestehen, danach folgt fast immer wieder eine Ackerkultur. Mit einem Markov-Modell lässt sich die Kulturgruppe des Vorjahres in 73 % der Fälle richtig zurückrechnen, häufiger als mit der Annahme, dass sie gleich bleibt (61 %). Die für 2016 rekonstruierte Nutzung stimmt bei 88 % der Punkte mit der {{< acr AS >}} überein. Die {{< acr AS >}} ordnet jedoch rund 12 % der Kunstwiesen den Naturwiesen zu. Dadurch können in der {{< acr AS >}} Wechsel zwischen Ackerland und Grünland entstehen, die es in Wirklichkeit nicht gegeben hat.
+
 **Ausblick:** Folgende Schritte könnten die Ergebnisse vertiefen:
 
 - **Weitere Kantone:** Die Auswertung der Revision auf weitere Kantone ausdehnen, sobald diese revidiert sind, insbesondere auf den Alpenraum, der im Gebiet fehlt.
