@@ -12,12 +12,8 @@ Das Verzeichnis nennt die verwendeten KI-Hilfsmittel, die Software und die Repos
 
 KI wurde als Hilfsmittel eingesetzt, Inhalte und Ergebnisse wurden von den Autorinnen und Autoren geprüft.
 
-```{=latex}
-\begingroup\renewcommand{\arraystretch}{1.8}
-```
-
 | KI und Version | Einsatzform | Betroffene Teile der Arbeit | Datum |
-|-----------------|----------------------|------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
+|----------------|-------------------------------------------|-------------------|-------------------|
 | Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Dialogpartner bei der Konzepterstellung: Eingrenzung der Fragestellung, Aufgabenteilung und Zeitplan, Formulierungsvorschläge, Entwürfe für Flussdiagramm und Mockups. | Konzept | Oktober 2026 |
 | Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Unterstützung bei der Literaturrecherche (Hinweise auf Dokumente von BFS, BAFU/NIR und IPCC) und beim Zitieren mit Zotero und Quarto. Quellen von Autoren/Autorinnen selbst gelesen und geprüft. | Grundlagen, Literaturverzeichnis | Oktober–Dezember 2026 |
 | Claude Opus 5.5 (Anthropic) | Unterstützung beim Erstellen der Nachschlagetabelle der Kohlenstoffvorräte (NIR Tab. 6-4). Werte von der Autorin mit der Originaltabelle abgeglichen. | Lookup-Tabelle, Notebook 04b_kohlenstoff_lookup | Oktober 2026 |
@@ -27,18 +23,14 @@ KI wurde als Hilfsmittel eingesetzt, Inhalte und Ergebnisse wurden von den Autor
 | Claude Opus 5.5 (Anthropic) | Vorschläge zur Gestaltung von Grafiken und Bericht und Fehlersuche beim Rendern mit Quarto. | Abbildungen, Bericht | November–Dezember 2026 |
 | Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Formulierungsvorschläge, Kürzung und sprachliche Überarbeitung von Texten. | Konzept, Bericht | Oktober–Dezember 2026 |
 
-: KI-Hilfsmittel
-
-```{=latex}
-\endgroup
-```
+: KI-Hilfsmittel 
 
 ## Software {.unnumbered}
 
 Die Auswertungen wurden in R erstellt, der Bericht mit Quarto.
 
 | Software / R-Paket | Version | Einsatzform | Betroffene Teile |
-|----|----|----|----|
+|------------------|------------------|------------------|------------------|
 | R | 4.5.2 | Datenaufbereitung, Analyse, Grafiken | Analysen |
 | RStudio | 2026.10.0 | Entwicklungsumgebung | Analysen, Bericht |
 | Visual Studio Code | 1.148.0 | Entwicklungsumgebung | Analysen, Bericht |
