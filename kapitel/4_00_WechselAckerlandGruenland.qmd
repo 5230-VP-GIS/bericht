@@ -4,7 +4,7 @@ Teilprojekt B
 
 ungefähr gleich viel Platz wie Teilprojekt A: Methode 4 bis 6 S., Resultate 2.5 bis 5 S., Diskussion ca. 1 S.
 -->
-Anhand der jährlichen Nutzungsdaten werden typische Fruchtfolgen und die Rolle der Kunstwiesen untersucht. Darauf aufbauend wird die landwirtschaftliche Nutzung für 2016 rekonstruiert und mit der Arealstatistik verglichen. Der direkte Vergleich der BLW-Kulturflächen von 2017 mit der Arealstatistik zeigt ergänzend, wie Kunstwiesen in beiden Datensätzen zugeordnet sind.
+Anhand der jährlichen Nutzungsdaten werden typische Fruchtfolgen und die Rolle der Kunstwiesen untersucht. Darauf aufbauend wird die landwirtschaftliche Nutzung für 2016 rekonstruiert und mit der Arealstatistik verglichen. Der direkte Vergleich der {{< acr BLW >}}-Kulturflächen von 2017 mit der Arealstatistik zeigt ergänzend, wie Kunstwiesen in beiden Datensätzen zugeordnet sind.
 
 {{< include kapitel/4_01_Fragestellung.qmd >}}
 
