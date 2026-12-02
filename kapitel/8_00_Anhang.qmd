@@ -141,7 +141,14 @@ knitr::kable(plaus_nir, digits = 1, align = "lrrrr",
 
 ### Übersetzungstabelle der Kulturcodes {#sec-anhang-kulturcodes .unnumbered}
 
-@tbl-anhang-kulturcodes zeigt die Einordnung aller 173 Kulturcodes nach den vier Kriterien aus @sec-tpb-nutzungskategorien. Codes ohne bestimmte Nutzung und überlagernde Bäume haben keine Angabe zu Fruchtfolge und Kulturgruppe.
+@tbl-anhang-kulturcodes zeigt die Einordnung aller 173 Kulturcodes. Die Tabelle enthält alle in den Daten vorkommenden Codes sowie weitere, zusätzlich recherchierte Codes. Ein erster Entwurf wurde mit dem Sprachmodell Claude (Anthropic) erstellt und anschliessend manuell überprüft und wo nötig korrigiert. Jede Kultur ist nach vier Kriterien eingeordnet:
+
+- **Erscheinungsbild:** wie eine Fläche mit dieser Kultur im Sommer aussieht, eher wie ein Acker oder eher wie eine Wiese.
+- **Fruchtfolge:** ob die Kultur Teil einer Fruchtfolge ist. Winterweizen (513) gehört beispielsweise dazu, Reben (701) nicht.
+- **Dauer:** ob die Kultur *temporär* oder *dauerhaft* ist.
+- **Kulturgruppe:** Zusammenfassung zu wenigen, inhaltlich ähnlichen Gruppen für die Analyse der Fruchtfolge (@sec-tpb-nutzungskategorien).
+
+Codes ohne bestimmte Nutzung und überlagernde Bäume haben keine Angabe zu Fruchtfolge und Kulturgruppe.
 
 ```{r}
 #| echo: false
