@@ -32,8 +32,8 @@ Für die Analyse werden die Stichprobenpunkte der {{< acr AS >}} mit den landwir
 
 | Datensatz | Quelle | Verwendung |
 |--------------------|------------------------|----------------------------|
-| AS Zeitreihe | [BFS -@zotero-item-268] | Alle Erhebungen pro Punkt seit 1979/85 |
-| AS aktueller Stand | [BFS -@bundesamt_fur_statistik_bfs_arealstatistik_2026] | Jüngster Stand pro Punkt, inkl. Flugjahr 2024 in der NWS |
+| {{< acr AS >}} Zeitreihe | [BFS -@zotero-item-268] | Alle Erhebungen pro Punkt seit 1979/85 |
+| {{< acr AS >}} aktueller Stand | [BFS -@bundesamt_fur_statistik_bfs_arealstatistik_2026] | Jüngster Stand pro Punkt, inkl. Flugjahr 2024 in der NWS |
 | Landwirtschaftliche Kulturflächen (Archiv) | [@zotero-item-229] | Nutzungsflächen Kanton Zürich 2017–2025 |
 | Nutzungsflächen (Datenmodell v2 / v3) | [KGK -@zotero-item-241] | Nutzungsflächen NWS 2025, inkl. Nachbarkantone |
 | Kantonsgrenzen (swissBOUNDARIES3D) | [swisstopo -@zotero-item-269] | Eingrenzung der NWS, Karte der Untersuchungsgebiete |

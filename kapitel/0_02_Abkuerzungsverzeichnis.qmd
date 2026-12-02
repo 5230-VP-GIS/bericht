@@ -6,10 +6,12 @@ Wird automatisch aus abkuerzungen.yml erzeugt (alle Einträge, unbenutzte also d
 
 ```{r}
 #| echo: false
+#| output: asis
 z <- readLines("abkuerzungen.yml", encoding = "UTF-8")
 ab <- unlist(yaml::yaml.load(paste(z[z != "---"], collapse = "\n")))
-k <- paste0("\\leavevmode\\hypertarget{acronyms_", names(ab), "}{", names(ab), "}")
-x <- knitr::kable(data.frame(k, ab), format = "latex", booktabs = TRUE, escape = FALSE,
-  linesep = "", row.names = FALSE, col.names = c("Abkürzung", "Erklärung"))
-knitr::asis_output(sub("{ll}", "{@{}p{0.2\\linewidth}p{0.77\\linewidth}@{}}", x, fixed = TRUE))
+# Markdown-Tabelle mit Anker []{#acronyms_KEY} nach der Kurzform (am Zellanfang gäbe es einen Zeilenumbruch), damit die Abkürzungs-Links im PDF und HTML ein Ziel haben
+kurz <- sub("CO2", "CO~2~", names(ab), fixed = TRUE)   # CO2 mit tiefgestellter 2
+cat("| Abkürzung | Erklärung |\n",
+    "|:--------------|:----------------------------------------------------------|\n",
+    paste0("| ", kurz, "[]{#acronyms_", names(ab), "} | ", ab, " |\n"), sep = "")
 ```
