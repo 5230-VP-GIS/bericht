@@ -19,8 +19,8 @@ Ausgewertet werden die drei Perioden zwischen den vier abgeschlossenen Erhebunge
 | {{< acr AS >}} vor / nach Revision | [BFS -@bundesamtfuerstatistikbfsArealstatistikSchweizZeitreihe2026; -@zotero-item-268] | Nutzung und Bedeckung pro Punkt |
 | {{< acr CC >}}-Zuordnung | [BAFU -@SwitzerlandsNationalInventory, Tab. 6-5] | Nutzung × Bedeckung → 17 {{< acr CC >}} |
 | Kohlenstoffvorräte | [BAFU -@SwitzerlandsNationalInventory, Tab. 6-4] | t {{< acr C >}}/ha pro {{< acr CC >}}, Höhenzone, LFI-Region |
-| Kantonsgrenzen | [©swisstopo -@zotero-item-269] | Gebiet, Kanton pro Punkt |
-| {{< acr DHM25 >}} | [©swisstopo -@zotero-item-270] | Höhe, Höhenzone, Neigung |
+| Kantonsgrenzen | [swisstopo -@zotero-item-269] | Gebiet, Kanton pro Punkt |
+| {{< acr DHM25 >}} | [swisstopo -@zotero-item-270] | Höhe, Höhenzone, Neigung |
 | LFI-Regionen | [WSL -@zotero-item-271] | Waldvorrat nach Region |
 | Bauzonen (harmonisiert) | [ARE -@zotero-item-272] | in / ausserhalb Bauzone |
 
