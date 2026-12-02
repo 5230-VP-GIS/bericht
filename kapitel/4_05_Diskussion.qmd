@@ -20,7 +20,9 @@ Für den Vergleich mit der {{< acr AS >}} ist vor allem relevant, wie eine Kunst
 
 ### Genauigkeit der Rekonstruktion (FF-AG-1c)
 
-Auf Ebene der Kulturgruppen bietet das Markov-Modell einen Mehrwert gegenüber der Annahme einer unveränderten Nutzung. Die Genauigkeit hängt aber stark davon ab, ob die Kulturgruppe wechselt: Unveränderte Nutzungen werden fast immer getroffen, Wechsel nur in rund 40 % der Fälle und mit den drei wahrscheinlichsten Kulturgruppen in drei von vier Fällen. Auf Ebene der Nutzungsgruppen bringt das Modell keinen Vorteil, da die häufigen Wechsel zwischen Ackerkulturen, etwa von Getreide zu Mais, dort als unveränderte Nutzung erscheinen.
+Mit einer Top-1-Trefferquote von 73,3 % liegt das Markov-Modell 12,2 Prozentpunkte über dem Referenzmodell, das eine gegenüber dem Vorjahr unveränderte Kulturgruppe annimmt. Auf Ebene der Kulturgruppen bietet das Modell damit einen Mehrwert. Auf Ebene der Nutzungsgruppen bringt es dagegen keinen Vorteil, da die häufigen Wechsel zwischen Ackerkulturen, etwa von Getreide zu Mais, dort als unveränderte Nutzung erscheinen: Beide Kulturgruppen gehören zum Ackerland.
+
+Die Genauigkeit hängt stark davon ab, ob die Kulturgruppe wechselt oder gleich bleibt. Bei unveränderter Kulturgruppe beträgt die Top-1-Trefferquote 93,4 %, bei einem Wechsel nur 41,5 %. Werden bei einem Wechsel die drei wahrscheinlichsten Kulturgruppen berücksichtigt, steigt sie auf 75,9 %. Die Top-3-Prognose liefert damit gerade bei Kulturgruppenwechseln zusätzliche plausible Zuordnungen, für eine eindeutige Zuordnung pro Punkt ist jedoch die Top-1-Trefferquote massgebend.
 
 ### Übereinstimmung mit der Arealstatistik 2013-2018 (FF-AG-2)
 
