@@ -2,8 +2,8 @@
 title: |
   Revision der Arealstatistik\
   und Agrarnutzungswechsel:\
-  Einfluss auf die CO~2~-Bilanz der Schweiz
-subtitle: "Zwei Analysen zur Arealstatistik als Grundlage des Treibhausgasinventars"
+  zwei Analysen zur Datengrundlage der CO~2~-Bilanz
+subtitle: "Effekt der Revision und Zuordnung von Kunstwiesen im Kanton Zürich"
 author:
   - Aurelia Weickgenannt
   - Melanie Schiefermüller
