@@ -18,7 +18,7 @@ Jede festgestellte Veränderung wird einer von drei Arten zugeordnet. Die Art be
 | Nachvollzug | eine Veränderung wurde nicht erfasst   | zum Zeitpunkt der Veränderung                                  |
 | unecht      | falsch, die Fläche ist unverändert     | AS85 bzw. zur letzten Klassenänderung oder Feldverifikation |
 
-: Arten von Veränderungen bei der Revision [BFS -@zotero-item-196, S. 3–4] {#tbl-revision}
+: Arten von Veränderungen bei der Revision [BFS -@zotero-item-196, S. 3–4] {#tbl-revision tbl-scap="Arten von Veränderungen bei der Revision"}
 
 In Genf, Waadt, Neuenburg, Freiburg und Aargau wurde der Zeitpunkt früherer Veränderungen nicht erfasst. Ein Nachvollzug wird dort darum pauschal bis AS09 eingetragen [BFS -@zotero-item-196, S. 4].
 

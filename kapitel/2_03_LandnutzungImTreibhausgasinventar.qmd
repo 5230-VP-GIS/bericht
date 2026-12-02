@@ -8,6 +8,6 @@ Die Treibhausgasbilanz des Sektors {{< acr LULUCF >}} wird massgeblich durch Ver
 | Obstanlage          | Bäume               | 35 Obstgärten                            |
 | Wald                | Bäume               | 12 produktiver Wald                      |
 
-: Beispiel: gleiche Bodenbedeckung (Bäume), verschiedene {{< acr CC >}} je nach Bodennutzung [BAFU -@SwitzerlandsNationalInventory, Tab. 6-5] {#tbl-cc}
+: Beispiel: gleiche Bodenbedeckung (Bäume), verschiedene {{< acr CC >}} je nach Bodennutzung [BAFU -@SwitzerlandsNationalInventory, Tab. 6-5] {#tbl-cc tbl-scap="Gleiche Bodenbedeckung, verschiedene CC je nach Bodennutzung"}
 
 Die {{< acr AS >}} wird nur in mehrjährigen Abständen erhoben (@sec-arealstatistik), das Inventar braucht aber Werte für jedes Jahr. Da das genaue Jahr eines Nutzungswechsels unbekannt ist, verteilt das {{< acr BAFU >}} jeden Wechsel zu gleichen Teilen auf die Jahre zwischen zwei Erhebungen. Liegen diese z. B. neun Jahre auseinander, wird pro Jahr ein Neuntel angerechnet [BAFU -@SwitzerlandsNationalInventory, S. 350–351]. Die Kohlenstoffänderung ergibt sich aus der Differenz der Vorräte von alter und neuer {{< acr CC >}} [BAFU -@SwitzerlandsNationalInventory, S. 333]. Während sich die Biomasse z. B. bei einer Rodung sofort ändert, passt sich der Boden nur langsam an. Seine Änderung wird darum in gleichen Teilen über die folgenden 20 Jahre verbucht [BAFU -@SwitzerlandsNationalInventory, S. 339].

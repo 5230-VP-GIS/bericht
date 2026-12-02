@@ -13,7 +13,7 @@ In der Nordwestschweiz weist die {{< acr AS >}} (Flugjahr 2024) 53'133 ha als La
 | Stichprobe (Punkte gegenüber Polygonfläche) | −80 | −0.1 % |
 | Differenz {{< acr AS >}} − Nutzungsflächen | −2'487 | −4.5 % |
 
-: Zerlegung der Differenz zwischen der Landwirtschaftsfläche der {{< acr AS >}} und der Agrarfläche der Nutzungsflächen (Referenz: 55'620 ha) in der Nordwestschweiz {#tbl-abdeckung-zerlegung}
+: Zerlegung der Differenz zwischen der Landwirtschaftsfläche der {{< acr AS >}} und der Agrarfläche der Nutzungsflächen (Referenz: 55'620 ha) in der Nordwestschweiz {#tbl-abdeckung-zerlegung tbl-scap="Zerlegung der Differenz zwischen Landwirtschaftsfläche und Agrarfläche"}
 
 Die Netto-Differenz setzt sich aus zwei gegenläufigen Abweichungen zusammen. Von den 55'540 Punkten auf einer Agrarfläche klassiert die {{< acr AS >}} 92.8 % als Landwirtschaft. Die übrigen Punkte liegen zu 90.0 % auf Dauergrünland oder Sömmerungsweiden, Ackerkulturen machen nur 2.1 % aus. Die {{< acr AS >}} klassiert diese Punkte meist als Wald und Gehölze (77.8 %) und seltener als Siedlung (18.7 %). Umgekehrt liegen 98.4 % der Punkte, welche die {{< acr AS >}} zusätzlich als Landwirtschaft klassiert, ausserhalb jeder Nutzungsfläche. Es handelt sich vor allem um Naturwiesen und Heimweiden (61.2 %) sowie um Obst-, Reb- und Gartenbau (21.3 %).
 

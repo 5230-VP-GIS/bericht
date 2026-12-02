@@ -13,6 +13,8 @@ link-citations: true
 
 filters:
   - acronyms
+  - at: post-render
+    path: kurztitel.lua # Kurznamen (tbl-scap) und lange Tabellen im Tabellenverzeichnis
 
 acronyms:
   fromfile: abkuerzungen.yml # Abkürzungen hier pflegen, im Text: {{< acr AS >}}
@@ -48,6 +50,8 @@ format:
         \usepackage{xcolor}
         % Bildpfade auch beim Rendern einzelner Kapitel (Arbeitsordner kapitel/) finden
         \graphicspath{{./}{../}}
+        % Mehrzeilige Beschriftungen: kein hängender Einzug, alle Zeilen zentriert
+        \AtBeginDocument{\captionsetup{format=plain, justification=centering}}
         \definecolor{akzent}{RGB}{25,56,113}
         \definecolor{grautext}{RGB}{90,90,90}
         \definecolor{graulinie}{RGB}{200,200,200}

@@ -9,8 +9,6 @@
 -->
 ```
 
-Der Anhang enthält ergänzende Tabellen und Abbildungen, auf die im Text verwiesen wird.
-
 ## Teilprojekt A: Effekt der Revision {#sec-anhang-revision .unnumbered}
 
 ```{=html}
@@ -21,15 +19,12 @@ Tabellen (CSV) von Hand aus Analyse-Repo kopieren.
 -->
 ```
 
-Die folgenden Tabellen und Abbildungen ergänzen @sec-revision-effekt.
-
 ### Punkte im Untersuchungsgebiet {#sec-anhang-gebiet .unnumbered}
-
-@tbl-anhang-gebiet zeigt, wie sich die Punkte auf Kantone, Höhenzonen, Hangneigungsklassen und Bauzone verteilen.
 
 ```{r}
 #| echo: false
 #| label: tbl-anhang-gebiet
+#| tbl-scap: "Punkte im Untersuchungsgebiet nach Lagemerkmal"
 #| tbl-cap: "Punkte im Untersuchungsgebiet nach Lagemerkmal (total 510'051 Punkte)"
 
 # Tabelle aus 03_raum (output/tables), Kopie in tabellen/Revision
@@ -46,8 +41,6 @@ knitr::kable(gebiet, digits = 1, align = "llrr",
 
 ### Geänderte Übergänge nach Kanton und Flugjahr {#sec-anhang-kantone .unnumbered}
 
-@tbl-anhang-kanton zeigt den Anteil geänderter Übergänge pro Kanton und Periode, @tbl-anhang-flugjahr für AS09 → AS18 zusätzlich nach Flugjahr. Ein Strich (–) bedeutet, dass der Kanton in diesem Jahr nicht beflogen wurde.
-
 ```{r}
 #| echo: false
 #| label: tbl-anhang-kanton
@@ -60,7 +53,8 @@ knitr::kable(kanton, digits = 1)
 ```{r}
 #| echo: false
 #| label: tbl-anhang-flugjahr
-#| tbl-cap: "Anteil geänderter Übergänge [% der Wechsel] in AS09 → AS18 nach Kanton und Flugjahr"
+#| tbl-scap: "Geänderte Übergänge AS09 → AS18 nach Kanton und Flugjahr"
+#| tbl-cap: "Anteil geänderter Übergänge [% der Wechsel] in AS09 → AS18 nach Flugjahr (–: nicht beflogen)"
 
 options(knitr.kable.NA = "–")   # leere Felder als Strich anzeigen
 flugjahr <- read.csv("tabellen/Revision/kanton_flugjahr.csv", fileEncoding = "UTF-8",
@@ -70,8 +64,6 @@ knitr::kable(flugjahr, digits = 1)
 
 ### Exploration {#sec-anhang-exploration .unnumbered}
 
-Die Abbildungen zeigen die korrigierten Punkte pro Erhebung, die Flugjahre pro Erhebung und den Anteil erstmals korrigierter Punkte (@sec-revision-methode-ausmass).
-
 ![Korrigierte Punkte pro Erhebung und Stufe der {{< acr NOAS04 >}}: oben alle Abweichungen, unten nur die Erhebung, in der ein Punkt zum ersten Mal abweicht](kapitel/images/Revision/exploration_revidierte_punkte.png){#fig-anhang-punkte width="15cm"}
 
 ![Flugjahr pro Punkt in den fünf Erhebungen (Fassung nach der Revision)](kapitel/images/Revision/exploration_flugjahre.png){#fig-anhang-flugjahre width="16cm"}
@@ -80,9 +72,7 @@ Die Abbildungen zeigen die korrigierten Punkte pro Erhebung, die Flugjahre pro E
 
 ### Übergangsmatrizen der Nomenklaturstufen {#sec-anhang-matrizen .unnumbered}
 
-Die Abbildungen zeigen die Übergangsmatrizen vor und nach der Revision sowie deren Differenz für die 17 {{< acr CC >}} und für die Stufen der Standardnomenklatur.
-
-![Übergangsmatrizen der {{< acr CC >}} vor und nach der Revision sowie Differenz (revidiert − unrevidiert), Anzahl Punkte pro Übergang. Die Periode AS18 → AS25 liegt nur in der revidierten Fassung vor und ist ohne Differenz gezeigt.](kapitel/images/Revision/matrizen_cc_17_klassen.png){#fig-anhang-matrizen-cc fig-scap="Übergangsmatrizen der CC" width="16cm"}
+![Übergangsmatrizen der {{< acr CC >}} vor und nach der Revision sowie Differenz (revidiert − unrevidiert), Anzahl Punkte pro Übergang. Die Periode AS18 → AS25 liegt nur in der revidierten Fassung vor und ist ohne Differenz gezeigt.](kapitel/images/Revision/matrizen_cc_17_klassen.png){#fig-anhang-matrizen-cc fig-scap="Übergangsmatrizen der CC" width="14.5cm"}
 
 ![Übergangsmatrizen, 72 Grundkategorien](kapitel/images/Revision/matrizen_72_klassen.png){#fig-anhang-matrizen-72 width="16cm"}
 
@@ -94,11 +84,10 @@ Die Abbildungen zeigen die Übergangsmatrizen vor und nach der Revision sowie de
 
 ### Empfindlichkeit der CO~2~-Bilanz {#sec-anhang-boden .unnumbered}
 
-@tbl-anhang-boden zeigt die Netto-Bilanz vor der Revision und ihre Änderung durch die Revision, wenn die Bodenänderung ganz, nur anteilig oder gar nicht gezählt wird (@sec-revision-methode-kohlenstoff).
-
 ```{r}
 #| echo: false
 #| label: tbl-anhang-boden
+#| tbl-scap: "Empfindlichkeit der CO~2~-Bilanz gegenüber der Bodenänderung"
 #| tbl-cap: "Netto-Bilanz vor der Revision und Änderung durch die Revision nach Anteil der Bodenänderung [% des bewegten CO~2~]"
 
 # Tabelle aus 04_kohlenstoff (output/tables), Kopie in tabellen/Revision
@@ -109,11 +98,10 @@ knitr::kable(boden, digits = 1, align = "llrr",
 
 ### Plausibilisierung {#sec-anhang-plausibilisierung .unnumbered}
 
-@tbl-anhang-plaus-nir vergleicht die Flächen pro {{< acr CC >}} mit dem {{< acr NIR >}} (@sec-revision-methode-plausibilisierung).
-
 ```{r}
 #| echo: false
 #| label: tbl-anhang-plaus-nir
+#| tbl-scap: "Flächenanteile pro CC: Untersuchungsgebiet und ganze Schweiz"
 #| tbl-cap: "Flächenanteil pro CC in AS18 und relative Veränderung: Gebiet (AS85–AS18) und ganze Schweiz (1990–2018) [BAFU -@SwitzerlandsNationalInventory, Tab. 6-7]"
 
 # Tabelle aus 05_plausibilisierung (output/tables), Kopie in tabellen/Revision
@@ -146,6 +134,7 @@ Codes ohne bestimmte Nutzung und überlagernde Bäume haben keine Angabe zu Fruc
 ```{r}
 #| echo: false
 #| label: tbl-anhang-kulturcodes
+#| tbl-scap: "Übersetzungstabelle der Kulturcodes"
 #| tbl-colwidths: [6, 38, 20, 10, 10, 16]
 #| tbl-cap: "Übersetzungstabelle der Kulturcodes (`blw_nr`). Ein Strich (–) bedeutet keine Angabe."
 
@@ -162,19 +151,19 @@ knitr::kable(kulturcodes, align = "rlllll",
 
 ### Verfügbarkeit der landwirtschaftlichen Nutzungsflächen {#sec-anhang-Verfügbareit .unnumbered}
 
-![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 1 von 4](kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_01.png){#fig-anhang-kultur_gem width="100%"}
+![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 1 von 4](kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_01.png){#fig-anhang-kultur_gem width="100%"}
 
 {{< pagebreak >}}
 
-![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 2 von 4](kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_02.png){#fig-anhang-kultur-gem-2 width="100%"}
+![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 2 von 4](kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_02.png){#fig-anhang-kultur-gem-2 width="100%"}
 
 {{< pagebreak >}}
 
-![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 3 von 4](kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_03.png){#fig-anhang-kultur-gem-3 width="100%"}
+![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 3 von 4](kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_03.png){#fig-anhang-kultur-gem-3 width="100%"}
 
 {{< pagebreak >}}
 
-![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 4 von 4](kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_04.png){#fig-anhang-kultur-gem-4 width="100%"}
+![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 4 von 4](kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_04.png){#fig-anhang-kultur-gem-4 width="100%"}
 
 ### Räumliche Verteilung der Rekonstruktion 2016 {#sec-anhang-räumliche-Verteilung .unnumbered}
 
