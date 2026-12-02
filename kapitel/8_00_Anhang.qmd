@@ -159,3 +159,7 @@ options(knitr.kable.NA = "–")   # leere Felder als Strich anzeigen
 knitr::kable(kulturcodes, align = "rlllll",
              col.names = c("Code", "Kultur", "Erscheinungsbild", "Fruchtfolge", "Dauer", "Kulturgruppe"))
 ```
+
+### Verfügbarkeit der landwirtschaftlichen Nutzungsflächen
+
+![Kulturflächen Einführung nach Gemeinde](kapitel/images/Agrarflaechen/Kulturflächen_Einführung_nach_Gemeinde.png){#fig-anhang-kultur_gem}

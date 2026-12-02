@@ -56,11 +56,12 @@ format:
           \newgeometry{top=1.8cm,bottom=1.8cm,left=2.1cm,right=2.1cm}%
           \begin{titlepage}
           \sffamily\centering
-          \includegraphics[height=1.0cm]{kapitel/images/logo.png}\par
+          {\raggedright
+          \includegraphics[height=1.0cm]{kapitel/images/logo.png}\par}
           \vspace{2.2cm}
-          {\color{grautext}\small\bfseries P\,R\,O\,J\,E\,K\,T\,B\,E\,R\,I\,C\,H\,T\par}
+          {\color{grautext}\fontsize{14pt}{17pt}\selectfont\bfseries P\,R\,O\,J\,E\,K\,T\,B\,E\,R\,I\,C\,H\,T\par}
           \vspace{0.15cm}
-          {\color{grautext}\small 5230 Geoinformation und Raumanalyse II\par}
+          {\color{grautext}\fontsize{12pt}{15pt}\selectfont 5230 Geoinformation und Raumanalyse II\par}
           \vspace{0.9cm}
           {\fontsize{24pt}{30pt}\selectfont\bfseries \@title\par}
           \vspace{0.9cm}
