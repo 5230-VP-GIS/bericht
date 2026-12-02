@@ -17,10 +17,11 @@ KI wurde als Hilfsmittel eingesetzt, Inhalte und Ergebnisse wurden von den Autor
 ```
 
 | KI und Version | Einsatzform | Betroffene Teile der Arbeit | Datum |
-|---------------|---------------------------|---------------|---------------|
+|-----------------|----------------------|------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
 | Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Dialogpartner bei der Konzepterstellung: Eingrenzung der Fragestellung, Aufgabenteilung und Zeitplan, Formulierungsvorschläge, Entwürfe für Flussdiagramm und Mockups. | Konzept | Oktober 2026 |
 | Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Unterstützung bei der Literaturrecherche (Hinweise auf Dokumente von BFS, BAFU/NIR und IPCC) und beim Zitieren mit Zotero und Quarto. Quellen von Autoren/Autorinnen selbst gelesen und geprüft. | Grundlagen, Literaturverzeichnis | Oktober–Dezember 2026 |
 | Claude Opus 5.5 (Anthropic) | Unterstützung beim Erstellen der Nachschlagetabelle der Kohlenstoffvorräte (NIR Tab. 6-4). Werte von der Autorin mit der Originaltabelle abgeglichen. | Lookup-Tabelle, Notebook 04b_kohlenstoff_lookup | Oktober 2026 |
+| Claude Opus 5.5 (Anthropic) | Erster Entwurf der Übersetzungstabelle der landwirtschaftlichen Kulturcodes (Zuordnung zu Erscheinungsbild, Fruchtfolge, Dauer und Kulturgruppe). Tabelle anschliessend manuell überprüft und wo nötig korrigiert. | Nutzungskategorien, Anhang (@tbl-anhang-kulturcodes) | Oktober–November 2026 |
 | Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Erstellung, Erklärung und Fehlersuche von R-Code für Datenaufbereitung, Auswertung und Grafiken. | Analyse-Notebooks | Oktober–Dezember 2026 |
 | Claude Opus 5.5 (Anthropic), ChatGPT 6.2 Sol (OpenAI) | Dialogpartner zum Verständnis von Begriffen, Methoden und Ergebnissen. Interpretation von Autoren/Autorinnen selbst vorgenommen. | Ganze Arbeit | Oktober–Dezember 2026 |
 | Claude Opus 5.5 (Anthropic) | Vorschläge zur Gestaltung von Grafiken und Bericht und Fehlersuche beim Rendern mit Quarto. | Abbildungen, Bericht | November–Dezember 2026 |
@@ -40,6 +41,9 @@ Die Auswertungen wurden in R erstellt, der Bericht mit Quarto.
 |----|----|----|----|
 | R | 4.5.2 | Datenaufbereitung, Analyse, Grafiken | Analysen |
 | RStudio | 2026.10.0 | Entwicklungsumgebung | Analysen, Bericht |
+| Visual Studio Code | 1.148.0 | Entwicklungsumgebung | Analysen, Bericht |
+| Data Wrangler (Erweiterung für VS Code) | 1.24.3 | Tabellen anzeigen und prüfen | Analysen |
+| QGIS | 3.44.8 | Datenvisualisierung | Abbildungen, Datenvisualisierung |
 | Quarto | 1.10.19 | Dokumente erstellen | Analysen, Bericht |
 | Zotero | 10.0.8 | Literaturverwaltung | Literaturverzeichnis |
 | sf | 1.1.3 | Vektordaten | Analysen |
@@ -48,12 +52,13 @@ Die Auswertungen wurden in R erstellt, der Bericht mit Quarto.
 | tidyr | 1.3.2 | Datenaufbereitung | Analysen |
 | knitr | 1.52 | Tabellen | Analysen, Bericht |
 | here | 1.0.2 | Dateipfade | Analysen, Bericht |
+| survival | 3.7.0 | Kaplan-Meier-Schätzung (Dauer der Kunstwiesen) | Analysen |
 | ggplot2 | 4.0.3 | Grafiken und Karten | Abbildungen |
 | patchwork | 1.3.2 | Grafiken kombinieren | Abbildungen |
+| gtable | 0.3.6 | Grafiken und Legenden zusammensetzen | Abbildungen |
 | scales | 1.4.0 | Achsen und Farbskalen | Abbildungen |
 | RColorBrewer | 1.1.3 | Farbpaletten | Abbildungen |
 | circlize | 0.4.18 | Sehnendiagramm | Titelbild |
-| leaflet | 2.2.3 | Interaktive Karte | Datenerkundung |
 
 : Software und R-Pakete, verwendet von Oktober bis Dezember 2026
 
