@@ -1,4 +1,4 @@
-## Fazit und Ausblick {#sec-fazit}
+# Fazit und Ausblick {#sec-fazit}
 
 <!--
 Beide Fragestellungen kurz beantworten

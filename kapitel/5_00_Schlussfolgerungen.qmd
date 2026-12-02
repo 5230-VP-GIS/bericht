@@ -1,9 +1,0 @@
-# Schlussfolgerungen {#sec-schluss}
-
-<!--
-gemeinsam, 0.5 bis 1 Seite
--->
-
-{{< include kapitel/5_01_GemeinsameErkenntnisse.qmd >}}
-
-{{< include kapitel/5_02_FazitUndAusblick.qmd >}}

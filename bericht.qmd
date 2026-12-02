@@ -29,7 +29,7 @@ date: today
 
 {{< include kapitel/4_00_WechselAckerlandGruenland.qmd >}}
 
-{{< include kapitel/5_00_Schlussfolgerungen.qmd >}}
+{{< include kapitel/5_02_FazitUndAusblick.qmd >}}
 
 {{< include kapitel/6_00_Literaturverzeichnis.qmd >}}
 
