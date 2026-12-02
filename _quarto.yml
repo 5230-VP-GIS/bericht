@@ -24,6 +24,7 @@ acronyms:
 format:
   pdf:
     pdf-engine: xelatex
+    latex-min-runs: 3
     documentclass: scrartcl
     classoption: [titlepage] # Titelblatt auf eigener Seite
     papersize: a4

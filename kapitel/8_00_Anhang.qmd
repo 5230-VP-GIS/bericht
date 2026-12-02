@@ -160,11 +160,23 @@ knitr::kable(kulturcodes, align = "rlllll",
              col.names = c("Code", "Kultur", "Erscheinungsbild", "Fruchtfolge", "Dauer", "Kulturgruppe"))
 ```
 
-### Verfügbarkeit der landwirtschaftlichen Nutzungsflächen {.unnumbered}
+### Verfügbarkeit der landwirtschaftlichen Nutzungsflächen {#sec-anhang-Verfügbareit .unnumbered}
 
-![Kulturflächen Einführung nach Gemeinde](kapitel/images/Agrarflaechen/Kulturflächen_Einführung_nach_Gemeinde.png){#fig-anhang-kultur_gem}
+![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 1 von 4](kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_01.png){#fig-anhang-kultur_gem width="100%"}
 
-### Räumliche Verteilung der Rekonstruktion 2016
+{{< pagebreak >}}
+
+![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 2 von 4](kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_02.png){#fig-anhang-kultur-gem-2 width="100%"}
+
+{{< pagebreak >}}
+
+![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 3 von 4](kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_03.png){#fig-anhang-kultur-gem-3 width="100%"}
+
+{{< pagebreak >}}
+
+![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 4 von 4](kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_04.png){#fig-anhang-kultur-gem-4 width="100%"}
+
+### Räumliche Verteilung der Rekonstruktion 2016 {#sec-anhang-räumliche-Verteilung .unnumbered}
 
 @fig-raum-kultur zeigt die räumliche Verteilung der für 2016 rekonstruierten Kulturgruppen im Kanton Zürich. Die Punkte konzentrieren sich auf mehrere Gebiete, was die Verfügbarkeit der Ausgangsdaten widerspiegelt: Da für 2017 nur in wenigen Gemeinden Nutzungsflächen vorlagen (@fig-anhang-kultur_gem), war die Rekonstruktion auf diese Punkte beschränkt. Im Süden und Südosten des Kantons ordnet das Modell grössere Ansammlungen von Punkten dem Dauergrünland zu. Dort liegen auch viele Punkte in der tiefsten Entropieklasse (0.0–0.2, @fig-raum-kultur-entropie), die Modellwahrscheinlichkeit konzentriert sich also auf wenige Kulturgruppen.
 
