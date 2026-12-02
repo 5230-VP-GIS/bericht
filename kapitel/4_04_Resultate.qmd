@@ -49,20 +49,17 @@ Für die Modellvalidierung im Kanton Zürich wurde die rückwärtsgerichtete Üb
 : Terfferquoten der Modellvalidierung für 2021 im Kanton Zürich {#tbl-trefferquoten}
 
 **Punkte mit und ohne Kulturgruppenwechsel:** Die Top-1-Trefferquote des Markov-Modells lag bei Punkten ohne Kulturgruppenwechsel zwischen 2021 und 2022 bei 93,4 %, bei Punkten mit einem Wechsel bei 41,5 % (siehe @fig-genauigkeit-kulturartenwechsel). Bei Punkten mit einem Wechsel lag die beobachtete Kulturgruppe von 2021 in 64,7 % der Fälle unter den zwei wahrscheinlichsten Prognosen und in 75,9 % der Fälle unter den drei wahrscheinlichsten. Bei Punkten ohne Wechsel betrugen beide Trefferquoten gerundet 99,1 %.
-
-Das Referenzmodell erreichte bei Punkten ohne Wechsel eine Trefferquote von 100 % und bei Punkten mit Wechsel eine Trefferquote von 0 %. Diese Werte ergeben sich aus seiner Annahme, dass die Kulturgruppe in beiden Jahren gleich bleibt.
-
 ![Genauigkeit der Kulturartenwechsel](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/02_Genauigkeit_Kulturgruppenwechsel.png){#fig-genauigkeit-kulturartenwechsel width="70%"}
 
-**Ergebnisse nach Kultur- und Nutzungsgruppe:** Die Trefferquoten unterscheidet sich je nach beobachteter Kulturgruppe, wie in @fig-genau-kulturarten zusehen ist. Für Dauergrünland liegt bereits die Top-1-Trefferquote bei rund 99 %. Bei Getreide liegt dagegen die beobachtete Kulturgruppe in rund 55 % der Fälle auf Rang 1 und in nahezu allen Fällen unter den ersten zwei Prognosen. Bei Punkten, an denen 2021 Raps beobachtet wurde, liegt Raps in rund 68 % der Fälle auf Rang 3. Auf Rang 1 oder 2 wird kein Treffer erzielt. Bei Körnerleguminosen liegt die beobachtete Kulturgruppe in rund 5 % der Fälle unter den ersten drei Prognosen. Bei den übrigen Ackerkulturen liegt sie in rund 18 % der Fälle auf Rang 2. Auf Rang 1 und 3 kommen keine weiteren Treffer hinzu. Bei Kartoffeln und Sonnenblumen ist die beobachtete Kulturgruppe in keinem Fall unter den ersten drei Prognosen.
+**Ergebnisse nach Kultur- und Nutzungsgruppe:** Die Trefferquoten unterscheiden sich stark je nach beobachteter Kulturgruppe (@fig-genau-kulturarten). Gut rekonstruiert werden Dauergrünland (Top 1 rund 99 %) und Getreide (fast immer unter den ersten zwei Prognosen), seltene Kulturen wie Raps, Körnerleguminosen, Kartoffeln und Sonnenblumen dagegen kaum oder erst auf Rang 3.
 
 ![Progonosegenauigkeit der Kulturarten](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/03_Genauigkeit_Kulturgruppen.png){#fig-genau-kulturarten width="80%"}
 
-Auf Ebene der übergeordneten Nutzungsgruppen erreichen das Referenzmodell, die Zuordnung anhand der wahrscheinlichsten Kulturgruppe und die Zuordnung anhand der summierten Kulturgruppenwahrscheinlichkeiten jeweils eine Gesamttrefferquote von 90,5 %.
+Auf Ebene der übergeordneten Nutzungsgruppen erreichen das Referenzmodell, die Zuordnung anhand der wahrscheinlichsten Kulturgruppe und die Zuordnung anhand der summierten Kulturgruppenwahrscheinlichkeiten jeweils eine Gesamttrefferquote von 90,5 % (@fig-genau-nutzungsgruppen).
 
 ![Genauigkeit der Nutzungsgruppen](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/04_Genauigkeit_Nutzungsgruppen.png){#fig-genau-nutzungsgruppen width="60%"}
 
-**Kalibrierung:** Der {{< acr ECE >}} der Top-1-Prognosen für das Validierungsjahr 2021 beträgt 0.406 Prozentpunkte. @fig-kalibrierung stellt für jedes Wahrscheinlichkeitsintervall die mittlere Modellwahrscheinlichkeit der beobachteten Trefferquote gegenüber. Die beobachteten Trefferquoten der Top-1-Prognosen für das Validierungsjahr 2021 liegen in allen dargestellten Wahrscheinlichkeitsintervallen nahe an den mittleren Modellwahrscheinlichkeiten. Die grösste sichtbare Abweichung zeigt sich im Intervall von 40 bis 50 %. Dort liegt die mittlere Modellwahrscheinlichkeit bei rund 46 % und die beobachtete Trefferquote bei rund 48 %. Im Intervall mit den meisten Validierungspunkten liegen beide Werte bei rund 99 %.
+**Kalibrierung:** Mit einem {{< acr ECE >}} von 0,4 Prozentpunkten liegen die Modellwahrscheinlichkeiten der Top-1-Prognosen in allen Intervallen nahe an den beobachteten Trefferquoten (@fig-kalibrierung).
 
 ![Kalibrierung des Modells](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/05_Kalibrierung.png){#fig-kalibrierung width="60%"}
 
@@ -74,22 +71,9 @@ Für das Jahr 2016 werden die Kulturgruppen an 7'662 Arealstatistikpunkten rekon
 
 Auf Ebene der übergeordneten Nutzungsgruppen sind 50,1 % der Punkte in der Nutzungsgruppe Dauergrünland (3'837 Punkte), 39,9 % im Ackerland (3'057 Punkte) und 10,0 % in Kunstwiesen (768 Punkte).
 
-@fig-raum-kultur zeigt die räumliche Verteilung der für 2016 rekonstruierten Kulturgruppen im Kanton Zürich. Die dargestellten Arealstatistikpunkte konzentrieren sich auf mehrere Gebiete im Kanton. Diese räumlichen Häufungen spiegeln die Verfügbarkeit der Ausgangsdaten wider. Da für 2017 nur in wenigen Gemeinden Angaben zu den landwirtschaftlichen Nutzungsflächen vorlagen (siehe Anhang @fig-anhang-kultur_gem), war die Rekonstruktion für 2016 auf Punkte mit diesen Angaben beschränkt. Besonders im Süden und Südosten des Kantons finden sich grössere Ansammlungen von Punkten, die das Modell dem Dauergrünland zuordnete.
-
-@fig-raum-kultur-entropie zeigt die normalisierte Entropie der Kulturgruppenprognosen. In den Gebieten im Süden und Südosten, in denen das Modell häufig Dauergrünland vorhersagte, liegen viele Punkte in der tiefsten Entropieklasse (0,0–0,2). Die Modellwahrscheinlichkeit konzentriert sich an diesen Punkten somit stärker auf wenige Kulturgruppen.
-
-::: {#fig-karten-rekonstruktion-2016 layout-ncol="2"}
-![Rekonstruierte Kulturgruppen](kapitel/images/Agrarflaechen/Rekonstuktion_2016/02_Karte_Kulturgruppen_2016.png){#fig-raum-kultur}
-
-![Normalisierte Entropie der Kulturgruppenprognosen](kapitel/images/Agrarflaechen/Rekonstuktion_2016/03_Karte_Entropie_2016.png){#fig-raum-kultur-entropie}
-
-Räumliche Verteilung der rekonstruierten Kulturgruppen und ihrer Prognoseunsicherheit im Kanton Zürich, 2016.
-:::
+Die räumliche Verteilung der rekonstruierten Kulturgruppen und ihrer Entropie zeigt @fig-karten-rekonstruktion-2016 im Anhang.
 
 @fig-prognosewahr zeigt die Verteilung der Modellwahrscheinlichkeiten für die jeweils wahrscheinlichste Kulturgruppe (Top 1). Bei 4’061 der 7’662 rekonstruierten Arealstatistikpunkte (53,0 %) lag diese Wahrscheinlichkeit über 90 %. Die zweithäufigste Klasse war der Bereich von 30,1 bis 40 % mit 2’223 Punkten (29,0 %).
-
-Bei der Modellvalidierung für 2021 im Kanton Zürich betrug die Top-1-Trefferquote 73,3 %. Die Kalibrierung zeigte zudem, dass die Modellwahrscheinlichkeiten in den untersuchten Wahrscheinlichkeitsklassen nahe an den beobachteten Trefferquoten lagen (vgl. @fig-kalibrierung). Die für 2016 dargestellten Wahrscheinlichkeiten geben an, wie sicher das Modell die jeweils vorhergesagte Kulturgruppe einschätzt.
-
 ![Prognosewahrscheinlichkeiten für die Rekonstuktion der Kultrugruppen 2016](kapitel/images/Agrarflaechen/Rekonstuktion_2016/04_Prognosewahrscheinlichkeiten.png){#fig-prognosewahr width="70%"}
 
 ### Vergleich mit der Arealstatistik
@@ -121,7 +105,7 @@ Im direkten Vergleich für 2017 ordnet die Arealstatistik 33 der 271 in den BLW-
 
 : Übereinstimmung mit der Arealstatistik nach beobachteter Kulturgruppe 2017 {#tbl-uebereinstimmung-as-bo}
 
-Die 5’502 verglichenen Arealstatistikpunkte werden anhand ihrer Top-1-Modellwahrscheinlichkeit in Wahrscheinlichkeitsklassen eingeteilt. Ein Punkt mit einer Top-1-Modellwahrscheinlichkeit von 35 % fällt beispielsweise in die Klasse von 30,1 bis 40 %. Für jede Wahrscheinlichkeitsklasse zeigt @fig-as-wahrscheinlichkeit den Anteil der Punkte, bei denen die rekonstruierte AS17-Klasse mit der Zuordnung der Arealstatistik übereinstimmt. In der Wahrscheinlichkeitsklasse von 30,1 bis 40 % stimmen die AS17-Zuordnungen bei 96,0 % der 1’277 verglichenen Punkte überein. In der höchsten Wahrscheinlichkeitsklasse von 90,1 bis 100 % beträgt die Übereinstimmung 84,8 % bei 3’475 verglichenen Punkten. Auch bei niedriger Modellwahrscheinlichkeit für die detaillierte Kulturgruppe kann die Übereinstimmung auf AS17-Ebene somit hoch sein. Auch bei höherer Entropie bleibt die Übereinstimmung mit der Arealstatistik hoch. In der tiefsten dargestellten Entropieklasse von 0,0 bis 0,2 beträgt sie 84,8 % bei 3’475 Punkten. In der höchsten dargestellten Klasse von 0,6 bis 0,8 liegt sie bei 95,4 % bei 1’359 Punkten (@fig-as-entropie). Eine stärker verteilte Wahrscheinlichkeit auf Ebene der Kulturgruppen kann somit mit einer hohen Übereinstimmung auf AS17-Ebene einhergehen.
+Die Übereinstimmung mit der Arealstatistik steigt nicht mit der Modellsicherheit (@fig-as-uebereinstimmung). In der tiefsten Klasse der Top-1-Wahrscheinlichkeit (30,1–40 %) stimmen 96,0 % der 1’277 Punkte überein, in der höchsten (90,1–100 %) 84,8 % der 3’475 Punkte. Bei der Entropie zeigt sich dasselbe Muster: 84,8 % in der tiefsten Klasse (0,0–0,2) und 95,4 % bei 1’359 Punkten in der höchsten (0,6–0,8).
 
 ::: {#fig-as-uebereinstimmung layout-ncol="2"}
 ![Übereinstimmung der Wahrscheinlichkeiten](kapitel/images/Agrarflaechen/Vergleich_AS/02_Uebereinstimmung_Wahrscheinlichkeit.png){#fig-as-wahrscheinlichkeit}
