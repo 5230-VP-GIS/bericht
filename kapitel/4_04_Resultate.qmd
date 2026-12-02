@@ -7,7 +7,7 @@ Die Resultate sind nach den Unterfragen @sec-tpb-fragestellung gegliedert. Zunä
 In der Nordwestschweiz weist die {{< acr AS >}} (Flugjahr 2024) 53’133 ha als Landwirtschaft aus, die Nutzungsflächen (2025) 55’620 ha Agrarfläche. Die {{< acr AS >}} unterschätzt die Agrarfläche damit um 2’487 ha oder 4,5 % (@tbl-abdeckung-zerlegung). Die Stichprobe trägt mit 80 ha kaum zu dieser Differenz bei. Die vollständige Auswertung ist in der Dokumentation der Skripte enthalten ([Räumliche Abdeckung](https://5230-vp-gis.github.io/Agrarnutzungswechsel/02_Räumliche_Abdeckung_AS.html)).
 
 | Teil | Fläche (ha) | Anteil an der Referenz |
-|--------------------------------------------------|----------:|----------:|
+|-----------------------------------|-----------------:|-----------------:|
 | Nicht erkannt (Agrarfläche, in der {{< acr AS >}} anders klassiert) | −3’986 | −7,2 % |
 | Zusätzlich (in der {{< acr AS >}} Landwirtschaft, keine Agrarfläche) | 1’579 | 2,8 % |
 | Stichprobe (Punkte gegenüber Polygonfläche) | −80 | −0,1 % |
@@ -31,7 +31,7 @@ Dieser Abschnitt beantwortet die Unterfragen FF-AG-1a (Fruchtfolgetypen, Abfolge
 
 **Dauer der Kunstwiesen.** An allen Punkten mit mindestens einem Jahr Kunstwiese gibt es 29’789 Kunstwiesenphasen, bei 21’449 davon ist der Beginn bekannt. Für diese Phasen ergibt die Kaplan-Meier-Schätzung in @fig-kw-dauer eine mediane Dauer von 2 Jahren und eine mittlere Dauer von mindestens 2,8 Jahren (restricted mean bis 8 Jahre). Nach einem Jahr bestehen noch 70 % der Kunstwiesen, nach zwei Jahren 40 %, nach drei Jahren 23 % und nach fünf Jahren 13 %.
 
-![Anteil der noch bestehenden Kunstwiesen nach Jahren seit ihrem Beginn (Kaplan-Meier-Schätzung), Phasen mit bekanntem Beginn 2018–2025](kapitel/images/Agrarflaechen/Typisierung_Fruchtfolge/06_Kaplan_Meier_Kunstwiese.png){#fig-kw-dauer width = "70%"}
+![Anteil der noch bestehenden Kunstwiesen nach Jahren seit ihrem Beginn (Kaplan-Meier-Schätzung), Phasen mit bekanntem Beginn 2018–2025](kapitel/images/Agrarflaechen/Typisierung_Fruchtfolge/06_Kaplan_Meier_Kunstwiese.png){#fig-kw-dauer width="70%"}
 
 **Vorkultur und Folgenutzung.** Vor einer Kunstwiese steht meist Getreide (68 %) oder Mais (16 %). Auf eine Kunstwiese folgt meist Mais (63 %) oder Getreide (19 %). Insgesamt folgt auf 95 % der beendeten Kunstwiesen eine Ackerkultur, auf 5 % Dauergrünland und auf weniger als 1 % eine andere Nutzung. Die häufigste vollständige Abfolge ist Getreide → Kunstwiese → Mais mit 47 % der Phasen mit beobachtetem Beginn und Ende.
 
@@ -58,11 +58,11 @@ Das Referenzmodell erreichte bei Punkten ohne Wechsel eine Trefferquote von 100 
 
 ![Progonosegenauigkeit der Kulturarten](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/03_Genauigkeit_Kulturgruppen.png){#fig-genau-kulturarten width="80%"}
 
-Auf Ebene der Nutzungsgruppen erreichten alle drei Ansätze eine Gesamttrefferquote von 90,5 %. Die Trefferquote für Dauergrünland beträgt 99,1 %, für Ackerland 88,3 % und für Kunstwiese 62,2 %. Dies ist in @fig-genau-nutzungsgruppen gut zu sehen.
+Auf Ebene der übergeordneten Nutzungsgruppen erreichen das Referenzmodell, die Zuordnung anhand der wahrscheinlichsten Kulturgruppe und die Zuordnung anhand der summierten Kulturgruppenwahrscheinlichkeiten jeweils eine Gesamttrefferquote von 90,5 %.
 
 ![Genauigkeit der Nutzungsgruppen](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/04_Genauigkeit_Nutzungsgruppen.png){#fig-genau-nutzungsgruppen width="60%"}
 
-**Kalibrierung:** Der {{< acr ECE >}} der Top-1-Prognosen für das Validierungsjahr 2021 beträgt 40,6 Prozentpunkte. @fig-kalibrierung stellt für jedes Wahrscheinlichkeitsintervall die mittlere Modellwahrscheinlichkeit der beobachteten Trefferquote gegenüber. Die beobachteten Trefferquoten der Top-1-Prognosen für das Validierungsjahr 2021 liegen in allen dargestellten Wahrscheinlichkeitsintervallen nahe an den mittleren Modellwahrscheinlichkeiten. Die grösste sichtbare Abweichung zeigt sich im Intervall von 40 bis 50 %. Dort liegt die mittlere Modellwahrscheinlichkeit bei rund 46 % und die beobachtete Trefferquote bei rund 48 %. Im Intervall mit den meisten Validierungspunkten liegen beide Werte bei rund 99 %.
+**Kalibrierung:** Der {{< acr ECE >}} der Top-1-Prognosen für das Validierungsjahr 2021 beträgt 0.406 Prozentpunkte. @fig-kalibrierung stellt für jedes Wahrscheinlichkeitsintervall die mittlere Modellwahrscheinlichkeit der beobachteten Trefferquote gegenüber. Die beobachteten Trefferquoten der Top-1-Prognosen für das Validierungsjahr 2021 liegen in allen dargestellten Wahrscheinlichkeitsintervallen nahe an den mittleren Modellwahrscheinlichkeiten. Die grösste sichtbare Abweichung zeigt sich im Intervall von 40 bis 50 %. Dort liegt die mittlere Modellwahrscheinlichkeit bei rund 46 % und die beobachtete Trefferquote bei rund 48 %. Im Intervall mit den meisten Validierungspunkten liegen beide Werte bei rund 99 %.
 
 ![Kalibrierung des Modells](kapitel/images/Agrarflaechen/Modellvalidierung_Zuerich/05_Kalibrierung.png){#fig-kalibrierung width="60%"}
 
@@ -78,14 +78,12 @@ Auf Ebene der übergeordneten Nutzungsgruppen sind 50,1 % der Punkte in der Nutz
 
 @fig-raum-kultur-entropie zeigt die normalisierte Entropie der Kulturgruppenprognosen. In den Gebieten im Süden und Südosten, in denen das Modell häufig Dauergrünland vorhersagte, liegen viele Punkte in der tiefsten Entropieklasse (0,0–0,2). Die Modellwahrscheinlichkeit konzentriert sich an diesen Punkten somit stärker auf wenige Kulturgruppen.
 
-::: {#fig-karten-rekonstruktion-2016 layout-ncol=2}
-
+::: {#fig-karten-rekonstruktion-2016 layout-ncol="2"}
 ![Rekonstruierte Kulturgruppen](kapitel/images/Agrarflaechen/Rekonstuktion_2016/02_Karte_Kulturgruppen_2016.png){#fig-raum-kultur}
 
 ![Normalisierte Entropie der Kulturgruppenprognosen](kapitel/images/Agrarflaechen/Rekonstuktion_2016/03_Karte_Entropie_2016.png){#fig-raum-kultur-entropie}
 
 Räumliche Verteilung der rekonstruierten Kulturgruppen und ihrer Prognoseunsicherheit im Kanton Zürich, 2016.
-
 :::
 
 @fig-prognosewahr zeigt die Verteilung der Modellwahrscheinlichkeiten für die jeweils wahrscheinlichste Kulturgruppe (Top 1). Bei 4’061 der 7’662 rekonstruierten Arealstatistikpunkte (53,0 %) lag diese Wahrscheinlichkeit über 90 %. Die zweithäufigste Klasse war der Bereich von 30,1 bis 40 % mit 2’223 Punkten (29,0 %).
@@ -94,12 +92,34 @@ Bei der Modellvalidierung für 2021 im Kanton Zürich betrug die Top-1-Trefferqu
 
 ![Prognosewahrscheinlichkeiten für die Rekonstuktion der Kultrugruppen 2016](kapitel/images/Agrarflaechen/Rekonstuktion_2016/04_Prognosewahrscheinlichkeiten.png){#fig-prognosewahr width="70%"}
 
-### Vergleich mit der Arealstatsitik
+### Vergleich mit der Arealstatistik
 
-Bei rund 87,6 % der 5’502 verglichenen Arealstatistikpunkte stimmt die für 2016 rekonstruierte AS17-Klasse mit der Zuordnung der Arealstatistik überein. @fig-abw-as17 zeigt die Anzahl der abweichenden Zuordnungen nach rekonstruierter Klasse. Rund 520 Punkte wurden als Naturwiesen und Heimweiden (Klasse 8) rekonstruiert, obwohl ihnen die Arealstatistik eine andere Klasse zuordnet. Beim Ackerland (Klasse 7) betrifft dies rund 160 Punkte. Die hellgrünen Balken zeigen die Abweichungen beim Vergleich der {{< acr BLW >}}-Kulturflächen von 2017 mit der Arealstatistik. Von den 2’160 verglichenen Punkten weichen rund 160 Zuordnungen bei Naturwiesen und Heimweiden und rund 50 bei Ackerland ab. 
-Da die verglichenen Punkte in der Rekonstruktion und in den harmonisierten {{< acr BLW >}}-Daten ausschliesslich den AS17-Klassen 7 (Ackerland) und 8 (Naturwiesen und Heimweiden) zugeordnet sind, erscheinen nur für diese beiden Klassen Balken.
+Bei rund 87,7 % der 5’502 verglichenen Arealstatistikpunkte stimmt die für 2016 rekonstruierte AS17-Klasse mit der Zuordnung der Arealstatistik überein.
+Die Übernahme der beobachteten Kulturgruppe von 2017 führt an allen 5’502 verglichenen Punkten zur gleichen AS17-Zuordnung wie die Top-1-Markov-Rekonstruktion. Beide Ansätze erreichen damit dieselbe Übereinstimmung mit der Arealstatistik.
 
-![Abweichungen zwischen den AS_17 Klassen](kapitel/images/Agrarflaechen/Vergleich_AS/01_Abweichungen_Klassen.png){#fig-abw-as17 width="70%"}
+Von den 522 Punkten, die als Naturwiesen und Heimweiden rekonstruiert wurden und von der Arealstatistik abweichen, ordnet die Arealstatistik 189 dem Ackerland zu (36,2 %). Weitere 134 Punkte (25,7 %) entfallen auf Wald und Gehölze (siehe @tbl-abweichungen-dauergruenland).
+
+| Zuordnung in der Arealstatistik | Anzahl Punkte | Anteil |
+|---|---:|---:|
+| Ackerland | 189 | 36,2 % |
+| Wald und Gehölze | 134 | 25,7 % |
+| Obst-, Reb- und Gartenbau | 85 | 16,3 % |
+| Siedlungsflächen | 82 | 15,7 % |
+| Übrige Klassen | 32 | 6,1 % |
+| **Total** | **522** | **100,0 %** |
+
+: Abweichende Zuordnungen der als Naturwiesen und Heimweiden rekonstruierten Punkte für 2016 {#tbl-abweichungen-dauergruenland}
+
+Im direkten Vergleich für 2017 ordnet die Arealstatistik 33 der 271 in den BLW-Daten als Kunstwiese erfassten Punkte (12,2 %) den Naturwiesen und Heimweiden zu. Bei Getreide und Mais liegt dieser Anteil bei rund 1 %. Insgesamt stimmt die AS17-Zuordnung bei 86,3 % der Kunstwiesenpunkte mit der Arealstatistik überein, gegenüber 98,9 % bei Getreide und 99,1 % bei Mais (siehe @tbl-uebereinstimmung-as-bo).
+
+| Beobachtete Kulturgruppe 2017 | Rekonstruktion 2016 | Direkter Vergleich 2017 |
+|---|---:|---:|
+| Getreide | 97,9 % (n = 773) | 98,9 % (n = 545) |
+| Mais | 92,7 % (n = 466) | 99,1 % (n = 322) |
+| Kunstwiese | 83,1 % (n = 497) | 86,3 % (n = 271) |
+| Dauergrünland | 84,4 % (n = 3’338) | 68,5 % (n = 495) |
+
+: Übereinstimmung mit der Arealstatistik nach beobachteter Kulturgruppe 2017 {#tbl-uebereinstimmung-as-bo}
 
 Die 5’502 verglichenen Arealstatistikpunkte werden anhand ihrer Top-1-Modellwahrscheinlichkeit in Wahrscheinlichkeitsklassen eingeteilt. Ein Punkt mit einer Top-1-Modellwahrscheinlichkeit von 35 % fällt beispielsweise in die Klasse von 30,1 bis 40 %. Für jede Wahrscheinlichkeitsklasse zeigt @fig-as-wahrscheinlichkeit den Anteil der Punkte, bei denen die rekonstruierte AS17-Klasse mit der Zuordnung der Arealstatistik übereinstimmt. In der Wahrscheinlichkeitsklasse von 30,1 bis 40 % stimmen die AS17-Zuordnungen bei 96,0 % der 1’277 verglichenen Punkte überein. In der höchsten Wahrscheinlichkeitsklasse von 90,1 bis 100 % beträgt die Übereinstimmung 84,8 % bei 3’475 verglichenen Punkten. Auch bei niedriger Modellwahrscheinlichkeit für die detaillierte Kulturgruppe kann die Übereinstimmung auf AS17-Ebene somit hoch sein. Auch bei höherer Entropie bleibt die Übereinstimmung mit der Arealstatistik hoch. In der tiefsten dargestellten Entropieklasse von 0,0 bis 0,2 beträgt sie 84,8 % bei 3’475 Punkten. In der höchsten dargestellten Klasse von 0,6 bis 0,8 liegt sie bei 95,4 % bei 1’359 Punkten (@fig-as-entropie). Eine stärker verteilte Wahrscheinlichkeit auf Ebene der Kulturgruppen kann somit mit einer hohen Übereinstimmung auf AS17-Ebene einhergehen.
 
