@@ -128,4 +128,4 @@ knitr::kable(kulturcodes, align = "rlllll",
 
 ### Verfügbarkeit der landwirtschaftlichen Nutzungsflächen
 
-![Kulturflächen Einführung nach Gemeinde](kapitel/images/Agrarflaechen/Kulturflächen_Einführung_nach_Gemeinde.png){#fig-kultur_gem}
+![Kulturflächen Einführung nach Gemeinde](kapitel/images/Agrarflaechen/Kulturflächen_Einführung_nach_Gemeinde.png){#fig-anhang-kultur_gem}
