@@ -88,6 +88,21 @@ Die Abbildungen zeigen die Übergangsmatrizen vor und nach der Revision sowie de
 
 ![Übergangsmatrizen, 4 Hauptbereiche](kapitel/images/Revision/matrizen_4_klassen.png){#fig-anhang-matrizen-4 width="16cm"}
 
+### Empfindlichkeit der CO~2~-Bilanz {#sec-anhang-boden .unnumbered}
+
+@tbl-anhang-boden zeigt die Netto-Bilanz vor der Revision und ihre Änderung durch die Revision, wenn die Bodenänderung ganz, nur anteilig oder gar nicht gezählt wird (@sec-revision-methode-kohlenstoff).
+
+```{r}
+#| echo: false
+#| label: tbl-anhang-boden
+#| tbl-cap: "Netto-Bilanz vor der Revision und Änderung durch die Revision nach Anteil der Bodenänderung [% des bewegten CO~2~]"
+
+# Tabelle aus 04_kohlenstoff (output/tables), Kopie in tabellen/Revision
+boden <- read.csv("tabellen/Revision/empfindlichkeit_boden.csv", fileEncoding = "UTF-8")
+knitr::kable(boden, digits = 1, align = "llrr",
+             col.names = c("Periode", "Bodenänderung", "Netto-Bilanz vor Revision [%]", "Änderung durch Revision [%]"))
+```
+
 ## Teilprojekt B: Wechsel zwischen Ackerland und Grünland {#sec-anhang-tpb .unnumbered}
 
 ### Übersetzungstabelle der Kulturcodes {#sec-anhang-kulturcodes .unnumbered}
