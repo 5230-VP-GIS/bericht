@@ -1,5 +1,3 @@
-{{< pagebreak >}}
-
 # Effekt der Revision auf Übergänge und CO~2~-Bilanz {#sec-revision-effekt}
 
 <!--

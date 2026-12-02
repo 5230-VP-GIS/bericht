@@ -1,5 +1,3 @@
-{{< pagebreak >}}
-
 <!-- Abbildungs- und Tabellenverzeichnis -->
 
 ```{=latex}

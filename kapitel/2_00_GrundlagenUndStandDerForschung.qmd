@@ -1,5 +1,3 @@
-{{< pagebreak >}}
-
 # Grundlagen und Stand der Forschung {#sec-grundlagen}
 
 <!--

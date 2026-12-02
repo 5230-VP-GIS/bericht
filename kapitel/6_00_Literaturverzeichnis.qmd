@@ -1,5 +1,3 @@
-{{< pagebreak >}}
-
 # Literaturverzeichnis {#sec-literatur .unnumbered}
 
 <!-- wird aus der .bib erzeugt -->
