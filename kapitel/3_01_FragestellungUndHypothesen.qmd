@@ -10,4 +10,4 @@ Die Frage wird in drei Unterfragen aufgeteilt:
 - **FF-RE-1b (Raum):** Wo wurde besonders viel korrigiert, und hängt das von Kanton, Hangneigung oder Bauzone ab?
 - **FF-RE-1c ({{< acr CO2 >}}):** Um wie viel Prozent verändert die Revision die {{< acr CO2 >}}-Bilanz der Übergänge?
 
-Erwartet wird, dass die Revision vor allem die jüngste Periode betrifft, weil das {{< acr BFS >}} die Erhebung 2013/18 am häufigsten korrigiert hat (3.2 % gegenüber 1.3 % in 1979/85) [BFS -@zotero-item-196, Tab. 1]. Räumlich wird erwartet, dass sich der Anteil korrigierter Punkte zwischen Siedlung und offenem Land unterscheidet.
+Erwartet wird, dass die Revision vor allem die jüngste Periode betrifft, weil das {{< acr BFS >}} die Erhebung AS18 am häufigsten korrigiert hat (3.2 % gegenüber 1.3 % in AS85) [BFS -@zotero-item-196, Tab. 1]. Räumlich wird erwartet, dass sich der Anteil korrigierter Punkte zwischen Siedlung und offenem Land unterscheidet.

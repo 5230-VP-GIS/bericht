@@ -8,7 +8,7 @@ Das Untersuchungsgebiet umfasst die Kantone Aargau, Basel-Landschaft, Basel-Stad
 
 ![Lage des Untersuchungsgebiets in der Schweiz](kapitel/images/Revision/untersuchungsgebiet.png){#fig-revision-gebiet width="10cm"}
 
-Ausgewertet werden die drei Perioden zwischen den vier abgeschlossenen Erhebungen. Sie werden nach dem Endjahr der Erhebung benannt: AS85 → AS97 (1979/85 → 1992/97), AS97 → AS09 und AS09 → AS18. Die fünfte Erhebung (2020/25) wurde bereits nach dem neuen Verfahren erhoben und liegt nur in einer Fassung vor. Sie kann darum nicht verglichen werden.
+Ausgewertet werden die drei Perioden zwischen den vier abgeschlossenen Erhebungen: AS85 → AS97, AS97 → AS09 und AS09 → AS18 (Benennung in @sec-arealstatistik). Die fünfte Erhebung AS25 wurde bereits nach dem neuen Verfahren erhoben und liegt nur in einer Fassung vor. Sie kann darum nicht verglichen werden.
 
 ### Datengrundlagen {#sec-revision-datengrundlagen}
 
