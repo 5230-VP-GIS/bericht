@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="de-CH" xml:lang="de-CH"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>3&nbsp; Effekt der Revision auf Übergänge und CO2-Bilanz – Revision der Arealstatistik und Agrarnutzungswechsel</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./kunstwiesen.html" rel="next">
+<link href="./grundlagen.html" rel="prev">
+<link href="./kapitel/images/logo.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5630e6732664d48c7cde3b526013eeb9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Keine Treffer",
+    "search-matching-documents-text": "Treffer",
+    "search-copy-link-title": "Link in die Suche kopieren",
+    "search-hide-matches-text": "Zusätzliche Treffer verbergen",
+    "search-more-match-text": "weitere Treffer in diesem Dokument",
+    "search-more-matches-text": "weitere Treffer in diesem Dokument",
+    "search-clear-button-title": "Zurücksetzen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Abbrechen",
+    "search-submit-button-title": "Abschicken",
+    "search-label": "Suchen"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./einleitung.html">Bericht</a></li><li class="breadcrumb-item"><a href="./revision.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Effekt der Revision</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Suchen" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="./index.html" class="sidebar-logo-link">
+      <img src="./kapitel/images/logo.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./kapitel/images/logo.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Revision der Arealstatistik und Agrarnutzungswechsel</a> 
+        <div class="sidebar-tools-main">
+    <a href="./bericht.pdf" title="Bericht als PDF" class="quarto-navigation-tool px-1" aria-label="Bericht als PDF"><i class="bi bi-file-earmark-pdf"></i></a>
+    <div class="dropdown">
+      <a href="" title="" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label=""><i class="bi bi-github"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="https://github.com/5230-VP-GIS/bericht">
+            Bericht
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="https://github.com/5230-VP-GIS/Revision">
+            Revision
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="https://github.com/5230-VP-GIS/Agrarnutzungswechsel">
+            Agrarnutzungswechsel
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Suchen"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Übersicht</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Bericht</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Abschnitt umschalten">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./einleitung.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Einleitung</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./grundlagen.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Grundlagen und Stand der Forschung</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./revision.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Effekt der Revision</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./kunstwiesen.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Kunstwiesen und Fruchtfolgen</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fazit.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Fazit und Ausblick</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./literatur.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Literaturverzeichnis</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./abkuerzungsverzeichnis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Abkürzungsverzeichnis</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./hilfsmittel.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Hilfsmittelverzeichnis</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./anhang.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Anhang</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Arbeitsschritte</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Abschnitt umschalten">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./arbeitsschritte/revision.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Teilprojekt A: Revision</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./arbeitsschritte/agrarnutzungswechsel.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Teilprojekt B: Agrarnutzungswechsel</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Auf dieser Seite</h2>
+   
+  <ul>
+  <li><a href="#sec-revision-fragestellung" id="toc-sec-revision-fragestellung" class="nav-link active" data-scroll-target="#sec-revision-fragestellung"><span class="header-section-number">3.1</span> Fragestellung</a></li>
+  <li><a href="#sec-revision-daten" id="toc-sec-revision-daten" class="nav-link" data-scroll-target="#sec-revision-daten"><span class="header-section-number">3.2</span> Daten und Untersuchungsgebiet</a>
+  <ul class="collapse">
+  <li><a href="#sec-revision-gebiet" id="toc-sec-revision-gebiet" class="nav-link" data-scroll-target="#sec-revision-gebiet"><span class="header-section-number">3.2.1</span> Untersuchungsgebiet und Perioden</a></li>
+  <li><a href="#sec-revision-datengrundlagen" id="toc-sec-revision-datengrundlagen" class="nav-link" data-scroll-target="#sec-revision-datengrundlagen"><span class="header-section-number">3.2.2</span> Datengrundlagen</a></li>
+  </ul></li>
+  <li><a href="#sec-revision-methode" id="toc-sec-revision-methode" class="nav-link" data-scroll-target="#sec-revision-methode"><span class="header-section-number">3.3</span> Methode</a>
+  <ul class="collapse">
+  <li><a href="#sec-revision-methode-aufbereitung" id="toc-sec-revision-methode-aufbereitung" class="nav-link" data-scroll-target="#sec-revision-methode-aufbereitung"><span class="header-section-number">3.3.1</span> Aufbereitung</a></li>
+  <li><a href="#sec-revision-methode-ausmass" id="toc-sec-revision-methode-ausmass" class="nav-link" data-scroll-target="#sec-revision-methode-ausmass"><span class="header-section-number">3.3.2</span> Ausmass der Revision</a></li>
+  <li><a href="#sec-revision-methode-raum" id="toc-sec-revision-methode-raum" class="nav-link" data-scroll-target="#sec-revision-methode-raum"><span class="header-section-number">3.3.3</span> Räumliche Muster</a></li>
+  <li><a href="#sec-revision-methode-kohlenstoff" id="toc-sec-revision-methode-kohlenstoff" class="nav-link" data-scroll-target="#sec-revision-methode-kohlenstoff"><span class="header-section-number">3.3.4</span> CO<sub>2</sub>-Bilanz</a></li>
+  <li><a href="#sec-revision-methode-plausibilisierung" id="toc-sec-revision-methode-plausibilisierung" class="nav-link" data-scroll-target="#sec-revision-methode-plausibilisierung"><span class="header-section-number">3.3.5</span> Plausibilisierung</a></li>
+  </ul></li>
+  <li><a href="#sec-revision-resultate" id="toc-sec-revision-resultate" class="nav-link" data-scroll-target="#sec-revision-resultate"><span class="header-section-number">3.4</span> Resultate</a>
+  <ul class="collapse">
+  <li><a href="#sec-revision-res-ausmass" id="toc-sec-revision-res-ausmass" class="nav-link" data-scroll-target="#sec-revision-res-ausmass"><span class="header-section-number">3.4.1</span> Ausmass der Änderungen</a></li>
+  <li><a href="#sec-revision-res-raum" id="toc-sec-revision-res-raum" class="nav-link" data-scroll-target="#sec-revision-res-raum"><span class="header-section-number">3.4.2</span> Räumliche Verteilung</a></li>
+  <li><a href="#sec-revision-res-co2" id="toc-sec-revision-res-co2" class="nav-link" data-scroll-target="#sec-revision-res-co2"><span class="header-section-number">3.4.3</span> Wirkung auf die CO<sub>2</sub>-Bilanz</a></li>
+  </ul></li>
+  <li><a href="#sec-revision-diskussion" id="toc-sec-revision-diskussion" class="nav-link" data-scroll-target="#sec-revision-diskussion"><span class="header-section-number">3.5</span> Diskussion</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./einleitung.html">Bericht</a></li><li class="breadcrumb-item"><a href="./revision.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Effekt der Revision</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span id="sec-revision-effekt" class="quarto-section-identifier"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Effekt der Revision auf Übergänge und CO<sub>2</sub>-Bilanz</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!-- Seite der Website: bindet das Kapitel ein, Text in kapitel/3_00_EffektDerRevision.qmd bearbeiten -->
+<div style="page-break-after: always;"></div>
+<!--
+Teilprojekt A (Manuel, Melanie)
+
+grob: Methode 4 bis 6 Seiten, Resultate 2.5 bis 5 Seiten, Diskussion gut 1 Seite
+-->
+<p>Das erste Teilprojekt untersucht, wie stark die Revision der <a href="./abkuerzungsverzeichnis.html#acronyms_AS">Arealstatistik (AS)</a> die Übergänge zwischen den <a href="./abkuerzungsverzeichnis.html#acronyms_CC">Kombinationskategorien (CC)</a> und deren <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">Kohlendioxid (CO<sub>2</sub>)</a>-Bilanz verändert.</p>
+<section id="sec-revision-fragestellung" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="sec-revision-fragestellung"><span class="header-section-number">3.1</span> Fragestellung</h2>
+<p>Das <a href="./abkuerzungsverzeichnis.html#acronyms_BFS">Bundesamt für Statistik (BFS)</a> hat den Effekt der Revision bisher nur für die Zustände einzelner Erhebungen ausgewiesen. Für das Treibhausgasinventar zählen aber die Übergänge zwischen zwei Erhebungen, und diese ändern sich auch durch Korrekturen früherer Erhebungen. Es wird daher folgende Frage untersucht:</p>
+<p><strong><em>Wie stark verändert die laufende Revision der <a href="./abkuerzungsverzeichnis.html#acronyms_AS">AS</a> die Übergänge zwischen den <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a> des Treibhausgasinventars für 1985–2018, und wie stark verändert sich dadurch die <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Bilanz dieser Übergänge?</em></strong></p>
+<p>Die Frage wird in drei Unterfragen aufgeteilt:</p>
+<ul>
+<li><strong>FF-RE-1a (Ausmass):</strong> Wie viele Übergänge verschwinden, entstehen neu oder wechseln die Klasse?</li>
+<li><strong>FF-RE-1b (Raum):</strong> Wo wurde besonders viel korrigiert, und hängt das von Kanton, Hangneigung oder Bauzone ab?</li>
+<li><strong>FF-RE-1c (<a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>):</strong> Um wie viel Prozent verändert die Revision die <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Bilanz der Übergänge?</li>
+</ul>
+<p>Erwartet wird, dass die Revision vor allem die jüngste Periode betrifft, weil das <a href="./abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> die Erhebung AS18 am häufigsten korrigiert hat (3.2 % gegenüber 1.3 % in AS85) <span class="citation" data-cites="zotero-item-196">(BFS <a href="#ref-zotero-item-196" role="doc-biblioref">2026a</a>, Tab. 1)</span>. Räumlich wird erwartet, dass sich der Anteil korrigierter Punkte zwischen Siedlung und offenem Land unterscheidet.</p>
+</section>
+<section id="sec-revision-daten" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="sec-revision-daten"><span class="header-section-number">3.2</span> Daten und Untersuchungsgebiet</h2>
+<p>Der Vergleich ist nur dort möglich, wo die <a href="./abkuerzungsverzeichnis.html#acronyms_AS">AS</a> sowohl vor als auch nach der Revision vorliegt. Darum beschränkt sich die Untersuchung auf sechs Kantone in der Nordwestschweiz.</p>
+<section id="sec-revision-gebiet" class="level3" data-number="3.2.1">
+<h3 data-number="3.2.1" class="anchored" data-anchor-id="sec-revision-gebiet"><span class="header-section-number">3.2.1</span> Untersuchungsgebiet und Perioden</h3>
+<p>Das Untersuchungsgebiet umfasst die Kantone Aargau, Basel-Landschaft, Basel-Stadt, Jura, Luzern und Solothurn mit 510’051 Punkten (<a href="#fig-revision-gebiet" class="quarto-xref">Abbildung&nbsp;<span>3.1</span></a>). Luzern (29 %) und Aargau (28 %) stellen mehr als die Hälfte der Punkte, Basel-Stadt nur 0.7 %. Gut 60 % der Punkte liegen unter 600 m, nur 3.5 % über 1200 m, und gut ein Drittel liegt in flachem Gelände (0–5°). Die vollständige Verteilung zeigt <a href="anhang.html#tbl-anhang-gebiet" class="quarto-xref">Tabelle&nbsp;<span>1</span></a> im Anhang.</p>
+<div id="fig-revision-gebiet" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-revision-gebiet-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="kapitel/images/Revision/untersuchungsgebiet.png" class="img-fluid figure-img" style="width:10cm">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-revision-gebiet-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;3.1: Lage des Untersuchungsgebiets in der Schweiz
+</figcaption>
+</figure>
+</div>
+<p>Ausgewertet werden die drei Perioden zwischen den vier abgeschlossenen Erhebungen: AS85 → AS97, AS97 → AS09 und AS09 → AS18 (Benennung in <a href="grundlagen.html#sec-arealstatistik" class="quarto-xref"><span>Kapitel 2.1</span></a>). Die fünfte Erhebung AS25 wurde bereits nach dem neuen Verfahren erhoben und liegt nur in einer Fassung vor. Sie kann darum nicht verglichen werden.</p>
+</section>
+<section id="sec-revision-datengrundlagen" class="level3" data-number="3.2.2">
+<h3 data-number="3.2.2" class="anchored" data-anchor-id="sec-revision-datengrundlagen"><span class="header-section-number">3.2.2</span> Datengrundlagen</h3>
+<p><a href="#tbl-revision-daten" class="quarto-xref">Tabelle&nbsp;<span>3.1</span></a> zeigt die verwendeten Datensätze und ihren Zweck.</p>
+<div id="tbl-revision-daten" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-revision-daten-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabelle&nbsp;3.1: Verwendete Datensätze
+</figcaption>
+<div aria-describedby="tbl-revision-daten-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Datensatz</th>
+<th>Quelle</th>
+<th>Verwendung</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="./abkuerzungsverzeichnis.html#acronyms_AS">AS</a> vor / nach Revision</td>
+<td><span class="citation" data-cites="bundesamtfuerstatistikbfsArealstatistikSchweizZeitreihe2026 zotero-item-268">(BFS <a href="#ref-bundesamtfuerstatistikbfsArealstatistikSchweizZeitreihe2026" role="doc-biblioref">2024</a>, <a href="#ref-zotero-item-268" role="doc-biblioref">2026b</a>)</span></td>
+<td>Nutzung und Bedeckung pro Punkt</td>
+</tr>
+<tr class="even">
+<td><a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a>-Zuordnung</td>
+<td><span class="citation" data-cites="SwitzerlandsNationalInventory">(BAFU <a href="#ref-SwitzerlandsNationalInventory" role="doc-biblioref">2026</a>, Tab. 6-5)</span></td>
+<td>Nutzung × Bedeckung → 17 <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a></td>
+</tr>
+<tr class="odd">
+<td>Kohlenstoffvorräte</td>
+<td><span class="citation" data-cites="SwitzerlandsNationalInventory">(BAFU <a href="#ref-SwitzerlandsNationalInventory" role="doc-biblioref">2026</a>, Tab. 6-4)</span></td>
+<td>t <a href="./abkuerzungsverzeichnis.html#acronyms_C">Kohlenstoff (C)</a>/ha pro <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a>, Höhenzone, LFI-Region</td>
+</tr>
+<tr class="even">
+<td>Kantonsgrenzen</td>
+<td><span class="citation" data-cites="zotero-item-269">(swisstopo <a href="#ref-zotero-item-269" role="doc-biblioref">2026a</a>)</span></td>
+<td>Gebiet, Kanton pro Punkt</td>
+</tr>
+<tr class="odd">
+<td><p><a href="./abkuerzungsverzeichnis.html#acronyms_DHM25">Digitales Höhenmodell 25 (DHM25)</a></p></td>
+<td><span class="citation" data-cites="zotero-item-270">(swisstopo <a href="#ref-zotero-item-270" role="doc-biblioref">2026b</a>)</span></td>
+<td>Höhe, Höhenzone, Neigung</td>
+</tr>
+<tr class="even">
+<td>LFI-Regionen</td>
+<td><span class="citation" data-cites="zotero-item-271">(WSL <a href="#ref-zotero-item-271" role="doc-biblioref">2026</a>)</span></td>
+<td>Waldvorrat nach Region</td>
+</tr>
+<tr class="odd">
+<td>Bauzonen (harmonisiert)</td>
+<td><span class="citation" data-cites="zotero-item-272">(ARE <a href="#ref-zotero-item-272" role="doc-biblioref">2026</a>)</span></td>
+<td>in / ausserhalb Bauzone</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-revision-methode" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="sec-revision-methode"><span class="header-section-number">3.3</span> Methode</h2>
+<p>Zuerst werden beide Fassungen aufbereitet und jedem Punkt <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a> und Lagemerkmale zugewiesen. Darauf bauen die Auswertungen zum Ausmass (FF-RE-1a), zu den räumlichen Mustern (FF-RE-1b) und zur <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Bilanz (FF-RE-1c) auf. Zum Schluss werden die Ergebnisse mit Angaben des <a href="./abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> und des <a href="./abkuerzungsverzeichnis.html#acronyms_NIR">National Inventory Report (NIR)</a> plausibilisiert. Alle Auswertungen erfolgen in R, die Nummern in <a href="#fig-revision-fluss" class="quarto-xref">Abbildung&nbsp;<span>3.2</span></a> entsprechen den Notebooks im Repository (<a href="https://github.com/5230-VP-GIS/Revision" class="uri">https://github.com/5230-VP-GIS/Revision</a>).</p>
+<p>In der Methode, den Resultaten und der Diskussion gelten folgende Begriffe:</p>
+<ul>
+<li><strong>Fassung:</strong> Stand der <a href="./abkuerzungsverzeichnis.html#acronyms_AS">AS</a> vor bzw. nach der Revision.</li>
+<li><strong>Periode:</strong> Zeitraum zwischen zwei aufeinanderfolgenden Erhebungen, z. B. AS09 → AS18.</li>
+<li><strong>Übergang:</strong> Paar aus Anfangs- und End-<a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a> eines Punkts in einer Periode, z. B. Ackerland → Ackerland oder Ackerland → Dauergrünland. Jeder Punkt hat pro Periode und Fassung genau einen Übergang.</li>
+<li><strong>Wechsel:</strong> Übergang, bei dem sich die <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a> ändert, z. B. Ackerland → Dauergrünland. Nur Wechsel gehen als Flächenänderung ins Inventar ein.</li>
+<li><strong>Korrigierter Punkt:</strong> Punkt, dessen Klasse in einer Erhebung vor und nach der Revision verschieden ist.</li>
+<li><strong>Geänderter Übergang:</strong> Übergang eines Punkts, der vor und nach der Revision verschieden ist. Beispiel: Vor der Revision ist ein Punkt Ackerland → Ackerland (kein Wechsel), nach der Revision Ackerland → Dauergrünland (Wechsel). Die Revision fügt hier einen Wechsel hinzu. Bezugsgrösse sind die Punkte mit Wechsel in mindestens einer Fassung.</li>
+</ul>
+<div id="fig-revision-fluss" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-scap="Ablauf der Auswertung">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-revision-fluss-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="kapitel/images/Revision/flussdiagramm_revision.png" class="img-fluid figure-img" style="width:16cm" data-fig-scap="Ablauf der Auswertung">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-revision-fluss-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;3.2: Ablauf der Auswertung: Daten (links), Schritte mit Nummer des Notebooks (Mitte) und Unterfragen (rechts).
+</figcaption>
+</figure>
+</div>
+<section id="sec-revision-methode-aufbereitung" class="level3" data-number="3.3.1">
+<h3 data-number="3.3.1" class="anchored" data-anchor-id="sec-revision-methode-aufbereitung"><span class="header-section-number">3.3.1</span> Aufbereitung</h3>
+<p>Die beiden Fassungen werden über die Punktnummer verbunden, sodass pro Punkt beide Einstufungen aller Erhebungen nebeneinander stehen. Jedem Punkt wird pro Erhebung und Fassung eine der 17 <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a> zugewiesen, indem die Kombination aus Bodennutzung und Bodenbedeckung in Tab. 6-5 des <a href="./abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> nachgeschlagen wird <span class="citation" data-cites="SwitzerlandsNationalInventory">(BAFU <a href="#ref-SwitzerlandsNationalInventory" role="doc-biblioref">2026, S. 345</a>)</span>. Danach erhält jeder Punkt fünf Lagemerkmale:</p>
+<ul>
+<li><strong>Kanton:</strong> Verschnitt der Koordinate mit den Kantonsflächen.</li>
+<li><strong>LFI-Region:</strong> Produktionsregion des Landesforstinventars (Jura, Mittelland, Voralpen, Alpen, Alpensüdseite).</li>
+<li><strong>Höhenzone:</strong> Höhe aus dem <a href="./abkuerzungsverzeichnis.html#acronyms_DHM25">DHM25</a>, eingeteilt wie im <a href="./abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> in Z1 (bis 600 m), Z2 (601–1200 m) und Z3 (über 1200 m) <span class="citation" data-cites="SwitzerlandsNationalInventory">(BAFU <a href="#ref-SwitzerlandsNationalInventory" role="doc-biblioref">2026</a>, Tab. 6-4, S. 341)</span>.</li>
+<li><strong>Hangneigung:</strong> in Grad aus dem <a href="./abkuerzungsverzeichnis.html#acronyms_DHM25">DHM25</a> berechnet und in fünf Klassen eingeteilt (0–5°, 5–10°, 10–20°, 20–30°, ≥ 30°).</li>
+<li><strong>Bauzone:</strong> in oder ausserhalb einer Fläche der Bauzonen.</li>
+</ul>
+<p>Höhenzone und LFI-Region dienen nur der Zuordnung der Kohlenstoffvorräte. Für den räumlichen Vergleich ersetzt die Hangneigung die im Konzept vorgesehene Höhenzone, weil Z3 nur 3.5 % der Punkte umfasst und die Neigung das Gelände feiner unterscheidet. Die Bauzone ersetzt die Unterscheidung «Siedlung oder offenes Land»: Diese würde aus der <a href="./abkuerzungsverzeichnis.html#acronyms_AS">AS</a> selbst abgeleitet und durch die Revision mitverändert, die Bauzone ist davon unabhängig. Die landwirtschaftlichen Zonen des <a href="./abkuerzungsverzeichnis.html#acronyms_BLW">Bundesamt für Landwirtschaft (BLW)</a> wurden ebenfalls zugeordnet, aber nicht weiter verwendet, da sie keine zusätzliche Aussage brachten.</p>
+</section>
+<section id="sec-revision-methode-ausmass" class="level3" data-number="3.3.2">
+<h3 data-number="3.3.2" class="anchored" data-anchor-id="sec-revision-methode-ausmass"><span class="header-section-number">3.3.2</span> Ausmass der Revision</h3>
+<p>Das Ausmass der Revision (FF-RE-1a) wird auf zwei Ebenen bestimmt: zuerst für die einzelnen Punkte, dann für die Übergänge, die ins Inventar einfliessen.</p>
+<p><strong>Korrigierte Punkte:</strong> Für jede Erhebung wird gezählt, wie viele Punkte korrigiert wurden, getrennt nach den Stufen der <a href="./abkuerzungsverzeichnis.html#acronyms_NOAS04">Standardnomenklatur der Arealstatistik 2004 (NOAS04)</a> (72 Grundkategorien, 27 und 17 Klassen). Der Vergleich der Stufen zeigt, wie viele Korrekturen innerhalb einer gröberen Klasse bleiben. Die 72 Grundkategorien erlauben zudem den Vergleich mit den Angaben des <a href="./abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> (<a href="#sec-revision-methode-plausibilisierung" class="quarto-xref"><span>Kapitel 3.3.5</span></a>). Weil frühere Erhebungen rückwirkend korrigiert werden (<a href="grundlagen.html#sec-revision" class="quarto-xref"><span>Kapitel 2.3</span></a>), kann derselbe Punkt in mehreren Erhebungen abweichen. Darum wird zusätzlich die Erhebung bestimmt, in der ein Punkt zum ersten Mal abweicht, sodass jeder Punkt nur einmal zählt. Dieser Anteil wird auch pro Sechseck berechnet (<a href="anhang.html#fig-anhang-hex-erstmals" class="quarto-xref">Abbildung&nbsp;<span>3</span></a> im Anhang). Die Flugjahre pro Erhebung (<a href="anhang.html#fig-anhang-flugjahre" class="quarto-xref">Abbildung&nbsp;<span>2</span></a> im Anhang) sind die Grundlage für den Vergleich nach Flugjahr.</p>
+<p><strong>Übergangsmatrizen:</strong> Für jede Periode und jede Fassung wird eine Übergangsmatrix erstellt. Eine Achse steht für die Klasse am Anfang, die andere für die Klasse am Ende der Periode, jede Zelle enthält die Anzahl Punkte mit diesem Übergang. Die Differenzmatrix (revidiert − original) zeigt, welche Übergänge durch die Revision häufiger (positiv) oder seltener (negativ) werden. Die Matrizen werden für die 17 <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a> berechnet und zum Vergleich für die Stufen der <a href="./abkuerzungsverzeichnis.html#acronyms_NOAS04">NOAS04</a> (72, 27 und 17 Klassen sowie 4 Hauptbereiche, siehe <a href="anhang.html#sec-anhang-matrizen">Anhang</a>).</p>
+<p><strong>Kennzahlen pro Periode:</strong> Aus den <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a>-Übergängen werden pro Periode die Anzahl Wechsel in beiden Fassungen, der Anteil korrigierter Punkte im Anfangs- und im Endjahr sowie der Anteil geänderter Übergänge berechnet. Die geänderten Übergänge werden zudem in drei Arten eingeteilt: neuer Wechsel (nur nach der Revision), entfernter Wechsel (nur vor der Revision) und anderer Wechsel (in beiden Fassungen, aber mit anderer Anfangs- oder End-<a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a>).</p>
+</section>
+<section id="sec-revision-methode-raum" class="level3" data-number="3.3.3">
+<h3 data-number="3.3.3" class="anchored" data-anchor-id="sec-revision-methode-raum"><span class="header-section-number">3.3.3</span> Räumliche Muster</h3>
+<p>Die räumliche Auswertung (FF-RE-1b) prüft, ob die Revision je nach Lage unterschiedlich stark wirkt. Dafür werden zwei Anteile verglichen: wie viele Punkte korrigiert wurden und wie viele Wechsel durch die Revision einen anderen Übergang erhalten. Ein Punkt, der in mehreren Erhebungen korrigiert wurde, zählt dabei nur einmal. Die beiden Anteile können verschieden ausfallen, weil nicht jede Korrektur einen Übergang ändert. Ein Beispiel: Ein Punkt wird in AS09 und AS18 von Ackerland zu Dauergrünland korrigiert. Vor der Revision war er Ackerland → Ackerland, danach Dauergrünland → Dauergrünland. Er ist also korrigiert, hat aber in beiden Fassungen keinen Wechsel.</p>
+<p><strong>Vergleich nach Gruppen:</strong> Beide Anteile werden über alle Perioden pro Hangneigungsklasse und Bauzone berechnet und mit dem Durchschnitt des Gebiets verglichen. Pro Kanton werden die geänderten Übergänge zusätzlich nach Periode berechnet, für AS09 → AS18 auch nach Flugjahr. So lässt sich prüfen, ob Unterschiede zwischen den Kantonen vom Zeitpunkt der Befliegung abhängen. Die Werte pro Kanton und Periode stehen in <a href="anhang.html#tbl-anhang-kanton" class="quarto-xref">Tabelle&nbsp;<span>2</span></a>, die nach Flugjahr in <a href="anhang.html#tbl-anhang-flugjahr" class="quarto-xref">Tabelle&nbsp;<span>3</span></a> im Anhang.</p>
+<p><strong>Art der Korrektur:</strong> Für die in AS18 korrigierten Punkte wird ausgezählt, zwischen welchen Hauptkategorien korrigiert wurde, getrennt nach Hangneigung und Bauzone. Dafür wird die <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a> vor und nach der Revision ihrer Hauptkategorie zugeordnet, etwa Ackerland → Grünland. Die vier häufigsten Arten werden einzeln ausgewertet (Acker ↔︎ Grünland, Siedlung → Siedlung, Grünland → Grünland, Wald ↔︎ Grünland), die übrigen als eigene Gruppe. Bei den Doppelpfeilen sind beide Richtungen zusammengefasst. Die Hangneigung wird dafür in drei Klassen zusammengefasst (0–10°, 10–20°, ab 20°). Weil eine Neigungsklasse wenige Korrekturen haben kann, weil sie klein ist oder weil dort selten korrigiert wird, wird zusätzlich der Anteil korrigierter Punkte jeder Klasse berechnet.</p>
+<p><strong>Karte:</strong> Für die Karte wird das Gebiet in Sechsecke von 5 km Breite eingeteilt (Abstand zwischen zwei gegenüberliegenden Seiten), mit rund 22 km² und rund 2’000 Punkten. Ausgewertet wird AS09 → AS18, weil diese Periode am stärksten von der Revision betroffen ist. Sechsecke mit weniger als 50 Punkten bzw. Wechseln werden nicht ausgewiesen, weil der Anteil dort stark vom Zufall abhängt. Die Anteile werden in vier gleich grosse Klassen eingeteilt (Quartile).</p>
+</section>
+<section id="sec-revision-methode-kohlenstoff" class="level3" data-number="3.3.4">
+<h3 data-number="3.3.4" class="anchored" data-anchor-id="sec-revision-methode-kohlenstoff"><span class="header-section-number">3.3.4</span> CO<sub>2</sub>-Bilanz</h3>
+<p>Für die <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Bilanz (FF-RE-1c) wird jedem Wechsel eine Vorratsänderung zugeordnet, einmal vor und einmal nach der Revision. Tab. 6-4 des <a href="./abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> enthält Kohlenstoffvorräte pro Zustand, nicht pro Übergang.</p>
+<p><strong>Vorräte:</strong> Die Vorräte umfassen Biomasse, Totholz, Streu und Mineralboden <span class="citation" data-cites="SwitzerlandsNationalInventory">(BAFU <a href="#ref-SwitzerlandsNationalInventory" role="doc-biblioref">2026</a>, Tab. 6-4, S. 341)</span>. Organische Böden machen nur einen kleinen Teil der Fläche aus und werden nicht berücksichtigt. Wald ist nach LFI-Region und Höhenzone aufgeteilt, Ackerland und Grünland nach Höhenzone, die übrigen <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a> haben einen Wert. Weil sich die Vorräte von Wald, Ackerland und Dauergrünland über die Jahre ändern, gelten pro Periode die Werte des Endjahres. Diese Zeitreihen stammen für Wald aus Tab. 6-16 und 6-17 (S. 367 und 372), für Ackerland aus Tab. 6-23 (S. 397) und für Dauergrünland aus Tab. 6-26 und 6-27 (S. 412 und 416) <span class="citation" data-cites="SwitzerlandsNationalInventory">(BAFU <a href="#ref-SwitzerlandsNationalInventory" role="doc-biblioref">2026</a>)</span>.</p>
+<p><strong>Berechnung pro Wechsel:</strong> Die Änderung eines Wechsels ergibt sich wie im Inventar aus der Differenz der Vorräte <span class="citation" data-cites="SwitzerlandsNationalInventory">(BAFU <a href="#ref-SwitzerlandsNationalInventory" role="doc-biblioref">2026, S. 333</a>)</span>:</p>
+<p><span class="math display">\[\Delta C = C_{\text{neue CC}} - C_{\text{alte CC}}\]</span></p>
+<p>Ein Punkt steht für eine Hektare, die Vorräte in t <a href="./abkuerzungsverzeichnis.html#acronyms_C">C</a>/ha gelten darum direkt pro Punkt. Punkte ohne Wechsel tragen nichts bei. Wie im Inventar wird die Vorratsänderung in <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> umgerechnet, wobei eine Abnahme des Vorrats als Emission und eine Zunahme als Senke gilt (<a href="grundlagen.html#sec-treibhausgasinventar" class="quarto-xref"><span>Kapitel 2.2</span></a>):</p>
+<p><span class="math display">\[\text{CO}_2 = -\Delta C \cdot \frac{44}{12}\]</span></p>
+<p>Positive Werte bedeuten damit eine Emission, negative eine Senke. Der Faktor 44/12 ist das Verhältnis der Molmassen von <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> und <a href="./abkuerzungsverzeichnis.html#acronyms_C">C</a> und verändert die relativen Ergebnisse nicht.</p>
+<p><strong>Kennzahlen:</strong> Pro Periode und Fassung werden zwei Summen gebildet:</p>
+<ul>
+<li><strong>Netto:</strong> Summe aller <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Werte, also die Bilanz, in der sich Emissionen und Senken teilweise aufheben.</li>
+<li><strong>Brutto:</strong> Summe der Beträge, also wie viel <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> insgesamt bewegt wird.</li>
+</ul>
+<p>Die Wirkung der Revision wird als Änderung der Netto-Bilanz (revidiert − original) in Prozent des bewegten <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> (brutto, original) angegeben, zusätzlich die Änderung des bewegten <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> selbst.</p>
+<p><strong>Wirkung nach Übergangsart:</strong> Um zu zeigen, welche Übergänge die Bilanz verschieben, werden die Wechsel zu Übergangsarten zusammengefasst: <a href="./abkuerzungsverzeichnis.html#acronyms_IPCC">Intergovernmental Panel on Climate Change (IPCC)</a>-Hauptkategorie (erste Ziffer der <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a>) am Anfang und am Ende der Periode, etwa Wald → Grünland. Pro Periode und Übergangsart wird die Änderung der Netto-Bilanz in % des bewegten <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> berechnet.</p>
+<p>Für AS09 → AS18 wird die Wirkung der geänderten Übergänge zusätzlich aufgeschlüsselt. Diese Periode wird gewählt, weil das <a href="./abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> die Erhebung AS18 am häufigsten korrigiert hat (<a href="#sec-revision-fragestellung" class="quarto-xref"><span>Kapitel 3.1</span></a>) und weil ihre Wechsel über die Verteilung der Bodenänderung auf 20 Jahre (<a href="grundlagen.html#sec-treibhausgasinventar" class="quarto-xref"><span>Kapitel 2.2</span></a>) noch in den aktuellen und kommenden Inventarjahren nachwirken.</p>
+<ul>
+<li><strong>Pro Punkt mit geändertem Übergang:</strong> Für jeden Punkt werden die Übergangsart vor und nach der Revision bestimmt, wobei «kein Wechsel» als eigene Art gilt, und die Wirkung der Revision als Differenz der <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Werte nach und vor der Revision. Die Punkte werden dann nach der Kombination der beiden Übergangsarten zusammengefasst. Pro Kombination ergeben sich der Anteil der Punkte, die Summe der Wirkung in % des bewegten <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> und die Wirkung pro ha (Summe geteilt durch die Anzahl Punkte). Übergangsarten mit wenig Fläche und Wirkung werden zu «übrige Wechsel» zusammengefasst.</li>
+<li><strong>Pro <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a>-Übergang:</strong> Aus den Übergangsmatrizen der 17 <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a> werden pro Übergang die Änderung der Fläche in % aller Wechsel und die Änderung des <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> in % des bewegten <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> berechnet, beide bezogen auf die Fassung vor der Revision. Übergänge mit weniger als 10 ha und weniger als 0.1 % des bewegten <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> werden nicht ausgewiesen.</li>
+</ul>
+<p><strong>Vereinfachungen und Empfindlichkeit:</strong> Die Berechnung ist gegenüber dem Inventar vereinfacht. Die Verteilung der Wechsel auf die Jahre zwischen zwei Erhebungen und die Anpassung des Bodens über 20 Jahre (<a href="grundlagen.html#sec-treibhausgasinventar" class="quarto-xref"><span>Kapitel 2.2</span></a>) werden nicht nachgebildet. Um die Wirkung dieser Vereinfachung abzuschätzen, wird die Bilanz zusätzlich mit nur einem Teil <span class="math inline">\(a\)</span> der Bodenänderung berechnet:</p>
+<p><span class="math display">\[\text{CO}_2 = -\left(\Delta C_{\text{V}} + a \cdot \Delta C_{\text{B}}\right) \cdot \frac{44}{12}, \qquad a = \frac{L/2}{20}\]</span></p>
+<p>Dabei ist <span class="math inline">\(\Delta C_{\text{V}}\)</span> die Änderung von Biomasse, Totholz und Streu, <span class="math inline">\(\Delta C_{\text{B}}\)</span> jene des Mineralbodens und <span class="math inline">\(L\)</span> die Länge der Periode in Jahren. Angenommen wird, dass sich die Wechsel gleichmässig über die Periode verteilen und sich der Boden wie im <a href="./abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> linear über 20 Jahre anpasst. Ein Wechsel liegt dann im Mittel in der Mitte der Periode, und bis zu ihrem Ende ist der Boden während <span class="math inline">\(L/2\)</span> Jahren angepasst. Mit <span class="math inline">\(L = 12\)</span> Jahren (AS85 → AS97, AS97 → AS09) ergibt sich <span class="math inline">\(a = 0.3\)</span>, mit <span class="math inline">\(L = 9\)</span> Jahren (AS09 → AS18) <span class="math inline">\(a = 0.225\)</span>. Als Extremfall wird der Boden ganz weggelassen (<span class="math inline">\(a = 0\)</span>). Die Änderung durch die Revision wird jeweils auf das bewegte <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> vor der Revision derselben Variante bezogen.</p>
+</section>
+<section id="sec-revision-methode-plausibilisierung" class="level3" data-number="3.3.5">
+<h3 data-number="3.3.5" class="anchored" data-anchor-id="sec-revision-methode-plausibilisierung"><span class="header-section-number">3.3.5</span> Plausibilisierung</h3>
+<p>Die Ergebnisse werden mit zwei unabhängigen Quellen verglichen. Weil das Gebiet nur sechs Kantone umfasst, wird keine genaue Übereinstimmung erwartet, aber dieselbe Grössenordnung und Richtung.</p>
+<ul>
+<li><strong>Korrigierte Punkte:</strong> Der Anteil korrigierter Punkte pro Erhebung (72 Grundkategorien) wird mit den Angaben des <a href="./abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> für alle bisher revidierten Kantone verglichen <span class="citation" data-cites="zotero-item-196">(BFS <a href="#ref-zotero-item-196" role="doc-biblioref">2026a</a>, Tab. 1)</span>.</li>
+<li><strong>Flächen pro <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a>:</strong> Der Anteil jeder <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a> in AS18 und ihre relative Veränderung seit AS85 werden mit den Flächen der ganzen Schweiz im <a href="./abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> verglichen <span class="citation" data-cites="SwitzerlandsNationalInventory">(BAFU <a href="#ref-SwitzerlandsNationalInventory" role="doc-biblioref">2026</a>, Tab. 6-7)</span>. Weil die Tabelle des <a href="./abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> erst 1990 beginnt, wird dort die Veränderung 1990–2018 verwendet.</li>
+</ul>
+</section>
+</section>
+<section id="sec-revision-resultate" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="sec-revision-resultate"><span class="header-section-number">3.4</span> Resultate</h2>
+<p>Die Resultate folgen den drei Unterfragen aus <a href="#sec-revision-fragestellung" class="quarto-xref"><span>Kapitel 3.1</span></a>: zuerst das Ausmass der Änderungen, dann ihre räumliche Verteilung und zuletzt die Wirkung auf die <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Bilanz.</p>
+<!--
+ACHTUNG: Bilder aktualisieren sich NICHT automatisch!
+Nach dem Ausführen von 00_datenexploration, 02_matrizen, 03_raum und 04_kohlenstoff
+die PNG von Hand aus Revision/output/figures nach kapitel/images/Revision kopieren.
+-->
+<section id="sec-revision-res-ausmass" class="level3" data-number="3.4.1">
+<h3 data-number="3.4.1" class="anchored" data-anchor-id="sec-revision-res-ausmass"><span class="header-section-number">3.4.1</span> Ausmass der Änderungen</h3>
+<p><strong>Korrigierte Punkte:</strong> Je jünger die Erhebung, desto mehr Punkte wurden korrigiert (<a href="#tbl-revision-punkte" class="quarto-xref">Tabelle&nbsp;<span>3.2</span></a>). In AS18 weichen 4.4 % der Punkte in den 72 Grundkategorien ab, in den 17 Klassen noch 2.8 %. 37 % der Korrekturen bleiben also innerhalb einer Klasse. Zählt man jeden Punkt nur in der Erhebung, in der er zum ersten Mal abweicht, weichen insgesamt 4.4 % der Punkte mindestens einmal ab. Davon weichen 36 % bereits in AS85 ab und 33 % erst in AS18. Die Anteile liegen in jeder Erhebung über jenen des <a href="./abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> für alle bisher revidierten Kantone. Die Abbildung dazu steht im Anhang (<a href="anhang.html#fig-anhang-punkte" class="quarto-xref">Abbildung&nbsp;<span>1</span></a>).</p>
+<!-- Werte aus 00_datenexploration; BFS aus Tab. 1 -->
+<div id="tbl-revision-punkte" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-scap="Anteil korrigierter Punkte pro Erhebung">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-revision-punkte-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabelle&nbsp;3.2: Anteil korrigierter Punkte pro Erhebung [%] im Untersuchungsgebiet und beim <a href="./abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> für alle zehn bisher revidierten Kantone <span class="citation" data-cites="zotero-item-196">(BFS <a href="#ref-zotero-item-196" role="doc-biblioref">2026a</a>, Tab. 1)</span>. «Erstmals»: jeder Punkt nur in der Erhebung gezählt, in der er zum ersten Mal abweicht
+</figcaption>
+<div aria-describedby="tbl-revision-punkte-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Korrigierte Punkte [%]</th>
+<th style="text-align: right;">AS85</th>
+<th style="text-align: right;">AS97</th>
+<th style="text-align: right;">AS09</th>
+<th style="text-align: right;">AS18</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Untersuchungsgebiet, 72 Grundkategorien</td>
+<td style="text-align: right;">1.6</td>
+<td style="text-align: right;">2.0</td>
+<td style="text-align: right;">3.0</td>
+<td style="text-align: right;">4.4</td>
+</tr>
+<tr class="even">
+<td>Untersuchungsgebiet, 17 Klassen</td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;">1.2</td>
+<td style="text-align: right;">1.8</td>
+<td style="text-align: right;">2.8</td>
+</tr>
+<tr class="odd">
+<td>Untersuchungsgebiet, erstmals korrigiert (72 Grundkategorien)</td>
+<td style="text-align: right;">1.6</td>
+<td style="text-align: right;">0.4</td>
+<td style="text-align: right;">0.9</td>
+<td style="text-align: right;">1.4</td>
+</tr>
+<tr class="even">
+<td><a href="./abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> (10 Kantone), 72 Grundkategorien</td>
+<td style="text-align: right;">1.3</td>
+<td style="text-align: right;">1.6</td>
+<td style="text-align: right;">2.5</td>
+<td style="text-align: right;">3.2</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>Flächen pro <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a>:</strong> Die Flächenanteile der <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a> in AS18 weichen von der ganzen Schweiz ab, z. B. Ackerland mit 19 % gegenüber 9 % und übrige Flächen mit 0.3 % gegenüber 14 % (<a href="anhang.html#tbl-anhang-plaus-nir" class="quarto-xref">Tabelle&nbsp;<span>5</span></a> im Anhang). Die Veränderungen seit AS85 haben meist dieselbe Richtung wie in der ganzen Schweiz. Ausnahmen sind der Wald, der im Gebiet gleich bleibt und schweizweit zunimmt, und die Feldgehölze, die im Gebiet stärker abnehmen.</p>
+<p><strong>Kennzahlen pro Periode:</strong> Nach der Revision gibt es in jeder Periode mehr Wechsel als vorher, in AS09 → AS18 8 % mehr (<a href="#tbl-revision-perioden" class="quarto-xref">Tabelle&nbsp;<span>3.3</span></a>). Der Anteil geänderter Übergänge steigt von 5.0 % auf 16.0 % der Wechsel und damit deutlich stärker als der Anteil der im Endjahr korrigierten Punkte (von 1.5 % auf 3.3 %). Über alle Perioden sind 65 % der geänderten Übergänge neue Wechsel, 19 % entfernte und 15 % andere Wechsel. Die Revision fügt also deutlich mehr Wechsel hinzu, als sie entfernt.</p>
+<!-- Werte aus der Tabelle «Übersicht pro Periode» in 03_raum -->
+<div id="tbl-revision-perioden" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-scap="Kennzahlen pro Periode">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-revision-perioden-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabelle&nbsp;3.3: Kennzahlen pro Periode: Wechsel vor und nach der Revision (Anzahl Punkte) sowie Anteile in %. Korrigierte <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a> sind auf alle Punkte bezogen, geänderte Übergänge auf die Punkte mit Wechsel
+</figcaption>
+<div aria-describedby="tbl-revision-perioden-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Periode</th>
+<th style="text-align: right;">Wechsel vorher</th>
+<th style="text-align: right;">Wechsel nachher</th>
+<th style="text-align: right;"><a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a> Anfangsjahr korrigiert [%]</th>
+<th style="text-align: right;"><a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a> Endjahr korrigiert [%]</th>
+<th style="text-align: right;">Übergang geändert [%]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>AS85 → AS97</td>
+<td style="text-align: right;">29’313</td>
+<td style="text-align: right;">29’845</td>
+<td style="text-align: right;">1.2</td>
+<td style="text-align: right;">1.5</td>
+<td style="text-align: right;">5.0</td>
+</tr>
+<tr class="even">
+<td>AS97 → AS09</td>
+<td style="text-align: right;">29’580</td>
+<td style="text-align: right;">31’409</td>
+<td style="text-align: right;">1.5</td>
+<td style="text-align: right;">2.2</td>
+<td style="text-align: right;">11.1</td>
+</tr>
+<tr class="odd">
+<td>AS09 → AS18</td>
+<td style="text-align: right;">31’637</td>
+<td style="text-align: right;">34’206</td>
+<td style="text-align: right;">2.2</td>
+<td style="text-align: right;">3.3</td>
+<td style="text-align: right;">16.0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>Übergangsmatrizen:</strong> In allen drei Perioden nimmt durch die Revision der Übergang Ackerland → Dauergrünland am stärksten zu, während die Punkte abnehmen, die Ackerland bleiben (<a href="anhang.html#fig-anhang-matrizen-cc" class="quarto-xref">Abbildung&nbsp;<span>4</span></a> im Anhang).</p>
+</section>
+<section id="sec-revision-res-raum" class="level3" data-number="3.4.2">
+<h3 data-number="3.4.2" class="anchored" data-anchor-id="sec-revision-res-raum"><span class="header-section-number">3.4.2</span> Räumliche Verteilung</h3>
+<p><strong>Hangneigung und Bauzone:</strong> Je steiler das Gelände, desto seltener wurde korrigiert (<a href="#fig-revision-gruppen" class="quarto-xref">Abbildung&nbsp;<span>3.3</span></a>). Im flachen Gelände (0–10°) wurden 4.1 % der Punkte in mindestens einer Erhebung korrigiert, ab 20° nur 1.2–1.3 %. Der Anteil geänderter Übergänge liegt dagegen in allen Neigungsklassen nahe beieinander (8.7–11.6 %). In der Bauzone wurden 6.0 % der Punkte korrigiert, ausserhalb 2.9 %. Geändert wurden in der Bauzone aber weniger Übergänge (7.9 % gegenüber 12.2 %).</p>
+<div id="fig-revision-gruppen" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-revision-gruppen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="kapitel/images/Revision/revision_gruppen.png" class="img-fluid figure-img" style="width:16cm">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-revision-gruppen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;3.3: Korrigierte Punkte und geänderte Übergänge nach Hangneigung und Bauzone
+</figcaption>
+</figure>
+</div>
+<p><strong>Art der Korrektur:</strong> Auf das Gelände ab 20° entfallen nur 7 % der Korrekturen in AS18 (<a href="#fig-revision-neigung" class="quarto-xref">Abbildung&nbsp;<span>3.4</span></a>). In der Bauzone sind in allen Neigungsklassen 74–81 % der Korrekturen «Siedlung → Siedlung». Ausserhalb der Bauzone sind im flachen Gelände 61 % der Korrekturen Acker ↔︎ Grünland. Ab 20° überwiegen Wald ↔︎ Grünland (31 %) und Grünland → Grünland (29 %).</p>
+<div id="fig-revision-neigung" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-scap="Korrigierte Punkte in AS18 nach Hangneigung, Bauzone und Art der Korrektur">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-revision-neigung-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="kapitel/images/Revision/revision_korrektur_neigung.png" class="img-fluid figure-img" style="width:16cm" data-fig-scap="Korrigierte Punkte in AS18 nach Hangneigung, Bauzone und Art der Korrektur">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-revision-neigung-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;3.4: Korrigierte Punkte in AS18 nach Hangneigung, Bauzone und Art der Korrektur (Hauptkategorie vor → nach Revision). Jede Säule ist eine Neigungsklasse, ihre Breite entspricht der Anzahl Korrekturen. Die Höhe zeigt den Anteil in und ausserhalb der Bauzone, die Breite der Felder den Anteil jeder Korrekturart, die Fläche eines Felds die Anzahl Korrekturen. Unter jeder Säule steht der Anteil korrigierter Punkte der Klasse.
+</figcaption>
+</figure>
+</div>
+<p><strong>Kantone:</strong> Der Anteil korrigierter Punkte reicht von 2.6 % im Aargau bis 5.3 % in Basel-Stadt. Bei den geänderten Übergängen liegen über alle Perioden alle Kantone bei 12–13 %, nur der Aargau bei 8 % (<a href="anhang.html#tbl-anhang-kanton" class="quarto-xref">Tabelle&nbsp;<span>2</span></a> im Anhang). In AS09 → AS18 liegt der Aargau auch in den Flugjahren 2015 und 2016 tiefer als Luzern, das in denselben Jahren beflogen wurde (9–11 % gegenüber 18–19 %, <a href="anhang.html#tbl-anhang-flugjahr" class="quarto-xref">Tabelle&nbsp;<span>3</span></a> im Anhang).</p>
+<p>Auf der Karte liegen hohe Anteile korrigierter Punkte vor allem im Luzerner Mittelland, in Basel und in Teilen von Basel-Landschaft, tiefe im Aargau, im Jura und im Süden von Luzern (<a href="#fig-revision-karte" class="quarto-xref">Abbildung&nbsp;<span>3.5</span></a>). Innerhalb von Luzern unterscheiden sich Norden und Süden besonders stark. Bei den geänderten Übergängen liegt der Aargau fast durchgehend in den unteren Klassen. In den übrigen Kantonen wechseln hohe und tiefe Werte, ohne dass ein Kanton als Ganzes auffällt.</p>
+<div id="fig-revision-karte" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-scap="Anteil korrigierter Punkte in AS18 und geänderter Übergänge AS09 → AS18 pro Sechseck">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-revision-karte-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="kapitel/images/Revision/revision_karte_hex.png" class="img-fluid figure-img" style="width:16cm" data-fig-scap="Anteil korrigierter Punkte in AS18 und geänderter Übergänge AS09 → AS18 pro Sechseck">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-revision-karte-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;3.5: Anteil korrigierter Punkte in AS18 (links) und geänderter Übergänge AS09 → AS18 (rechts) pro Sechseck (5 km breit, rund 22 km²). Grau: weniger als 50 Punkte bzw. Wechsel
+</figcaption>
+</figure>
+</div>
+</section>
+<section id="sec-revision-res-co2" class="level3" data-number="3.4.3">
+<h3 data-number="3.4.3" class="anchored" data-anchor-id="sec-revision-res-co2"><span class="header-section-number">3.4.3</span> Wirkung auf die CO<sub>2</sub>-Bilanz</h3>
+<p>Alle Werte sind relativ angegeben, in Prozent des bewegten <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> vor der Revision, weil die Berechnung gegenüber dem Inventar vereinfacht ist (<a href="#sec-revision-methode-kohlenstoff" class="quarto-xref"><span>Kapitel 3.3.4</span></a>).</p>
+<p><strong>Bilanz pro Periode:</strong> Mit voller Bodenänderung sind die Übergänge in allen drei Perioden netto eine Emission, vor wie nach der Revision. Die Revision verringert die Netto-Emission in den beiden älteren Perioden und erhöht sie nur in AS09 → AS18 (<a href="#tbl-revision-bilanz" class="quarto-xref">Tabelle&nbsp;<span>3.4</span></a>). Über alle drei Perioden zusammen überwiegt die Verringerung (−0.7 %). Das bewegte <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> nimmt in allen Perioden zu, in AS09 → AS18 am stärksten, ähnlich wie die Zahl der Wechsel. Mit anteiliger oder ohne Bodenänderung bleibt die Richtung der Änderung gleich, in AS09 → AS18 wird sie grösser. Die Netto-Bilanz selbst liegt in AS09 → AS18 mit anteiligem Boden vor der Revision nahe null (<a href="anhang.html#tbl-anhang-boden" class="quarto-xref">Tabelle&nbsp;<span>4</span></a> im Anhang).</p>
+<!-- Werte aus 04_kohlenstoff (Bilanz pro Periode, empfindlichkeit_boden.csv) -->
+<div id="tbl-revision-bilanz" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-scap="Änderung der Netto-Bilanz durch die Revision pro Periode">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-revision-bilanz-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabelle&nbsp;3.4: Änderung durch die Revision pro Periode in % des bewegten <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> vor der Revision: Netto-Bilanz und bewegtes <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> mit voller Bodenänderung sowie Netto-Bilanz mit anteiliger und ohne Bodenänderung, bezogen auf das bewegte <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> derselben Variante (<a href="#sec-revision-methode-kohlenstoff" class="quarto-xref"><span>Kapitel 3.3.4</span></a>)
+</figcaption>
+<div aria-describedby="tbl-revision-bilanz-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Periode</th>
+<th style="text-align: right;">Netto-Bilanz</th>
+<th style="text-align: right;">Bewegtes <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a></th>
+<th style="text-align: right;">Netto, Boden anteilig</th>
+<th style="text-align: right;">Netto, ohne Boden</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">AS85 → AS97</td>
+<td style="text-align: right;">−1.1</td>
+<td style="text-align: right;">+1.1</td>
+<td style="text-align: right;">−1.0</td>
+<td style="text-align: right;">−0.9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">AS97 → AS09</td>
+<td style="text-align: right;">−2.3</td>
+<td style="text-align: right;">+2.2</td>
+<td style="text-align: right;">−2.3</td>
+<td style="text-align: right;">−2.4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">AS09 → AS18</td>
+<td style="text-align: right;">+1.7</td>
+<td style="text-align: right;">+8.3</td>
+<td style="text-align: right;">+2.4</td>
+<td style="text-align: right;">+2.9</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>Übergangsarten:</strong> In AS09 → AS18 erhöhen vor allem Wechsel weg vom Wald die Emission, Wald → Grünland (+2.7 %, einschliesslich Feldgehölze) und Wald → Siedlung (+0.8 %) (<a href="#fig-revision-co2-art" class="quarto-xref">Abbildung&nbsp;<span>3.6</span></a>). Ackerland → Grünland (−0.9 %) und Wechsel zum Wald (Grünland → Wald −0.6 %, Feuchtgebiete → Wald −0.4 %) verringern sie. Die Abnahmen gleichen 60 % der Zunahmen aus (−2.6 % gegenüber +4.3 %). In den älteren Perioden überwiegen Ackerland → Grünland (bis −1.3 %) und Siedlung → Siedlung (bis −0.7 %).</p>
+<div id="fig-revision-co2-art" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-scap="Änderung der CO~2~-Bilanz durch die Revision pro Übergangsart und Periode">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-revision-co2-art-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="kapitel/images/Revision/co2_uebergangsart.png" class="img-fluid figure-img" style="width:16cm" data-fig-scap="Änderung der CO~2~-Bilanz durch die Revision pro Übergangsart und Periode">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-revision-co2-art-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;3.6: Änderung der <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Bilanz durch die Revision pro Übergangsart und Periode. Übergangsart = <a href="./abkuerzungsverzeichnis.html#acronyms_IPCC">IPCC</a>-Hauptkategorie (erste Ziffer der <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a>) vor und nach dem Wechsel, gezeigt sind die acht Übergangsarten mit der grössten Änderung über alle Perioden.
+</figcaption>
+</figure>
+</div>
+<p><strong>Geänderte Übergänge in AS09 → AS18:</strong> Einen geänderten Übergang haben 5’647 Punkte, 1.1 % aller Punkte (<a href="#fig-revision-co2-alluvial" class="quarto-xref">Abbildung&nbsp;<span>3.7</span></a>). Bei 67 % davon fügt die Revision einen Wechsel hinzu, bei 21 % entfernt sie einen und bei 12 % ändert sie die Art des Wechsels. Die hinzugefügten Wechsel erhöhen die Emission um 1.7 %, die entfernten und die geänderten verändern sie um weniger als 0.1 %. Am stärksten wirken neue Wechsel Wald → Grünland: 3.5 % der Punkte erhöhen die Emission um 3.1 % (<a href="#tbl-revision-baender" class="quarto-xref">Tabelle&nbsp;<span>3.5</span></a>). Neue Wechsel Ackerland → Grünland betreffen 26.3 % der Punkte, verringern die Emission aber nur um 1.2 %, weil sie pro ha rund zwanzigmal schwächer wirken. Übergänge mit Wald betreffen 10 % der Punkte und erhöhen die Emission um 2.4 %.</p>
+<div id="fig-revision-co2-alluvial" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-scap="Geänderte Übergänge und ihre CO~2~-Wirkung, AS09 → AS18">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-revision-co2-alluvial-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="kapitel/images/Revision/co2_korrekturen_alluvial.png" class="img-fluid figure-img" style="width:17.5cm" data-fig-scap="Geänderte Übergänge und ihre CO~2~-Wirkung, AS09 → AS18">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-revision-co2-alluvial-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;3.7: Geänderte Übergänge und ihre <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Wirkung, AS09 → AS18. Achsen 1 und 2: Übergangsart (<a href="./abkuerzungsverzeichnis.html#acronyms_IPCC">IPCC</a>-Hauptkategorie AS09 nach AS18) vor und nach der Revision, die Breite der Bänder entspricht der Fläche. Bänder, die bei «kein Wechsel» beginnen, sind durch die Revision hinzugefügte Wechsel, Bänder, die dort enden, entfernte. Übergangsarten mit wenig Fläche und Wirkung sind zu «übrige Wechsel» zusammengefasst. Achse 3: Änderung in % des bewegten <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>, Emissionen über, Senken unter null; der Unterschied beider Seiten ist die Änderung der Netto-Bilanz. Farbton: Gruppe (Wald, Ackerland und Grünland, Siedlung, übrige), Helligkeit: <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Wirkung pro ha (unter 50, 50 bis 199 und ab 200 t <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> pro ha), je dunkler, desto stärker.
+</figcaption>
+</figure>
+</div>
+<p><strong>Fläche und Wirkung pro Übergang:</strong> Die Übergänge mit der grössten Flächenänderung sind nicht jene mit der grössten Wirkung (<a href="#fig-revision-co2-matrix" class="quarto-xref">Abbildung&nbsp;<span>3.8</span></a>). Ackerland → Dauergrünland nimmt um 3.2 % der Wechsel zu, verringert die Emission aber nur um 0.8 %. Produktiver Wald → Dauergrünland nimmt nur um 0.3 % zu, erhöht die Emission aber um 1.6 %.</p>
+<div id="fig-revision-co2-matrix" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-scap="Änderung von Fläche und CO~2~ pro CC-Übergang durch die Revision, AS09 → AS18">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-revision-co2-matrix-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="kapitel/images/Revision/co2_flaeche_geteilte_matrix.png" class="img-fluid figure-img" style="width:16cm" data-fig-scap="Änderung von Fläche und CO~2~ pro CC-Übergang durch die Revision, AS09 → AS18">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-revision-co2-matrix-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;3.8: Änderung von Fläche und <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> pro <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a>-Übergang durch die Revision, AS09 → AS18. Jede Zelle ist diagonal geteilt: oben links die Fläche in % aller Wechsel, unten rechts das <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> in % des bewegten <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>, jeweils vor der Revision. Rot bedeutet häufiger bzw. mehr Emission, blau seltener bzw. mehr Senke. Die Farbstufen haben feste Grenzen (0.2, 0.5, 1 und 2 %), damit gleiche Farben in beiden Hälften dasselbe bedeuten. Übergänge mit weniger als 10 ha und weniger als 0.1 % des bewegten <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> bleiben weiss.
+</figcaption>
+</figure>
+</div>
+<!-- Werte aus 04_kohlenstoff (Tabelle «fluesse», Alluvialdiagramm) -->
+<div id="tbl-revision-baender" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-scap="Übergangsarten mit der grössten CO2-Wirkung, AS09 → AS18">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-revision-baender-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabelle&nbsp;3.5: Die sechs Kombinationen von Übergangsart vor und nach der Revision mit der grössten <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Wirkung, AS09 → AS18. Punkte in % der Punkte mit geändertem Übergang, Änderung in % des bewegten <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> vor der Revision, Wirkung pro ha positiv als Emission. Grünland einschliesslich Feldgehölze
+</figcaption>
+<div aria-describedby="tbl-revision-baender-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Übergangsart vor Revision</th>
+<th>Übergangsart nach Revision</th>
+<th style="text-align: right;">Punkte [%]</th>
+<th style="text-align: right;">Änderung [%]</th>
+<th style="text-align: right;">t <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> pro ha</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>kein Wechsel</td>
+<td>Wald → Grünland</td>
+<td style="text-align: right;">3.5</td>
+<td style="text-align: right;">+3.1</td>
+<td style="text-align: right;">+624</td>
+</tr>
+<tr class="even">
+<td>kein Wechsel</td>
+<td>Ackerland → Grünland</td>
+<td style="text-align: right;">26.3</td>
+<td style="text-align: right;">−1.2</td>
+<td style="text-align: right;">−32</td>
+</tr>
+<tr class="odd">
+<td>kein Wechsel</td>
+<td>Grünland → Wald</td>
+<td style="text-align: right;">1.2</td>
+<td style="text-align: right;">−1.0</td>
+<td style="text-align: right;">−612</td>
+</tr>
+<tr class="even">
+<td>kein Wechsel</td>
+<td>Wald → Siedlung</td>
+<td style="text-align: right;">0.8</td>
+<td style="text-align: right;">+0.8</td>
+<td style="text-align: right;">+688</td>
+</tr>
+<tr class="odd">
+<td>Grünland → Wald</td>
+<td>kein Wechsel</td>
+<td style="text-align: right;">0.7</td>
+<td style="text-align: right;">+0.6</td>
+<td style="text-align: right;">+559</td>
+</tr>
+<tr class="even">
+<td>kein Wechsel</td>
+<td>Grünland → Ackerland</td>
+<td style="text-align: right;">10.1</td>
+<td style="text-align: right;">+0.5</td>
+<td style="text-align: right;">+32</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+</section>
+<section id="sec-revision-diskussion" class="level2" data-number="3.5">
+<h2 data-number="3.5" class="anchored" data-anchor-id="sec-revision-diskussion"><span class="header-section-number">3.5</span> Diskussion</h2>
+<p>Die Revision ändert in AS09 → AS18 16 % der Wechsel, die Netto-Bilanz der Übergänge aber in keiner Periode um mehr als 3 % des bewegten <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>.</p>
+<p><strong>Ausmass:</strong> Wie erwartet betrifft die Revision vor allem die jüngste Periode: Der Anteil geänderter Übergänge verdreifacht sich von AS85 → AS97 bis AS09 → AS18 (<a href="#tbl-revision-perioden" class="quarto-xref">Tabelle&nbsp;<span>3.3</span></a>). Für das Inventar entscheidend ist, dass sich die Übergänge viel stärker ändern als die Zustände, die das <a href="./abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> bisher ausweist. In AS18 wurde die <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a> nur bei 3.3 % der Punkte korrigiert, in AS09 → AS18 haben sich aber 16 % der Wechsel geändert. Weil in einer Periode nur 6–7 % der Punkte überhaupt wechseln, verändern schon wenige korrigierte Punkte einen grossen Teil der Wechsel. Da die Revision vor allem neue Wechsel hinzufügt, weist das Inventar danach mehr Flächenänderungen aus. Dass 36 % der abweichenden Punkte bereits in AS85 abweichen, deutet zudem auf viele unechte Veränderungen hin, die bis zum Anfang der Zeitreihe korrigiert werden (<a href="grundlagen.html#tbl-revision" class="quarto-xref">Tabelle&nbsp;<span>2.2</span></a>).</p>
+<p><strong>Plausibilisierung:</strong> Der Anteil korrigierter Punkte steigt im Gebiet wie beim <a href="./abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> von der ältesten zur jüngsten Erhebung, liegt aber in jeder Erhebung höher (<a href="#tbl-revision-punkte" class="quarto-xref">Tabelle&nbsp;<span>3.2</span></a>). Die Werte des <a href="./abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> gelten für zehn Kantone, darunter die sechs des Gebiets. Zieht man diese ab, bleiben für Genf, Waadt, Neuenburg und Freiburg in AS18 rund 2.2 %. Für diese vier Kantone und den Aargau wurde der Zeitpunkt früherer Veränderungen nicht erfasst (<a href="grundlagen.html#sec-revision" class="quarto-xref"><span>Kapitel 2.3</span></a>), und auch der Aargau hat im Gebiet die wenigsten Korrekturen. Ob die tieferen Werte mit dem Vorgehen in diesen Kantonen zusammenhängen, lässt sich mit den vorliegenden Daten nicht prüfen. Die Flächenanteile der <a href="./abkuerzungsverzeichnis.html#acronyms_CC">CC</a> weichen so von der ganzen Schweiz ab, wie es die Lage des Gebiets im Mittelland und Jura erwarten lässt, und ihre Veränderungen haben meist dieselbe Richtung (<a href="#sec-revision-res-ausmass" class="quarto-xref"><span>Kapitel 3.4.1</span></a>). Die Ergebnisse sind damit plausibel.</p>
+<p><strong>Räumliche Muster:</strong> Die Erwartung, dass sich die Korrekturen zwischen Siedlung und offenem Land unterscheiden, bestätigt sich nur teilweise. In der Bauzone wird doppelt so oft korrigiert, dort ändern sich aber weniger Übergänge (<a href="#fig-revision-gruppen" class="quarto-xref">Abbildung&nbsp;<span>3.3</span></a>). Die Korrekturen in der Bauzone bleiben meist innerhalb der Siedlung (<a href="#fig-revision-neigung" class="quarto-xref">Abbildung&nbsp;<span>3.4</span></a>), und ihre Wirkungen auf die <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Bilanz gleichen sich weitgehend aus. Für die Bilanz zählen vor allem die Korrekturen ausserhalb der Bauzone, Acker ↔︎ Grünland im flachen und Wald ↔︎ Grünland im steilen Gelände. Das sind dieselben Übergangsarten, welche die Bilanz am stärksten verschieben (<a href="#fig-revision-co2-art" class="quarto-xref">Abbildung&nbsp;<span>3.6</span></a>). Der Aargau liegt bei beiden Massen tief, auch in Flugjahren, in denen Luzern hoch liegt. Der Zeitpunkt der Befliegung erklärt den Unterschied also nicht. Der pauschale Nachvollzug bis AS09 würde Wechsel von AS09 → AS18 nach AS97 → AS09 verschieben (<a href="grundlagen.html#sec-revision" class="quarto-xref"><span>Kapitel 2.3</span></a>), dort liegt der Aargau aber ebenfalls unter dem Median (9.8 % gegenüber 12.0 %, <a href="anhang.html#tbl-anhang-kanton" class="quarto-xref">Tabelle&nbsp;<span>2</span></a>). Naheliegender ist, dass im Aargau insgesamt weniger korrigiert wurde.</p>
+<p><strong><a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Bilanz:</strong> Die Revision verschiebt die Netto-Bilanz um höchstens 2.3 % des bewegten <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> (ohne Boden 2.9 %), weil sich Korrekturen in beide Richtungen weitgehend ausgleichen. Das passt zum <a href="./abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a>, bei dem sich die meisten Korrekturen zwischen ähnlichen Kategorien ausgleichen <span class="citation" data-cites="zotero-item-196">(BFS <a href="#ref-zotero-item-196" role="doc-biblioref">2026a, S. 6</a>)</span>, und zum <a href="./abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a>, in dem die revidierten Daten von Aargau und Luzern die Flächen nur wenig verändern <span class="citation" data-cites="SwitzerlandsNationalInventory">(BAFU <a href="#ref-SwitzerlandsNationalInventory" role="doc-biblioref">2026, S. 355</a>)</span>. Wie stark ein Übergang wirkt, hängt aber weniger von seiner Fläche ab als vom Unterschied der Vorräte: Ein neuer Wechsel von Wald zu Grünland wirkt pro ha rund zwanzigmal so stark wie einer von Ackerland zu Grünland (<a href="#tbl-revision-baender" class="quarto-xref">Tabelle&nbsp;<span>3.5</span></a>). Die Richtung hängt zudem von der Periode ab. Nur in AS09 → AS18 erhöht die Revision die Emission, über alle Perioden verringert sie sie leicht. <a href="#fig-revision-co2-alluvial" class="quarto-xref">Abbildung&nbsp;<span>3.7</span></a> und <a href="#fig-revision-co2-matrix" class="quarto-xref">Abbildung&nbsp;<span>3.8</span></a> gelten darum nur für die jüngste Periode und lassen sich nicht auf die ganze Zeitreihe übertragen.</p>
+<p><strong>Grenzen:</strong> Die <a href="./abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Berechnung ist eine einfache Vorratsdifferenz. Sie verteilt weder die Wechsel auf die Jahre zwischen den Erhebungen noch die Bodenänderung auf 20 Jahre, und organische Böden fehlen (<a href="#sec-revision-methode-kohlenstoff" class="quarto-xref"><span>Kapitel 3.3.4</span></a>). Die Prozentwerte zeigen darum, welche Übergänge wie stark wirken, aber nicht, wie sich die Emissionen einzelner Inventarjahre ändern. Mit anteiliger oder ohne Bodenänderung bleibt die Richtung der Änderung durch die Revision erhalten, und ihre Grösse verschiebt sich um höchstens 1.2 Prozentpunkte, in AS09 → AS18 nach oben (<a href="#tbl-revision-bilanz" class="quarto-xref">Tabelle&nbsp;<span>3.4</span></a>). Die einfache Methode unterschätzt die Wirkung der Revision also eher. Empfindlicher ist die Netto-Bilanz selbst: Mit anteiligem Boden liegt sie in AS09 → AS18 nahe null. Dass alle Perioden netto eine Emission sind, gilt also nur für die einfache Methode. Das Gebiet umfasst zudem nur sechs Kantone im Mittelland und Jura, und die Revision liegt erst für zehn Kantone vor <span class="citation" data-cites="zotero-item-196">(BFS <a href="#ref-zotero-item-196" role="doc-biblioref">2026a, S. 5</a>)</span>. Auf den Alpenraum, der im Gebiet fehlt, sind die Ergebnisse nicht übertragbar. Schliesslich beruht die <a href="./abkuerzungsverzeichnis.html#acronyms_AS">AS</a> auf einer Stichprobe, Werte einzelner Übergänge mit wenigen Dutzend Punkten sind entsprechend unsicher.</p>
+<p><strong>Bezug zu Teilprojekt B:</strong> Ackerland → Dauergrünland ist im Gebiet die grösste Revisionsposition, wie beim <a href="./abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a>, wo Ackerland 3.2 % seiner Punkte verliert und Naturwiesen 11.9 % gewinnen <span class="citation" data-cites="zotero-item-196">(BFS <a href="#ref-zotero-item-196" role="doc-biblioref">2026a, S. 6</a>)</span>. Ob dahinter Kunstwiesen stecken, die auf dem Luftbild als Grasland erscheinen, untersucht Teilprojekt B (<a href="kunstwiesen.html" class="quarto-xref"><span>Kapitel 4</span></a>).</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-zotero-item-269" class="csl-entry" role="listitem">
+Bundesamt für Landestopografie (swisstopo), 2026a. <span>swissBOUNDARIES</span>3D. Verfügbar unter: <a href="https://www.swisstopo.admin.ch/en/landscape-model-swissboundaries3d">https://www.swisstopo.admin.ch/en/landscape-model-swissboundaries3d</a>.
+</div>
+<div id="ref-zotero-item-270" class="csl-entry" role="listitem">
+Bundesamt für Landestopografie (swisstopo), 2026b. <span>DHM</span>25, digitales Höhenmodell der Schweiz. Verfügbar unter: <a href="https://opendata.swiss/en/dataset/dhm25">https://opendata.swiss/en/dataset/dhm25</a>.
+</div>
+<div id="ref-zotero-item-272" class="csl-entry" role="listitem">
+Bundesamt für Raumentwicklung (ARE), 2026. Bauzonen Schweiz (harmonisiert). Verfügbar unter: <a href="https://opendata.swiss/en/dataset/bauzonen-schweiz-harmonisiert">https://opendata.swiss/en/dataset/bauzonen-schweiz-harmonisiert</a>.
+</div>
+<div id="ref-bundesamtfuerstatistikbfsArealstatistikSchweizZeitreihe2026" class="csl-entry" role="listitem">
+Bundesamt für Statistik (BFS), 2024. Arealstatistik Schweiz, Zeitreihe, Ausgabe 2024. Verfügbar unter: <a href="https://statistik.admin.ch/de/asset/32376236">https://statistik.admin.ch/de/asset/32376236</a>.
+</div>
+<div id="ref-zotero-item-196" class="csl-entry" role="listitem">
+Bundesamt für Statistik (BFS), 2026a. <em>Arealstatistik der Schweiz: Erläuterung zur Berichtigung der Ergebnisse aus den Erhebungen 1979/85, 1992/97, 2004/09 und 2013/18</em>. Neuchâtel.
+</div>
+<div id="ref-zotero-item-268" class="csl-entry" role="listitem">
+Bundesamt für Statistik (BFS), 2026b. Arealstatistik Schweiz, Zeitreihe, Ausgabe 2026. Verfügbar unter: <a href="https://statistik.admin.ch/de/asset/32376236">https://statistik.admin.ch/de/asset/32376236</a>.
+</div>
+<div id="ref-SwitzerlandsNationalInventory" class="csl-entry" role="listitem">
+Bundesamt für Umwelt (BAFU), 2026. <em>Switzerland’s Greenhouse Gas Inventory 1990–2024: National Inventory Document</em>. Bern. Verfügbar unter: <a href="https://cdn.climatepolicyradar.org/navigator/CHE/2026/switzerland-national-inventory-report-nir-2026_85c5561389e7f2048512dc2f207df4f4.pdf">https://cdn.climatepolicyradar.org/navigator/CHE/2026/switzerland-national-inventory-report-nir-2026_85c5561389e7f2048512dc2f207df4f4.pdf</a>.
+</div>
+<div id="ref-zotero-item-271" class="csl-entry" role="listitem">
+Eidg. Forschungsanstalt für Wald, Schnee und Landschaft (WSL), 2026. Produktionsregionen <span>LFI</span>. Verfügbar unter: <a href="https://opendata.swiss/en/dataset/produktionsregionen-lfi">https://opendata.swiss/en/dataset/produktionsregionen-lfi</a>.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Kopiert");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Kopiert");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/5230-vp-gis\.github\.io\/bericht\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./grundlagen.html" class="pagination-link" aria-label="Grundlagen und Stand der Forschung">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Grundlagen und Stand der Forschung</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./kunstwiesen.html" class="pagination-link" aria-label="Kunstwiesen und Fruchtfolgen">
+        <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Kunstwiesen und Fruchtfolgen</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Projektbericht 5230 Geoinformation und Raumanalyse II | FHNW Institut Geomatik</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Mit <a href="https://quarto.org">Quarto</a> erstellt</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
