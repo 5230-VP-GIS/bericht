@@ -1,0 +1,20 @@
+# Teilprojekt B: Agrarnutzungswechsel {.unnumbered}
+
+Die Auswertungen zu @sec-tpb wurden in R mit Quarto-Notebooks gerechnet. Code und Notebooks liegen im Repository [5230-VP-GIS/Agrarnutzungswechsel](https://github.com/5230-VP-GIS/Agrarnutzungswechsel). Die Rohdaten (Arealstatistik, landwirtschaftliche Nutzungsflächen, swissBOUNDARIES3D) sind nicht im Repository.
+
+Die Notebooks öffnen sich als eigene Seiten. Über das Banner oben auf jeder Seite geht es zurück zum Bericht.
+
+[<i class="bi bi-github"></i> Repository Agrarnutzungswechsel](https://github.com/5230-VP-GIS/Agrarnutzungswechsel){.btn .btn-outline-primary role="button"}
+
+| Nr. | Notebook | Inhalt |
+|-----|----------|--------|
+| 01 | [Datenaufbereitung](agrarnutzungswechsel/Analyse/01_Datenaufbereitung.html) | Arealstatistik und Nutzungsflächen aufbereiten, klassieren und verknüpfen |
+| 02 | [Räumliche Abdeckung](agrarnutzungswechsel/Analyse/02_Räumliche_Abdeckung_AS.html) | Agrarfläche nach Arealstatistik und Nutzungsflächen in der Nordwestschweiz |
+| 03 | [Typisierung der Fruchtfolge](agrarnutzungswechsel/Analyse/03_Typisierung_ZH.html) | Fruchtfolgetypen und Dauer der Kunstwiesen im Kanton Zürich |
+| 05 | [Übergangsmatrizen](agrarnutzungswechsel/Analyse/05_Uebergangsmatrizen.html) | Übergangsmatrizen der Kulturgruppen 2017–2025 |
+| 06 | [Markov-Modell](agrarnutzungswechsel/Analyse/06_Markov_Modell.html) | Markov-Modell für die Kulturgruppen |
+| 07 | [Modellvalidierung](agrarnutzungswechsel/Analyse/07_Modellvalidierung_Zuerich.html) | Validierung des Modells im Kanton Zürich |
+| 08 | [Rekonstruktion 2016](agrarnutzungswechsel/Analyse/08_Rekonstruktion_2016.html) | Rückrechnung der Kulturgruppen für 2016 |
+| 09 | [Vergleich mit der Arealstatistik](agrarnutzungswechsel/Analyse/09_Vergleich_Arealstatistik.html) | Vergleich der Rekonstruktion mit der Arealstatistik auf AS17-Ebene |
+
+: Notebooks des Teilprojekts B in der Reihenfolge der Ausführung {.striped .hover}

@@ -1,0 +1,7 @@
+<!-- Seite der Website: bindet das Kapitel ein, Text in kapitel/8_00_Anhang.qmd bearbeiten.
+     Die Überschrift hier sagt Quarto nur, dass das Kapitel nicht nummeriert wird,
+     sie wird von website/hilfsueberschrift.lua wieder entfernt. -->
+
+# Anhang {.unnumbered .hilfsueberschrift}
+
+{{< include kapitel/8_00_Anhang.qmd >}}

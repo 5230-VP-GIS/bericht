@@ -1,0 +1,7 @@
+<!-- Seite der Website: bindet das Kapitel ein, Text in kapitel/6_00_Literaturverzeichnis.qmd bearbeiten.
+     Die Überschrift hier sagt Quarto nur, dass das Kapitel nicht nummeriert wird,
+     sie wird von website/hilfsueberschrift.lua wieder entfernt. -->
+
+# Literaturverzeichnis {.unnumbered .hilfsueberschrift}
+
+{{< include kapitel/6_00_Literaturverzeichnis.qmd >}}

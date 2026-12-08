@@ -1,0 +1,22 @@
+# Teilprojekt A: Revision {.unnumbered}
+
+Die Auswertungen zu @sec-revision-effekt wurden in R mit Quarto-Notebooks gerechnet. Code und Notebooks liegen im Repository [5230-VP-GIS/Revision](https://github.com/5230-VP-GIS/Revision). Die Rohdaten sind nicht im Repository (zu gross), sie stammen von {{< acr BFS >}}, swisstopo und WSL (siehe README des Repositorys).
+
+Die Notebooks öffnen sich als eigene Seiten. Über das Banner oben auf jeder Seite geht es zurück zum Bericht.
+
+[<i class="bi bi-journal-code"></i> Alle Notebooks öffnen](revision/index.html){.btn .btn-primary role="button"}
+[<i class="bi bi-github"></i> Repository Revision](https://github.com/5230-VP-GIS/Revision){.btn .btn-outline-primary role="button"}
+
+| Nr. | Notebook | Inhalt |
+|-----|----------|--------|
+| 00 | [Datenexploration](revision/analysis/00_datenexploration.html) | Erkundung der Arealstatistik vor und nach der Revision |
+| 00b | [CC-Nachschlagetabelle](revision/analysis/00b_lookup_cc.html) | Erkundung der Zuordnung NOLU × NOLC → CC (NID, Tab. 6-5) |
+| 01a | [Lage](revision/analysis/01a_lage.html) | Untersuchungsgebiet, Höhenzone, Hangneigung, Kanton und NFI-Region pro Punkt |
+| 01b | [CC pro Punkt](revision/analysis/01b_cc.html) | CC pro Punkt und Erhebung vor und nach der Revision, Übergänge pro Periode |
+| 02 | [Änderungsmatrizen](revision/analysis/02_matrizen.html) | Übergangsmatrizen vor und nach der Revision |
+| 03 | [Räumliche Muster](revision/analysis/03_raum.html) | Wo die Revision CC korrigiert und Übergänge geändert hat |
+| 04b | [Kohlenstoff-Nachschlagetabelle](revision/analysis/04b_kohlenstoff_lookup.html) | Kohlenstoffvorräte pro CC (NID, Tab. 6-4) |
+| 04 | [CO~2~-Bilanz](revision/analysis/04_kohlenstoff.html) | CO~2~-Bilanz der Übergänge vor und nach der Revision |
+| 05 | [Plausibilisierung](revision/analysis/05_plausibilisierung.html) | Vergleich mit {{< acr BFS >}} (Revisionsanteile) und {{< acr NIR >}} (CC-Flächen) |
+
+: Notebooks des Teilprojekts A in der Reihenfolge der Ausführung {.striped .hover}
