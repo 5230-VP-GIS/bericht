@@ -1,3 +1,5 @@
+{{< pagebreak >}}
+
 # Kunstwiesen und Fruchtfolgen im Vergleich mit der Arealstatistik {#sec-tpb}
 <!--
 Teilprojekt B

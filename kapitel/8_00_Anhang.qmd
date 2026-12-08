@@ -82,6 +82,8 @@ knitr::kable(flugjahr, digits = 1)
 
 ![Übergangsmatrizen, 4 Hauptbereiche](kapitel/images/Revision/matrizen_4_klassen.png){#fig-anhang-matrizen-4 width="16cm"}
 
+{{< pagebreak >}}
+
 ### Empfindlichkeit der CO~2~-Bilanz {#sec-anhang-boden .unnumbered}
 
 ```{r}
