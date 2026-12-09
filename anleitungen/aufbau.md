@@ -18,6 +18,7 @@ Aus denselben Kapiteln entstehen zwei Ausgaben: das **PDF** (`bericht.pdf`) und 
 | `website/seiten/` | Seiten der Kapitel (`einleitung.qmd` … `anhang.qmd`), binden nur das Kapitel ein |
 | `website/arbeitsschritte/` | Übersichten der Notebooks und die kopierten Notebooks selbst |
 | `website/*.R`, `website/*.lua` | Kopier-Skript für die Notebooks und zwei Filter |
+| `website/fhnw.scss` | Gestaltung der Website (Farben, Schrift), angelehnt an www.fhnw.ch |
 | `anleitungen/` | Diese Anleitungen |
 
 ## Konfiguration
@@ -40,6 +41,7 @@ Die Einstellungen sind auf drei Dateien verteilt (Quarto-Profile):
 | Startseite der Website (Karten, Buttons) | `index.qmd` |
 | Liste der Notebooks | `website/arbeitsschritte/revision.qmd`, `website/arbeitsschritte/agrarnutzungswechsel.qmd` |
 | Reihenfolge und Titel in der Seitenleiste | `_quarto-website.yml` |
+| Farben und Schrift der Website | `website/fhnw.scss` |
 
 ## Neues Hauptkapitel
 

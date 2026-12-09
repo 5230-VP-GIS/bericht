@@ -86,7 +86,7 @@ filters:
 
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, website/fhnw.scss] # Gestaltung angelehnt an www.fhnw.ch
     toc: true
     toc-depth: 3
     toc-title: "Auf dieser Seite"
