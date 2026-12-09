@@ -6,7 +6,7 @@ Der Vergleich ist nur dort möglich, wo die {{< acr AS >}} sowohl vor als auch n
 
 Das Untersuchungsgebiet umfasst die Kantone Aargau, Basel-Landschaft, Basel-Stadt, Jura, Luzern und Solothurn mit 510'051 Punkten (@fig-revision-gebiet). Luzern (29 %) und Aargau (28 %) stellen mehr als die Hälfte der Punkte, Basel-Stadt nur 0.7 %. Gut 60 % der Punkte liegen unter 600 m, nur 3.5 % über 1200 m, und gut ein Drittel liegt in flachem Gelände (0–5°). Die vollständige Verteilung zeigt @tbl-anhang-gebiet im Anhang.
 
-![Lage des Untersuchungsgebiets in der Schweiz](kapitel/images/Revision/untersuchungsgebiet.png){#fig-revision-gebiet width="10cm"}
+![Lage des Untersuchungsgebiets in der Schweiz](/kapitel/images/Revision/untersuchungsgebiet.png){#fig-revision-gebiet width="10cm"}
 
 Ausgewertet werden die drei Perioden zwischen den vier abgeschlossenen Erhebungen: AS85 → AS97, AS97 → AS09 und AS09 → AS18 (Benennung in @sec-arealstatistik). Die fünfte Erhebung AS25 wurde bereits nach dem neuen Verfahren erhoben und liegt nur in einer Fassung vor. Sie kann darum nicht verglichen werden.
 

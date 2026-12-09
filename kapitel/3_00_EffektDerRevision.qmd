@@ -10,12 +10,12 @@ grob: Methode 4 bis 6 Seiten, Resultate 2.5 bis 5 Seiten, Diskussion gut 1 Seite
 
 Das erste Teilprojekt untersucht, wie stark die Revision der {{< acr AS >}} die Übergänge zwischen den {{< acr CC >}} und deren {{< acr CO2 >}}-Bilanz verändert.
 
-{{< include kapitel/3_01_FragestellungUndHypothesen.qmd >}}
+{{< include /kapitel/3_01_FragestellungUndHypothesen.qmd >}}
 
-{{< include kapitel/3_02_DatenUndUntersuchungsgebiet.qmd >}}
+{{< include /kapitel/3_02_DatenUndUntersuchungsgebiet.qmd >}}
 
-{{< include kapitel/3_03_Methode.qmd >}}
+{{< include /kapitel/3_03_Methode.qmd >}}
 
-{{< include kapitel/3_04_Resultate.qmd >}}
+{{< include /kapitel/3_04_Resultate.qmd >}}
 
-{{< include kapitel/3_05_Diskussion.qmd >}}
+{{< include /kapitel/3_05_Diskussion.qmd >}}

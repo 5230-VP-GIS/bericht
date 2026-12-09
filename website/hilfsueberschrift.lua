@@ -1,4 +1,4 @@
--- Website: Hilfsüberschriften der Einbinde-Seiten (literatur.qmd usw.)
+-- Website: Hilfsüberschriften der Einbinde-Seiten (website/seiten/literatur.qmd usw.)
 --
 -- Quarto erkennt nicht nummerierte Kapitel nur an der ersten Überschrift der Seite selbst,
 -- nicht an eingebundenen Dateien. Darum steht in der Einbinde-Seite eine Hilfsüberschrift

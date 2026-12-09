@@ -12,41 +12,38 @@ Projektbericht im Modul 5230 Geoinformation und Raumanalyse II an der Hochschule
 
 Die Website enthält den vollständigen Bericht, Kapitel für Kapitel, und die Arbeitsschritte der beiden Teilprojekte als gerenderte Notebooks. Der Code liegt in je einem eigenen Repository.
 
-[<i class="bi bi-file-earmark-pdf"></i> Bericht als PDF herunterladen](bericht.pdf){.btn .btn-primary role="button"}
-[<i class="bi bi-book"></i> Bericht lesen](einleitung.qmd){.btn .btn-outline-primary role="button"}
+[<i class="bi bi-file-earmark-pdf"></i> Bericht als PDF herunterladen](bericht.pdf){.btn .btn-primary role="button"} [<i class="bi bi-book"></i> Bericht lesen](website/seiten/einleitung.qmd){.btn .btn-outline-primary role="button"}
 
 ## Teilprojekte {.unnumbered}
 
-::: {.grid}
-
-::: {.g-col-12 .g-col-md-6}
-::: {.card .h-100}
-::: {.card-body}
+::::::::: grid
+::::: {.g-col-12 .g-col-md-6}
+:::: {.card .h-100}
+::: card-body
 #### Teilprojekt A: Effekt der Revision {.card-title .unnumbered .unlisted}
 
 Wie stark verändert die Revision der Arealstatistik die Übergänge zwischen den Kombinationskategorien und deren CO~2~-Bilanz? Untersucht in sechs Kantonen der Nordwestschweiz.
 
-- [Kapitel im Bericht](revision.qmd)
-- [Arbeitsschritte (Notebooks)](arbeitsschritte/revision.qmd)
+- [Kapitel im Bericht](website/seiten/revision.qmd)
+- [Arbeitsschritte (Notebooks)](website/arbeitsschritte/revision.qmd)
 - [Code auf GitHub: Revision](https://github.com/5230-VP-GIS/Revision)
 :::
-:::
-:::
+::::
+:::::
 
-::: {.g-col-12 .g-col-md-6}
-::: {.card .h-100}
-::: {.card-body}
+::::: {.g-col-12 .g-col-md-6}
+:::: {.card .h-100}
+::: card-body
 #### Teilprojekt B: Kunstwiesen und Fruchtfolgen {.card-title .unnumbered .unlisted}
 
 Welche Rolle spielen Kunstwiesen in der Fruchtfolge, und wie gut bildet die Arealstatistik sie ab? Untersucht mit den jährlichen Kulturflächen des Kantons Zürich und einem Markov-Modell.
 
-- [Kapitel im Bericht](kunstwiesen.qmd)
-- [Arbeitsschritte (Notebooks)](arbeitsschritte/agrarnutzungswechsel.qmd)
+- [Kapitel im Bericht](website/seiten/kunstwiesen.qmd)
+- [Arbeitsschritte (Notebooks)](website/arbeitsschritte/agrarnutzungswechsel.qmd)
 - [Code auf GitHub: Agrarnutzungswechsel](https://github.com/5230-VP-GIS/Agrarnutzungswechsel)
 :::
-:::
-:::
+::::
+:::::
+:::::::::
 
-:::
-
-{{< include kapitel/0_01_Zusammenfassung.qmd >}}
+{{< include /kapitel/0_01_Zusammenfassung.qmd >}}

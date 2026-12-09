@@ -1,5 +1,5 @@
 # Profil Website (GitHub Page): quarto render --profile website
-# Jedes Kapitel wird eine eigene Seite. Die Seiten im Projektordner (einleitung.qmd usw.)
+# Jedes Kapitel wird eine eigene Seite. Die Seiten in website/seiten/ (einleitung.qmd usw.)
 # binden nur die Kapitel aus kapitel/ ein, der Text wird also nur dort gepflegt.
 project:
   type: book
@@ -7,21 +7,21 @@ project:
   pre-render: website/arbeitsschritte_kopieren.R # gerenderte Notebooks aus den Analyse-Repos holen
   render:
     - index.qmd
-    - einleitung.qmd
-    - grundlagen.qmd
-    - revision.qmd
-    - kunstwiesen.qmd
-    - fazit.qmd
-    - literatur.qmd
-    - abkuerzungsverzeichnis.qmd
-    - hilfsmittel.qmd
-    - anhang.qmd
-    - arbeitsschritte/revision.qmd
-    - arbeitsschritte/agrarnutzungswechsel.qmd
+    - website/seiten/einleitung.qmd
+    - website/seiten/grundlagen.qmd
+    - website/seiten/revision.qmd
+    - website/seiten/kunstwiesen.qmd
+    - website/seiten/fazit.qmd
+    - website/seiten/literatur.qmd
+    - website/seiten/abkuerzungsverzeichnis.qmd
+    - website/seiten/hilfsmittel.qmd
+    - website/seiten/anhang.qmd
+    - website/arbeitsschritte/revision.qmd
+    - website/arbeitsschritte/agrarnutzungswechsel.qmd
   resources:
     - bericht.pdf
-    - arbeitsschritte/revision/**
-    - arbeitsschritte/agrarnutzungswechsel/**
+    - website/arbeitsschritte/revision/**
+    - website/arbeitsschritte/agrarnutzungswechsel/**
 
 book:
   title: "Revision der Arealstatistik und Agrarnutzungswechsel"
@@ -55,28 +55,28 @@ book:
     - index.qmd
     - part: "Bericht"
       chapters: # Titel nur für die Seitenleiste, die Überschrift kommt aus dem Kapitel
-        - href: einleitung.qmd
+        - href: website/seiten/einleitung.qmd
           text: "Einleitung"
-        - href: grundlagen.qmd
+        - href: website/seiten/grundlagen.qmd
           text: "Grundlagen und Stand der Forschung"
-        - href: revision.qmd
+        - href: website/seiten/revision.qmd
           text: "Effekt der Revision"
-        - href: kunstwiesen.qmd
+        - href: website/seiten/kunstwiesen.qmd
           text: "Kunstwiesen und Fruchtfolgen"
-        - href: fazit.qmd
+        - href: website/seiten/fazit.qmd
           text: "Fazit und Ausblick"
-        - href: literatur.qmd
+        - href: website/seiten/literatur.qmd
           text: "Literaturverzeichnis"
-        - href: abkuerzungsverzeichnis.qmd
+        - href: website/seiten/abkuerzungsverzeichnis.qmd
           text: "Abkürzungsverzeichnis"
-        - href: hilfsmittel.qmd
+        - href: website/seiten/hilfsmittel.qmd
           text: "Hilfsmittelverzeichnis"
-        - href: anhang.qmd
+        - href: website/seiten/anhang.qmd
           text: "Anhang"
     - part: "Arbeitsschritte"
       chapters:
-        - arbeitsschritte/revision.qmd
-        - arbeitsschritte/agrarnutzungswechsel.qmd
+        - website/arbeitsschritte/revision.qmd
+        - website/arbeitsschritte/agrarnutzungswechsel.qmd
 
 filters:
   - website/hilfsueberschrift.lua # Hilfsüberschriften der Einbinde-Seiten entfernen

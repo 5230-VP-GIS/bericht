@@ -4,4 +4,4 @@
 
 # Hilfsmittelverzeichnis {.unnumbered .hilfsueberschrift}
 
-{{< include kapitel/7_00_Hilfsmittelverzeichnis.qmd >}}
+{{< include /kapitel/7_00_Hilfsmittelverzeichnis.qmd >}}

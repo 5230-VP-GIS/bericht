@@ -11,7 +11,7 @@ In der Methode, den Resultaten und der Diskussion gelten folgende Begriffe:
 - **Korrigierter Punkt:** Punkt, dessen Klasse in einer Erhebung vor und nach der Revision verschieden ist.
 - **Geänderter Übergang:** Übergang eines Punkts, der vor und nach der Revision verschieden ist. Beispiel: Vor der Revision ist ein Punkt Ackerland → Ackerland (kein Wechsel), nach der Revision Ackerland → Dauergrünland (Wechsel). Die Revision fügt hier einen Wechsel hinzu. Bezugsgrösse sind die Punkte mit Wechsel in mindestens einer Fassung.
 
-![Ablauf der Auswertung: Daten (links), Schritte mit Nummer des Notebooks (Mitte) und Unterfragen (rechts).](kapitel/images/Revision/flussdiagramm_revision.png){#fig-revision-fluss fig-scap="Ablauf der Auswertung" width="16cm"}
+![Ablauf der Auswertung: Daten (links), Schritte mit Nummer des Notebooks (Mitte) und Unterfragen (rechts).](/kapitel/images/Revision/flussdiagramm_revision.png){#fig-revision-fluss fig-scap="Ablauf der Auswertung" width="16cm"}
 
 ### Aufbereitung {#sec-revision-methode-aufbereitung}
 

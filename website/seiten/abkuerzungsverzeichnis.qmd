@@ -4,4 +4,4 @@
 
 # Abkürzungsverzeichnis {.unnumbered .hilfsueberschrift}
 
-{{< include kapitel/0_02_Abkuerzungsverzeichnis.qmd >}}
+{{< include /kapitel/0_02_Abkuerzungsverzeichnis.qmd >}}

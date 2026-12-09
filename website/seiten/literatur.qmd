@@ -4,4 +4,4 @@
 
 # Literaturverzeichnis {.unnumbered .hilfsueberschrift}
 
-{{< include kapitel/6_00_Literaturverzeichnis.qmd >}}
+{{< include /kapitel/6_00_Literaturverzeichnis.qmd >}}

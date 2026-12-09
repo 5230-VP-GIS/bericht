@@ -17,3 +17,6 @@ acronyms:
   insert_loa: false # Position: kapitel/0_02_Abkuerzungsverzeichnis.qmd
   include_unused: true # alle Einträge aus abkuerzungen.yml auflisten
 
+
+project:
+  execute-dir: project

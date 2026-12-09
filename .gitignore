@@ -60,7 +60,7 @@ rsconnect/
 *.html
 !kapitel/images/**/*.html
 # Website: Kopien der gerenderten Notebooks werden committet (website/arbeitsschritte_kopieren.R)
-!arbeitsschritte/**/*.html
+!website/arbeitsschritte/**/*.html
 /_site/
 
 # LaTeX-/Quarto-Zwischendateien (beim Rendern erzeugt)
@@ -74,4 +74,4 @@ rsconnect/
 *.tex
 *_files/
 # Grafiken der kopierten Notebooks behalten
-!arbeitsschritte/**/*_files/
+!website/arbeitsschritte/**/*_files/

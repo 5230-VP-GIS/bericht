@@ -9,7 +9,7 @@
 #   5230/Agrarnutzungswechsel/html_githubpage/
 #
 # Fehlt ein Ordner, bleibt die bereits im Repo gespeicherte Kopie unverändert.
-# Die Kopien unter arbeitsschritte/ werden committet, damit die Website auch
+# Die Kopien unter website/arbeitsschritte/ werden committet, damit die Website auch
 # ohne Analyse-Repos und Rohdaten publiziert werden kann.
 
 quellen <- c(
@@ -19,7 +19,7 @@ quellen <- c(
 
 for (name in names(quellen)) {
   quelle <- quellen[[name]]
-  ziel <- file.path("arbeitsschritte", name)
+  ziel <- file.path("website", "arbeitsschritte", name)
 
   if (!dir.exists(quelle)) {
     message("Arbeitsschritte ", name, ": ", quelle, " nicht gefunden, bestehende Kopie bleibt.")
