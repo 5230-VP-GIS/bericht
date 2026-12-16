@@ -298,7 +298,7 @@ Projected CRS: CH1903+ / LV95</code></pre>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Grundtabelle aus der neuen Ausgabe</span></span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>punkte_cc <span class="ot">&lt;-</span> <span class="fu">select</span>(daten_af_rev, RELI, REVISION, <span class="fu">starts_with</span>(<span class="st">"FJ"</span>))</span>
 <span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- Vor Revision (_o = original) ----</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Vor Revision (_o = original)</span></span>
 <span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a><span class="co"># 1985: Nutzung und Bedeckung nehmen, in Tab. 6-5 nachschlagen, CC speichern</span></span>
 <span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>kombi <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">nolu =</span> daten_b4_rev<span class="sc">$</span>LU85_46, <span class="at">nolc =</span> daten_b4_rev<span class="sc">$</span>LC85_27)</span>
@@ -320,7 +320,7 @@ Projected CRS: CH1903+ / LV95</code></pre>
 <span id="cb8-23"><a href="#cb8-23" aria-hidden="true" tabindex="-1"></a>kombi <span class="ot">&lt;-</span> <span class="fu">left_join</span>(kombi, zuordnung, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">"nolu"</span>, <span class="st">"nolc"</span>))</span>
 <span id="cb8-24"><a href="#cb8-24" aria-hidden="true" tabindex="-1"></a>punkte_cc<span class="sc">$</span>cc18_o <span class="ot">&lt;-</span> kombi<span class="sc">$</span>cc</span>
 <span id="cb8-25"><a href="#cb8-25" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-26"><a href="#cb8-26" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- Nach Revision (_r = revidiert) ----</span></span>
+<span id="cb8-26"><a href="#cb8-26" aria-hidden="true" tabindex="-1"></a><span class="co"># Nach Revision (_r = revidiert)</span></span>
 <span id="cb8-27"><a href="#cb8-27" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb8-28"><a href="#cb8-28" aria-hidden="true" tabindex="-1"></a><span class="co"># 1985</span></span>
 <span id="cb8-29"><a href="#cb8-29" aria-hidden="true" tabindex="-1"></a>kombi <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">nolu =</span> daten_af_rev<span class="sc">$</span>LU85_46, <span class="at">nolc =</span> daten_af_rev<span class="sc">$</span>LC85_27)</span>
@@ -790,7 +790,8 @@ Projected CRS: CH1903+ / LV95</code></pre>
 <span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a><span class="fu">st_write</span>(as_vor_cc, <span class="at">dsn =</span> <span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"as_zugeschnitten_cc.gpkg"</span>),</span>
 <span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>         <span class="at">layer =</span> <span class="st">"vor_revision"</span>, <span class="at">append =</span> <span class="cn">FALSE</span>)   <span class="co"># bestehenden Layer ersetzen</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>Writing layer `vor_revision' to data source 
+<pre><code>Deleting layer `vor_revision' using driver `GPKG'
+Writing layer `vor_revision' to data source 
   `C:/Users/tobia/Documents/FHNW/5230/Revision/data/as_zugeschnitten_cc.gpkg' using driver `GPKG'
 Writing 510051 features with 61 fields and geometry type Point.</code></pre>
 </div>
@@ -798,7 +799,7 @@ Writing 510051 features with 61 fields and geometry type Point.</code></pre>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a><span class="fu">st_write</span>(as_nach_cc, <span class="at">dsn =</span> <span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"as_zugeschnitten_cc.gpkg"</span>),</span>
 <span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>         <span class="at">layer =</span> <span class="st">"nach_revision"</span>, <span class="at">append =</span> <span class="cn">FALSE</span>)  <span class="co"># bestehenden Layer ersetzen</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>Deleting layer `nach_revision' failed
+<pre><code>Deleting layer `nach_revision' using driver `GPKG'
 Writing layer `nach_revision' to data source 
   `C:/Users/tobia/Documents/FHNW/5230/Revision/data/as_zugeschnitten_cc.gpkg' using driver `GPKG'
 Writing 510051 features with 62 fields and geometry type Point.</code></pre>
