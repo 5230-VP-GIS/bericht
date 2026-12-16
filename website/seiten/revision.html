@@ -510,6 +510,7 @@ Abbildung&nbsp;3.2: Ablauf der Auswertung: Daten (links), Schritte mit Nummer de
 <p><strong>Vereinfachungen und Empfindlichkeit:</strong> Die Berechnung ist gegenüber dem Inventar vereinfacht. Die Verteilung der Wechsel auf die Jahre zwischen zwei Erhebungen und die Anpassung des Bodens über 20 Jahre (<a href="grundlagen.html#sec-treibhausgasinventar" class="quarto-xref"><span>Kapitel 2.2</span></a>) werden nicht nachgebildet. Um die Wirkung dieser Vereinfachung abzuschätzen, wird die Bilanz zusätzlich mit nur einem Teil <span class="math inline">\(a\)</span> der Bodenänderung berechnet:</p>
 <p><span class="math display">\[\text{CO}_2 = -\left(\Delta C_{\text{V}} + a \cdot \Delta C_{\text{B}}\right) \cdot \frac{44}{12}, \qquad a = \frac{L/2}{20}\]</span></p>
 <p>Dabei ist <span class="math inline">\(\Delta C_{\text{V}}\)</span> die Änderung von Biomasse, Totholz und Streu, <span class="math inline">\(\Delta C_{\text{B}}\)</span> jene des Mineralbodens und <span class="math inline">\(L\)</span> die Länge der Periode in Jahren. Angenommen wird, dass sich die Wechsel gleichmässig über die Periode verteilen und sich der Boden wie im <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> linear über 20 Jahre anpasst. Ein Wechsel liegt dann im Mittel in der Mitte der Periode, und bis zu ihrem Ende ist der Boden während <span class="math inline">\(L/2\)</span> Jahren angepasst. Mit <span class="math inline">\(L = 12\)</span> Jahren (AS85 → AS97, AS97 → AS09) ergibt sich <span class="math inline">\(a = 0.3\)</span>, mit <span class="math inline">\(L = 9\)</span> Jahren (AS09 → AS18) <span class="math inline">\(a = 0.225\)</span>. Als Extremfall wird der Boden ganz weggelassen (<span class="math inline">\(a = 0\)</span>). Die Änderung durch die Revision wird jeweils auf das bewegte <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> vor der Revision derselben Variante bezogen.</p>
+<p><strong>Stichprobenfehler:</strong> Ein Punkt steht für eine Hektare (<a href="grundlagen.html#sec-arealstatistik" class="quarto-xref"><span>Kapitel 2.1</span></a>). Anteile am Gebiet, etwa der Anteil geänderter Übergänge, zählen alle Punkte des Gebiets in beiden Fassungen und haben darum keinen Stichprobenfehler. Werden Punkte dagegen als Fläche oder als <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Menge gelesen, entsteht ein solcher. Er wird wie im <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> als halbes 95-%-Intervall berechnet, <span class="math inline">\(U = 1.96/\sqrt{n}\)</span> mit <span class="math inline">\(n\)</span> der Anzahl Punkte <span class="citation" data-cites="SwitzerlandsNationalInventory">(BAFU <a href="#ref-SwitzerlandsNationalInventory" role="doc-biblioref">2026, S. 352–353</a>)</span>. Bei einer Summe von <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Werten geht jeder Punkt mit seinem Wert ein, <span class="math inline">\(U = 1.96 \cdot \sqrt{\sum \text{CO}_2^2}\)</span>. Ausgewiesen wird der Fehler für die Bänder des Alluvialdiagramms und die Zellen der geteilten Matrix. Bei einer Zelle zählen dafür die Punkte, die durch die Revision in die Zelle hinein- oder aus ihr herauswechseln. Räumliche Autokorrelation ist in dieser Näherung nicht berücksichtigt.</p>
 </section>
 <section id="sec-revision-methode-plausibilisierung" class="level3" data-number="3.3.5">
 <h3 data-number="3.3.5" class="anchored" data-anchor-id="sec-revision-methode-plausibilisierung"><span class="header-section-number">3.3.5</span> Plausibilisierung</h3>
@@ -517,6 +518,7 @@ Abbildung&nbsp;3.2: Ablauf der Auswertung: Daten (links), Schritte mit Nummer de
 <ul>
 <li><strong>Korrigierte Punkte:</strong> Der Anteil korrigierter Punkte pro Erhebung (72 Grundkategorien) wird mit den Angaben des <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> für alle bisher revidierten Kantone verglichen <span class="citation" data-cites="zotero-item-196">(BFS <a href="#ref-zotero-item-196" role="doc-biblioref">2026a</a>, Tab. 1)</span>.</li>
 <li><strong>Flächen pro <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CC">CC</a>:</strong> Der Anteil jeder <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CC">CC</a> in AS18 und ihre relative Veränderung seit AS85 werden mit den Flächen der ganzen Schweiz im <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> verglichen <span class="citation" data-cites="SwitzerlandsNationalInventory">(BAFU <a href="#ref-SwitzerlandsNationalInventory" role="doc-biblioref">2026</a>, Tab. 6-7)</span>. Weil die Tabelle des <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> erst 1990 beginnt, wird dort die Veränderung 1990–2018 verwendet.</li>
+<li><strong>Interpretationsunsicherheit:</strong> Pro <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_IPCC">IPCC</a>-Hauptkategorie wird der Anteil der Punkte berechnet, deren Kategorie die Revision in AS18 ändert, bezogen auf die Kategorie vor der Revision. Er wird mit der Interpretationsunsicherheit des <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> verglichen. Diese gibt den Anteil der Punkte an, bei denen eine zweite, unabhängige Interpretation von der ersten abweicht <span class="citation" data-cites="SwitzerlandsNationalInventory">(BAFU <a href="#ref-SwitzerlandsNationalInventory" role="doc-biblioref">2026, S. 352–353</a>, Tab. 6-9)</span>.</li>
 </ul>
 </section>
 </section>
@@ -583,12 +585,77 @@ Tabelle&nbsp;3.2: Anteil korrigierter Punkte pro Erhebung [%] im Untersuchungsge
 </figure>
 </div>
 <p><strong>Flächen pro <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CC">CC</a>:</strong> Die Flächenanteile der <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CC">CC</a> in AS18 weichen von der ganzen Schweiz ab, z. B. Ackerland mit 19 % gegenüber 9 % und übrige Flächen mit 0.3 % gegenüber 14 % (<a href="anhang.html#tbl-anhang-plaus-nir" class="quarto-xref">Tabelle&nbsp;<span>5</span></a> im Anhang). Die Veränderungen seit AS85 haben meist dieselbe Richtung wie in der ganzen Schweiz. Ausnahmen sind der Wald, der im Gebiet gleich bleibt und schweizweit zunimmt, und die Feldgehölze, die im Gebiet stärker abnehmen.</p>
-<p><strong>Kennzahlen pro Periode:</strong> Nach der Revision gibt es in jeder Periode mehr Wechsel als vorher, in AS09 → AS18 8 % mehr (<a href="#tbl-revision-perioden" class="quarto-xref">Tabelle&nbsp;<span>3.3</span></a>). Der Anteil geänderter Übergänge steigt von 5.0 % auf 16.0 % der Wechsel und damit deutlich stärker als der Anteil der im Endjahr korrigierten Punkte (von 1.5 % auf 3.3 %). Über alle Perioden sind 65 % der geänderten Übergänge neue Wechsel, 19 % entfernte und 15 % andere Wechsel. Die Revision fügt also deutlich mehr Wechsel hinzu, als sie entfernt.</p>
+<p><strong>Vergleich mit der Interpretationsunsicherheit:</strong> In AS18 ändert die Revision bei 2.3 % der Punkte die <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_IPCC">IPCC</a>-Hauptkategorie. Das liegt unter der Interpretationsunsicherheit, die das <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> für diese Kategorien ausweist, gewichtet mit ihren Anteilen im Gebiet 3.5 % (<a href="#tbl-revision-nir" class="quarto-xref">Tabelle&nbsp;<span>3.3</span></a>). Deutlich darunter liegen Wald, Grünland und Siedlung. Beim Ackerland erreicht die Revision den Wert des <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a>, bei den kleinen Kategorien Feuchtgebiete und übrige Flächen übersteigt sie ihn. Die Korrekturen sind zudem gerichtet: 4.9 % der Ackerland-Punkte werden zu Grünland, aber nur 1.3 % der Grünland-Punkte zu Ackerland. Ackerland verliert dadurch netto 3.1 % seiner Punkte, Grünland gewinnt 2.3 %.</p>
+<!-- Werte aus 05_plausibilisierung (revision_interpretation_nir.csv), NIR Tab. 6-9 -->
+<div id="tbl-revision-nir" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-revision-nir-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabelle&nbsp;3.3: Anteil der Punkte, deren <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_IPCC">IPCC</a>-Hauptkategorie die Revision in AS18 ändert, bezogen auf die Kategorie vor der Revision, und Interpretationsunsicherheit des <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> für die ganze Schweiz <span class="citation" data-cites="SwitzerlandsNationalInventory">(BAFU <a href="#ref-SwitzerlandsNationalInventory" role="doc-biblioref">2026</a>, Tab. 6-9)</span>. Total des <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> gewichtet mit den Anteilen im Gebiet
+</figcaption>
+<div aria-describedby="tbl-revision-nir-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Kategorie vor der Revision</th>
+<th style="text-align: right;">Anteil am Gebiet [%]</th>
+<th style="text-align: right;">Kategorie durch Revision geändert [%]</th>
+<th style="text-align: right;">Interpretationsunsicherheit <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> [%]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Wald</td>
+<td style="text-align: right;">35.0</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">1.1</td>
+</tr>
+<tr class="even">
+<td>Ackerland</td>
+<td style="text-align: right;">19.8</td>
+<td style="text-align: right;">5.2</td>
+<td style="text-align: right;">4.9</td>
+</tr>
+<tr class="odd">
+<td>Grünland</td>
+<td style="text-align: right;">28.3</td>
+<td style="text-align: right;">2.4</td>
+<td style="text-align: right;">5.2</td>
+</tr>
+<tr class="even">
+<td>Feuchtgebiete</td>
+<td style="text-align: right;">2.8</td>
+<td style="text-align: right;">2.7</td>
+<td style="text-align: right;">0.9</td>
+</tr>
+<tr class="odd">
+<td>Siedlung</td>
+<td style="text-align: right;">13.8</td>
+<td style="text-align: right;">1.7</td>
+<td style="text-align: right;">4.4</td>
+</tr>
+<tr class="even">
+<td>Übrige Flächen</td>
+<td style="text-align: right;">0.3</td>
+<td style="text-align: right;">9.3</td>
+<td style="text-align: right;">1.4</td>
+</tr>
+<tr class="odd">
+<td>Total</td>
+<td style="text-align: right;">100.0</td>
+<td style="text-align: right;">2.3</td>
+<td style="text-align: right;">3.5</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><strong>Kennzahlen pro Periode:</strong> Nach der Revision gibt es in jeder Periode mehr Wechsel als vorher, in AS09 → AS18 8 % mehr (<a href="#tbl-revision-perioden" class="quarto-xref">Tabelle&nbsp;<span>3.4</span></a>). Der Anteil geänderter Übergänge steigt von 5.0 % auf 16.0 % der Wechsel und damit deutlich stärker als der Anteil der im Endjahr korrigierten Punkte (von 1.5 % auf 3.3 %). Über alle Perioden sind 65 % der geänderten Übergänge neue Wechsel, 19 % entfernte und 15 % andere Wechsel. Die Revision fügt also deutlich mehr Wechsel hinzu, als sie entfernt.</p>
 <!-- Werte aus der Tabelle «Übersicht pro Periode» in 03_raum -->
 <div id="tbl-revision-perioden" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-scap="Kennzahlen pro Periode">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-revision-perioden-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabelle&nbsp;3.3: Kennzahlen pro Periode: Wechsel vor und nach der Revision (Anzahl Punkte) sowie Anteile in %. Korrigierte <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CC">CC</a> sind auf alle Punkte bezogen, geänderte Übergänge auf die Punkte mit Wechsel
+Tabelle&nbsp;3.4: Kennzahlen pro Periode: Wechsel vor und nach der Revision (Anzahl Punkte) sowie Anteile in %. Korrigierte <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CC">CC</a> sind auf alle Punkte bezogen, geänderte Übergänge auf die Punkte mit Wechsel
 </figcaption>
 <div aria-describedby="tbl-revision-perioden-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -674,12 +741,12 @@ Abbildung&nbsp;3.5: Anteil korrigierter Punkte in AS18 (links) und geänderter �
 <section id="sec-revision-res-co2" class="level3" data-number="3.4.3">
 <h3 data-number="3.4.3" class="anchored" data-anchor-id="sec-revision-res-co2"><span class="header-section-number">3.4.3</span> Wirkung auf die CO<sub>2</sub>-Bilanz</h3>
 <p>Alle Werte sind relativ angegeben, in Prozent des bewegten <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> vor der Revision, weil die Berechnung gegenüber dem Inventar vereinfacht ist (<a href="#sec-revision-methode-kohlenstoff" class="quarto-xref"><span>Kapitel 3.3.4</span></a>).</p>
-<p><strong>Bilanz pro Periode:</strong> Mit voller Bodenänderung sind die Übergänge in allen drei Perioden netto eine Emission, vor wie nach der Revision. Die Revision verringert die Netto-Emission in den beiden älteren Perioden und erhöht sie nur in AS09 → AS18 (<a href="#tbl-revision-bilanz" class="quarto-xref">Tabelle&nbsp;<span>3.4</span></a>). Über alle drei Perioden zusammen überwiegt die Verringerung (−0.7 %). Das bewegte <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> nimmt in allen Perioden zu, in AS09 → AS18 am stärksten, ähnlich wie die Zahl der Wechsel. Mit anteiliger oder ohne Bodenänderung bleibt die Richtung der Änderung gleich, in AS09 → AS18 wird sie grösser. Die Netto-Bilanz selbst liegt in AS09 → AS18 mit anteiligem Boden vor der Revision nahe null (<a href="anhang.html#tbl-anhang-boden" class="quarto-xref">Tabelle&nbsp;<span>4</span></a> im Anhang).</p>
+<p><strong>Bilanz pro Periode:</strong> Mit voller Bodenänderung sind die Übergänge in allen drei Perioden netto eine Emission, vor wie nach der Revision. Die Revision verringert die Netto-Emission in den beiden älteren Perioden und erhöht sie nur in AS09 → AS18 (<a href="#tbl-revision-bilanz" class="quarto-xref">Tabelle&nbsp;<span>3.5</span></a>). Über alle drei Perioden zusammen überwiegt die Verringerung (−0.7 %). Das bewegte <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> nimmt in allen Perioden zu, in AS09 → AS18 am stärksten, ähnlich wie die Zahl der Wechsel. Mit anteiliger oder ohne Bodenänderung bleibt die Richtung der Änderung gleich, in AS09 → AS18 wird sie grösser. Die Netto-Bilanz selbst liegt in AS09 → AS18 mit anteiligem Boden vor der Revision nahe null (<a href="anhang.html#tbl-anhang-boden" class="quarto-xref">Tabelle&nbsp;<span>4</span></a> im Anhang).</p>
 <!-- Werte aus 04_kohlenstoff (Bilanz pro Periode, empfindlichkeit_boden.csv) -->
 <div id="tbl-revision-bilanz" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-scap="Änderung der Netto-Bilanz durch die Revision pro Periode">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-revision-bilanz-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabelle&nbsp;3.4: Änderung durch die Revision pro Periode in % des bewegten <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> vor der Revision: Netto-Bilanz und bewegtes <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> mit voller Bodenänderung sowie Netto-Bilanz mit anteiliger und ohne Bodenänderung, bezogen auf das bewegte <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> derselben Variante (<a href="#sec-revision-methode-kohlenstoff" class="quarto-xref"><span>Kapitel 3.3.4</span></a>)
+Tabelle&nbsp;3.5: Änderung durch die Revision pro Periode in % des bewegten <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> vor der Revision: Netto-Bilanz und bewegtes <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> mit voller Bodenänderung sowie Netto-Bilanz mit anteiliger und ohne Bodenänderung, bezogen auf das bewegte <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> derselben Variante (<a href="#sec-revision-methode-kohlenstoff" class="quarto-xref"><span>Kapitel 3.3.4</span></a>)
 </figcaption>
 <div aria-describedby="tbl-revision-bilanz-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -730,7 +797,7 @@ Abbildung&nbsp;3.6: Änderung der <a href="../../website/seiten/abkuerzungsverze
 </figcaption>
 </figure>
 </div>
-<p><strong>Geänderte Übergänge in AS09 → AS18:</strong> Einen geänderten Übergang haben 5’647 Punkte, 1.1 % aller Punkte (<a href="#fig-revision-co2-alluvial" class="quarto-xref">Abbildung&nbsp;<span>3.7</span></a>). Bei 67 % davon fügt die Revision einen Wechsel hinzu, bei 21 % entfernt sie einen und bei 12 % ändert sie die Art des Wechsels. Die hinzugefügten Wechsel erhöhen die Emission um 1.7 %, die entfernten und die geänderten verändern sie um weniger als 0.1 %. Am stärksten wirken neue Wechsel Wald → Grünland: 3.5 % der Punkte erhöhen die Emission um 3.1 % (<a href="#tbl-revision-baender" class="quarto-xref">Tabelle&nbsp;<span>3.5</span></a>). Neue Wechsel Ackerland → Grünland betreffen 26.3 % der Punkte, verringern die Emission aber nur um 1.2 %, weil sie pro ha rund zwanzigmal schwächer wirken. Übergänge mit Wald betreffen 10 % der Punkte und erhöhen die Emission um 2.4 %.</p>
+<p><strong>Geänderte Übergänge in AS09 → AS18:</strong> Einen geänderten Übergang haben 5’647 Punkte, 1.1 % aller Punkte (<a href="#fig-revision-co2-alluvial" class="quarto-xref">Abbildung&nbsp;<span>3.7</span></a>). Bei 67 % davon fügt die Revision einen Wechsel hinzu, bei 21 % entfernt sie einen und bei 12 % ändert sie die Art des Wechsels. Die hinzugefügten Wechsel erhöhen die Emission um 1.7 %, die entfernten und die geänderten verändern sie um weniger als 0.1 %. Mit Stichprobenfehler liegt die Netto-Wirkung aller geänderten Übergänge zwischen +0.8 und +2.5 %. Dass die Revision die Emission in dieser Periode erhöht, ist also gesichert, während die Wirkung der entfernten und der geänderten Wechsel nicht von null zu unterscheiden ist. Am stärksten wirken neue Wechsel Wald → Grünland: 3.5 % der Punkte erhöhen die Emission um 3.1 % (<a href="#tbl-revision-baender" class="quarto-xref">Tabelle&nbsp;<span>3.6</span></a>). Neue Wechsel Ackerland → Grünland betreffen 26.3 % der Punkte, verringern die Emission aber nur um 1.2 %, weil sie pro ha rund zwanzigmal schwächer wirken. Übergänge mit Wald betreffen 10 % der Punkte und erhöhen die Emission um 2.4 %.</p>
 <div id="fig-revision-co2-alluvial" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-scap="Geänderte Übergänge und ihre CO~2~-Wirkung, AS09 → AS18">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-revision-co2-alluvial-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -741,7 +808,7 @@ Abbildung&nbsp;3.7: Geänderte Übergänge und ihre <a href="../../website/seite
 </figcaption>
 </figure>
 </div>
-<p><strong>Fläche und Wirkung pro Übergang:</strong> Die Übergänge mit der grössten Flächenänderung sind nicht jene mit der grössten Wirkung (<a href="#fig-revision-co2-matrix" class="quarto-xref">Abbildung&nbsp;<span>3.8</span></a>). Ackerland → Dauergrünland nimmt um 3.2 % der Wechsel zu, verringert die Emission aber nur um 0.8 %. Produktiver Wald → Dauergrünland nimmt nur um 0.3 % zu, erhöht die Emission aber um 1.6 %.</p>
+<p><strong>Fläche und Wirkung pro Übergang:</strong> Die Übergänge mit der grössten Flächenänderung sind nicht jene mit der grössten Wirkung (<a href="#fig-revision-co2-matrix" class="quarto-xref">Abbildung&nbsp;<span>3.8</span></a>). Ackerland → Dauergrünland nimmt um 3.2 % der Wechsel zu, verringert die Emission aber nur um 0.8 %. Produktiver Wald → Dauergrünland nimmt nur um 0.3 % zu, erhöht die Emission aber um 1.6 %. Bei 28 der 33 farbigen Zellen sind Flächen- und <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Änderung grösser als ihr Stichprobenfehler, darunter bei allen hier genannten.</p>
 <div id="fig-revision-co2-matrix" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-scap="Änderung von Fläche und CO~2~ pro CC-Übergang durch die Revision, AS09 → AS18">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-revision-co2-matrix-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -756,7 +823,7 @@ Abbildung&nbsp;3.8: Änderung von Fläche und <a href="../../website/seiten/abku
 <div id="tbl-revision-baender" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-scap="Übergangsarten mit der grössten CO2-Wirkung, AS09 → AS18">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-revision-baender-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabelle&nbsp;3.5: Die sechs Kombinationen von Übergangsart vor und nach der Revision mit der grössten <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Wirkung, AS09 → AS18. Punkte in % der Punkte mit geändertem Übergang, Änderung in % des bewegten <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> vor der Revision, Wirkung pro ha positiv als Emission. Grünland einschliesslich Feldgehölze
+Tabelle&nbsp;3.6: Die sechs Kombinationen von Übergangsart vor und nach der Revision mit der grössten <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Wirkung, AS09 → AS18. Punkte in % der Punkte mit geändertem Übergang, Änderung in % des bewegten <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> vor der Revision mit Stichprobenfehler als halbes 95-%-Intervall, Wirkung pro ha positiv als Emission. Grünland einschliesslich Feldgehölze
 </figcaption>
 <div aria-describedby="tbl-revision-baender-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -766,6 +833,7 @@ Tabelle&nbsp;3.5: Die sechs Kombinationen von Übergangsart vor und nach der Rev
 <th>Übergangsart nach Revision</th>
 <th style="text-align: right;">Punkte [%]</th>
 <th style="text-align: right;">Änderung [%]</th>
+<th style="text-align: right;">± [Prozentpunkte]</th>
 <th style="text-align: right;">t <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> pro ha</th>
 </tr>
 </thead>
@@ -775,6 +843,7 @@ Tabelle&nbsp;3.5: Die sechs Kombinationen von Übergangsart vor und nach der Rev
 <td>Wald → Grünland</td>
 <td style="text-align: right;">3.5</td>
 <td style="text-align: right;">+3.1</td>
+<td style="text-align: right;">0.4</td>
 <td style="text-align: right;">+624</td>
 </tr>
 <tr class="even">
@@ -782,6 +851,7 @@ Tabelle&nbsp;3.5: Die sechs Kombinationen von Übergangsart vor und nach der Rev
 <td>Ackerland → Grünland</td>
 <td style="text-align: right;">26.3</td>
 <td style="text-align: right;">−1.2</td>
+<td style="text-align: right;">0.1</td>
 <td style="text-align: right;">−32</td>
 </tr>
 <tr class="odd">
@@ -789,6 +859,7 @@ Tabelle&nbsp;3.5: Die sechs Kombinationen von Übergangsart vor und nach der Rev
 <td>Grünland → Wald</td>
 <td style="text-align: right;">1.2</td>
 <td style="text-align: right;">−1.0</td>
+<td style="text-align: right;">0.3</td>
 <td style="text-align: right;">−612</td>
 </tr>
 <tr class="even">
@@ -796,6 +867,7 @@ Tabelle&nbsp;3.5: Die sechs Kombinationen von Übergangsart vor und nach der Rev
 <td>Wald → Siedlung</td>
 <td style="text-align: right;">0.8</td>
 <td style="text-align: right;">+0.8</td>
+<td style="text-align: right;">0.2</td>
 <td style="text-align: right;">+688</td>
 </tr>
 <tr class="odd">
@@ -803,6 +875,7 @@ Tabelle&nbsp;3.5: Die sechs Kombinationen von Übergangsart vor und nach der Rev
 <td>kein Wechsel</td>
 <td style="text-align: right;">0.7</td>
 <td style="text-align: right;">+0.6</td>
+<td style="text-align: right;">0.2</td>
 <td style="text-align: right;">+559</td>
 </tr>
 <tr class="even">
@@ -810,6 +883,7 @@ Tabelle&nbsp;3.5: Die sechs Kombinationen von Übergangsart vor und nach der Rev
 <td>Grünland → Ackerland</td>
 <td style="text-align: right;">10.1</td>
 <td style="text-align: right;">+0.5</td>
+<td style="text-align: right;">&lt;0.1</td>
 <td style="text-align: right;">+32</td>
 </tr>
 </tbody>
@@ -822,11 +896,11 @@ Tabelle&nbsp;3.5: Die sechs Kombinationen von Übergangsart vor und nach der Rev
 <section id="sec-revision-diskussion" class="level2" data-number="3.5">
 <h2 data-number="3.5" class="anchored" data-anchor-id="sec-revision-diskussion"><span class="header-section-number">3.5</span> Diskussion</h2>
 <p>Die Revision ändert in AS09 → AS18 16 % der Wechsel, die Netto-Bilanz der Übergänge aber in keiner Periode um mehr als 3 % des bewegten <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>.</p>
-<p><strong>Ausmass:</strong> Wie erwartet betrifft die Revision vor allem die jüngste Periode: Der Anteil geänderter Übergänge verdreifacht sich von AS85 → AS97 bis AS09 → AS18 (<a href="#tbl-revision-perioden" class="quarto-xref">Tabelle&nbsp;<span>3.3</span></a>). Für das Inventar entscheidend ist, dass sich die Übergänge viel stärker ändern als die Zustände, die das <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> bisher ausweist. In AS18 wurde die <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CC">CC</a> nur bei 3.3 % der Punkte korrigiert, in AS09 → AS18 haben sich aber 16 % der Wechsel geändert. Weil in einer Periode nur 6–7 % der Punkte überhaupt wechseln, verändern schon wenige korrigierte Punkte einen grossen Teil der Wechsel. Da die Revision vor allem neue Wechsel hinzufügt, weist das Inventar danach mehr Flächenänderungen aus. Dass 36 % der abweichenden Punkte bereits in AS85 abweichen, deutet zudem auf viele unechte Veränderungen hin, die bis zum Anfang der Zeitreihe korrigiert werden (<a href="grundlagen.html#tbl-revision" class="quarto-xref">Tabelle&nbsp;<span>2.2</span></a>).</p>
-<p><strong>Plausibilisierung:</strong> Der Anteil korrigierter Punkte steigt im Gebiet wie beim <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> von der ältesten zur jüngsten Erhebung, liegt aber in jeder Erhebung höher (<a href="#tbl-revision-punkte" class="quarto-xref">Tabelle&nbsp;<span>3.2</span></a>). Die Werte des <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> gelten für zehn Kantone, darunter die sechs des Gebiets. Zieht man diese ab, bleiben für Genf, Waadt, Neuenburg und Freiburg in AS18 rund 2.2 %. Für diese vier Kantone und den Aargau wurde der Zeitpunkt früherer Veränderungen nicht erfasst (<a href="grundlagen.html#sec-revision" class="quarto-xref"><span>Kapitel 2.3</span></a>), und auch der Aargau hat im Gebiet die wenigsten Korrekturen. Ob die tieferen Werte mit dem Vorgehen in diesen Kantonen zusammenhängen, lässt sich mit den vorliegenden Daten nicht prüfen. Die Flächenanteile der <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CC">CC</a> weichen so von der ganzen Schweiz ab, wie es die Lage des Gebiets im Mittelland und Jura erwarten lässt, und ihre Veränderungen haben meist dieselbe Richtung (<a href="#sec-revision-res-ausmass" class="quarto-xref"><span>Kapitel 3.4.1</span></a>). Die Ergebnisse sind damit plausibel.</p>
+<p><strong>Ausmass:</strong> Wie erwartet betrifft die Revision vor allem die jüngste Periode: Der Anteil geänderter Übergänge verdreifacht sich von AS85 → AS97 bis AS09 → AS18 (<a href="#tbl-revision-perioden" class="quarto-xref">Tabelle&nbsp;<span>3.4</span></a>). Für das Inventar entscheidend ist, dass sich die Übergänge viel stärker ändern als die Zustände, die das <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> bisher ausweist. In AS18 wurde die <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CC">CC</a> nur bei 3.3 % der Punkte korrigiert, in AS09 → AS18 haben sich aber 16 % der Wechsel geändert. Weil in einer Periode nur 6–7 % der Punkte überhaupt wechseln, verändern schon wenige korrigierte Punkte einen grossen Teil der Wechsel. Da die Revision vor allem neue Wechsel hinzufügt, weist das Inventar danach mehr Flächenänderungen aus. Dass 36 % der abweichenden Punkte bereits in AS85 abweichen, deutet zudem auf viele unechte Veränderungen hin, die bis zum Anfang der Zeitreihe korrigiert werden (<a href="grundlagen.html#tbl-revision" class="quarto-xref">Tabelle&nbsp;<span>2.2</span></a>).</p>
+<p><strong>Plausibilisierung:</strong> Der Anteil korrigierter Punkte steigt im Gebiet wie beim <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> von der ältesten zur jüngsten Erhebung, liegt aber in jeder Erhebung höher (<a href="#tbl-revision-punkte" class="quarto-xref">Tabelle&nbsp;<span>3.2</span></a>). Die Werte des <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a> gelten für zehn Kantone, darunter die sechs des Gebiets. Zieht man diese ab, bleiben für Genf, Waadt, Neuenburg und Freiburg in AS18 rund 2.2 %. Für diese vier Kantone und den Aargau wurde der Zeitpunkt früherer Veränderungen nicht erfasst (<a href="grundlagen.html#sec-revision" class="quarto-xref"><span>Kapitel 2.3</span></a>), und auch der Aargau hat im Gebiet die wenigsten Korrekturen. Ob die tieferen Werte mit dem Vorgehen in diesen Kantonen zusammenhängen, lässt sich mit den vorliegenden Daten nicht prüfen. Die Flächenanteile der <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CC">CC</a> weichen so von der ganzen Schweiz ab, wie es die Lage des Gebiets im Mittelland und Jura erwarten lässt, und ihre Veränderungen haben meist dieselbe Richtung (<a href="#sec-revision-res-ausmass" class="quarto-xref"><span>Kapitel 3.4.1</span></a>). Auch die Interpretationsunsicherheit, die das <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> für die <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_AS">AS</a> annimmt, überschreitet die Revision insgesamt nicht (<a href="#tbl-revision-nir" class="quarto-xref">Tabelle&nbsp;<span>3.3</span></a>). Beim Ackerland erreicht sie diesen Wert aber, und sie ist gerichtet: Sie verschiebt Ackerland überwiegend zu Grünland. Das <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> kombiniert die Interpretationsunsicherheit quadratisch mit dem Stichprobenfehler und behandelt sie damit als zufälligen Fehler <span class="citation" data-cites="SwitzerlandsNationalInventory">(BAFU <a href="#ref-SwitzerlandsNationalInventory" role="doc-biblioref">2026, S. 353</a>)</span>. Ein gerichteter Anteil hebt sich über viele Punkte aber nicht auf und ist in dieser Unsicherheit nicht abgebildet. Der Vergleich ist ein Richtwert, weil die Werte des <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a> für die ganze Schweiz gelten und eine Zweitinterpretation nicht dieselben Fehler findet wie eine Revision mit neuen Hilfsdaten. Die Ergebnisse sind damit plausibel.</p>
 <p><strong>Räumliche Muster:</strong> Die Erwartung, dass sich die Korrekturen zwischen Siedlung und offenem Land unterscheiden, bestätigt sich nur teilweise. In der Bauzone wird doppelt so oft korrigiert, dort ändern sich aber weniger Übergänge (<a href="#fig-revision-gruppen" class="quarto-xref">Abbildung&nbsp;<span>3.3</span></a>). Die Korrekturen in der Bauzone bleiben meist innerhalb der Siedlung (<a href="#fig-revision-neigung" class="quarto-xref">Abbildung&nbsp;<span>3.4</span></a>), und ihre Wirkungen auf die <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Bilanz gleichen sich weitgehend aus. Für die Bilanz zählen vor allem die Korrekturen ausserhalb der Bauzone, Acker ↔︎ Grünland im flachen und Wald ↔︎ Grünland im steilen Gelände. Das sind dieselben Übergangsarten, welche die Bilanz am stärksten verschieben (<a href="#fig-revision-co2-art" class="quarto-xref">Abbildung&nbsp;<span>3.6</span></a>). Der Aargau liegt bei beiden Massen tief, auch in Flugjahren, in denen Luzern hoch liegt. Der Zeitpunkt der Befliegung erklärt den Unterschied also nicht. Der pauschale Nachvollzug bis AS09 würde Wechsel von AS09 → AS18 nach AS97 → AS09 verschieben (<a href="grundlagen.html#sec-revision" class="quarto-xref"><span>Kapitel 2.3</span></a>), dort liegt der Aargau aber ebenfalls unter dem Median (9.8 % gegenüber 12.0 %, <a href="anhang.html#tbl-anhang-kanton" class="quarto-xref">Tabelle&nbsp;<span>2</span></a>). Naheliegender ist, dass im Aargau insgesamt weniger korrigiert wurde.</p>
-<p><strong><a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Bilanz:</strong> Die Revision verschiebt die Netto-Bilanz um höchstens 2.3 % des bewegten <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> (ohne Boden 2.9 %), weil sich Korrekturen in beide Richtungen weitgehend ausgleichen. Das passt zum <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a>, bei dem sich die meisten Korrekturen zwischen ähnlichen Kategorien ausgleichen <span class="citation" data-cites="zotero-item-196">(BFS <a href="#ref-zotero-item-196" role="doc-biblioref">2026a, S. 6</a>)</span>, und zum <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a>, in dem die revidierten Daten von Aargau und Luzern die Flächen nur wenig verändern <span class="citation" data-cites="SwitzerlandsNationalInventory">(BAFU <a href="#ref-SwitzerlandsNationalInventory" role="doc-biblioref">2026, S. 355</a>)</span>. Wie stark ein Übergang wirkt, hängt aber weniger von seiner Fläche ab als vom Unterschied der Vorräte: Ein neuer Wechsel von Wald zu Grünland wirkt pro ha rund zwanzigmal so stark wie einer von Ackerland zu Grünland (<a href="#tbl-revision-baender" class="quarto-xref">Tabelle&nbsp;<span>3.5</span></a>). Die Richtung hängt zudem von der Periode ab. Nur in AS09 → AS18 erhöht die Revision die Emission, über alle Perioden verringert sie sie leicht. <a href="#fig-revision-co2-alluvial" class="quarto-xref">Abbildung&nbsp;<span>3.7</span></a> und <a href="#fig-revision-co2-matrix" class="quarto-xref">Abbildung&nbsp;<span>3.8</span></a> gelten darum nur für die jüngste Periode und lassen sich nicht auf die ganze Zeitreihe übertragen.</p>
-<p><strong>Grenzen:</strong> Die <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Berechnung ist eine einfache Vorratsdifferenz. Sie verteilt weder die Wechsel auf die Jahre zwischen den Erhebungen noch die Bodenänderung auf 20 Jahre, und organische Böden fehlen (<a href="#sec-revision-methode-kohlenstoff" class="quarto-xref"><span>Kapitel 3.3.4</span></a>). Die Prozentwerte zeigen darum, welche Übergänge wie stark wirken, aber nicht, wie sich die Emissionen einzelner Inventarjahre ändern. Mit anteiliger oder ohne Bodenänderung bleibt die Richtung der Änderung durch die Revision erhalten, und ihre Grösse verschiebt sich um höchstens 1.2 Prozentpunkte, in AS09 → AS18 nach oben (<a href="#tbl-revision-bilanz" class="quarto-xref">Tabelle&nbsp;<span>3.4</span></a>). Die einfache Methode unterschätzt die Wirkung der Revision also eher. Empfindlicher ist die Netto-Bilanz selbst: Mit anteiligem Boden liegt sie in AS09 → AS18 nahe null. Dass alle Perioden netto eine Emission sind, gilt also nur für die einfache Methode. Das Gebiet umfasst zudem nur sechs Kantone im Mittelland und Jura, und die Revision liegt erst für zehn Kantone vor <span class="citation" data-cites="zotero-item-196">(BFS <a href="#ref-zotero-item-196" role="doc-biblioref">2026a, S. 5</a>)</span>. Auf den Alpenraum, der im Gebiet fehlt, sind die Ergebnisse nicht übertragbar. Schliesslich beruht die <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_AS">AS</a> auf einer Stichprobe, Werte einzelner Übergänge mit wenigen Dutzend Punkten sind entsprechend unsicher.</p>
+<p><strong><a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Bilanz:</strong> Die Revision verschiebt die Netto-Bilanz um höchstens 2.3 % des bewegten <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a> (ohne Boden 2.9 %), weil sich Korrekturen in beide Richtungen weitgehend ausgleichen. Das passt zum <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a>, bei dem sich die meisten Korrekturen zwischen ähnlichen Kategorien ausgleichen <span class="citation" data-cites="zotero-item-196">(BFS <a href="#ref-zotero-item-196" role="doc-biblioref">2026a, S. 6</a>)</span>, und zum <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_NIR">NIR</a>, in dem die revidierten Daten von Aargau und Luzern die Flächen nur wenig verändern <span class="citation" data-cites="SwitzerlandsNationalInventory">(BAFU <a href="#ref-SwitzerlandsNationalInventory" role="doc-biblioref">2026, S. 355</a>)</span>. Wie stark ein Übergang wirkt, hängt aber weniger von seiner Fläche ab als vom Unterschied der Vorräte: Ein neuer Wechsel von Wald zu Grünland wirkt pro ha rund zwanzigmal so stark wie einer von Ackerland zu Grünland (<a href="#tbl-revision-baender" class="quarto-xref">Tabelle&nbsp;<span>3.6</span></a>). Die Richtung hängt zudem von der Periode ab. Nur in AS09 → AS18 erhöht die Revision die Emission, über alle Perioden verringert sie sie leicht. <a href="#fig-revision-co2-alluvial" class="quarto-xref">Abbildung&nbsp;<span>3.7</span></a> und <a href="#fig-revision-co2-matrix" class="quarto-xref">Abbildung&nbsp;<span>3.8</span></a> gelten darum nur für die jüngste Periode und lassen sich nicht auf die ganze Zeitreihe übertragen.</p>
+<p><strong>Grenzen:</strong> Die <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_CO2">CO<sub>2</sub></a>-Berechnung ist eine einfache Vorratsdifferenz. Sie verteilt weder die Wechsel auf die Jahre zwischen den Erhebungen noch die Bodenänderung auf 20 Jahre, und organische Böden fehlen (<a href="#sec-revision-methode-kohlenstoff" class="quarto-xref"><span>Kapitel 3.3.4</span></a>). Die Prozentwerte zeigen darum, welche Übergänge wie stark wirken, aber nicht, wie sich die Emissionen einzelner Inventarjahre ändern. Mit anteiliger oder ohne Bodenänderung bleibt die Richtung der Änderung durch die Revision erhalten, und ihre Grösse verschiebt sich um höchstens 1.2 Prozentpunkte, in AS09 → AS18 nach oben (<a href="#tbl-revision-bilanz" class="quarto-xref">Tabelle&nbsp;<span>3.5</span></a>). Die einfache Methode unterschätzt die Wirkung der Revision also eher. Empfindlicher ist die Netto-Bilanz selbst: Mit anteiligem Boden liegt sie in AS09 → AS18 nahe null. Dass alle Perioden netto eine Emission sind, gilt also nur für die einfache Methode. Das Gebiet umfasst zudem nur sechs Kantone im Mittelland und Jura, und die Revision liegt erst für zehn Kantone vor <span class="citation" data-cites="zotero-item-196">(BFS <a href="#ref-zotero-item-196" role="doc-biblioref">2026a, S. 5</a>)</span>. Auf den Alpenraum, der im Gebiet fehlt, sind die Ergebnisse nicht übertragbar. Schliesslich beruht die <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_AS">AS</a> auf einer Stichprobe. Für Bänder mit wenigen Dutzend Punkten beträgt der Stichprobenfehler rund ±30 %. Die Hauptaussagen beruhen aber auf Hunderten bis Tausenden Punkten und bleiben auch mit diesem Fehler bestehen (<a href="#tbl-revision-baender" class="quarto-xref">Tabelle&nbsp;<span>3.6</span></a>).</p>
 <p><strong>Bezug zu Teilprojekt B:</strong> Ackerland → Dauergrünland ist im Gebiet die grösste Revisionsposition, wie beim <a href="../../website/seiten/abkuerzungsverzeichnis.html#acronyms_BFS">BFS</a>, wo Ackerland 3.2 % seiner Punkte verliert und Naturwiesen 11.9 % gewinnen <span class="citation" data-cites="zotero-item-196">(BFS <a href="#ref-zotero-item-196" role="doc-biblioref">2026a, S. 6</a>)</span>. Ob dahinter Kunstwiesen stecken, die auf dem Luftbild als Grasland erscheinen, untersucht Teilprojekt B (<a href="kunstwiesen.html" class="quarto-xref"><span>Kapitel 4</span></a>).</p>
 
 
