@@ -232,10 +232,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <section id="plausibilisierung" class="level1">
 <h1>Plausibilisierung</h1>
-<p>Stimmen unsere Zahlen mit den Angaben des BFS und des NIR überein? Es werden zwei Vergleiche gemacht:</p>
+<p>Stimmen unsere Zahlen mit den Angaben des BFS und des NIR überein? Es werden drei Vergleiche gemacht:</p>
 <ol type="1">
 <li><strong>Revisionsanteile:</strong> Anteil Punkte, deren Klasse (72 Grundkategorien) sich durch die Revision ändert, pro Erhebung. Vergleich mit BFS 2026, Tab. 1.</li>
 <li><strong>CC-Flächen:</strong> Anteil jeder CC an der Fläche, pro Jahr. Vergleich mit NIR 2026, Tab. 6-7.</li>
+<li><strong>Interpretationsunsicherheit:</strong> Anteil Punkte, deren IPCC-Hauptkategorie die Revision in AS18 ändert. Vergleich mit NIR 2026, Tab. 6-9.</li>
 </ol>
 <p>Unser Gebiet umfasst nur sechs Kantone. Die Werte müssen darum nicht genau gleich sein wie für die ganze Schweiz, sollten aber in derselben Grössenordnung liegen und dieselbe Richtung zeigen.</p>
 <div class="cell">
@@ -553,6 +554,248 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <li><strong>Unterschiede:</strong> Der Wald (CC 12) bleibt im Gebiet gleich (0 %), im NIR wächst er (+4 %), vermutlich vor allem im Alpenraum. Grünland (CC 31) nimmt im Gebiet leicht zu (+3 %), im NIR leicht ab (−2 %).</li>
 <li><strong>Kleine CC</strong> (z.B. 13, 35, 36, 37) haben im Gebiet sehr wenige Punkte, ihre Veränderung in % ist darum nicht aussagekräftig.</li>
 <li><strong>Fazit:</strong> Die Unterschiede lassen sich mit der Lage des Gebiets erklären, die Zahlen sind plausibel.</li>
+</ul>
+</section>
+<section id="revision-im-vergleich-mit-der-interpretationsunsicherheit-des-nir" class="level2">
+<h2 class="anchored" data-anchor-id="revision-im-vergleich-mit-der-interpretationsunsicherheit-des-nir">3 Revision im Vergleich mit der Interpretationsunsicherheit des NIR</h2>
+<p>Das NIR gibt für jede Landnutzungskategorie eine Interpretationsunsicherheit an: den Anteil der Punkte, bei denen eine zweite, unabhängige Interpretation von der ersten abweicht [NIR 2026, S. 352–353, Tab. 6-9]. Die Revision ist ebenfalls eine zweite Interpretation, aber mit besseren Luftbildern und Hilfsdaten. Verglichen wird, wie viele Punkte die Revision in AS18 in eine andere IPCC-Hauptkategorie verschiebt, bezogen auf die Kategorie vor der Revision.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co"># IPCC-Hauptkategorie = erste Ziffer der CC</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>kategorien <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"1"</span> <span class="ot">=</span> <span class="st">"Wald"</span>, <span class="st">"2"</span> <span class="ot">=</span> <span class="st">"Ackerland"</span>, <span class="st">"3"</span> <span class="ot">=</span> <span class="st">"Grünland"</span>,</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>                <span class="st">"4"</span> <span class="ot">=</span> <span class="st">"Feuchtgebiete"</span>, <span class="st">"5"</span> <span class="ot">=</span> <span class="st">"Siedlung"</span>, <span class="st">"6"</span> <span class="ot">=</span> <span class="st">"Übrige"</span>)</span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Interpretationsunsicherheit NIR 2026, Tab. 6-9, in %</span></span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>nir_interpretation <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Wald"</span> <span class="ot">=</span> <span class="fl">1.1</span>, <span class="st">"Ackerland"</span> <span class="ot">=</span> <span class="fl">4.9</span>, <span class="st">"Grünland"</span> <span class="ot">=</span> <span class="fl">5.2</span>,</span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>                        <span class="st">"Feuchtgebiete"</span> <span class="ot">=</span> <span class="fl">0.9</span>, <span class="st">"Siedlung"</span> <span class="ot">=</span> <span class="fl">4.4</span>, <span class="st">"Übrige"</span> <span class="ot">=</span> <span class="fl">1.4</span>)</span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Kategorie vor und nach der Revision in AS18</span></span>
+<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>kat18 <span class="ot">&lt;-</span> punkte_cc <span class="sc">|&gt;</span></span>
+<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">transmute</span>(<span class="at">vor  =</span> <span class="fu">factor</span>(kategorien[<span class="fu">as.character</span>(cc18_o <span class="sc">%/%</span> <span class="dv">10</span>)], <span class="at">levels =</span> kategorien),</span>
+<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>            <span class="at">nach =</span> <span class="fu">factor</span>(kategorien[<span class="fu">as.character</span>(cc18_r <span class="sc">%/%</span> <span class="dv">10</span>)], <span class="at">levels =</span> kategorien))</span>
+<span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-14"><a href="#cb7-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Anteil Punkte, deren Kategorie sich durch die Revision ändert (bezogen auf die Kategorie vor der Revision)</span></span>
+<span id="cb7-15"><a href="#cb7-15" aria-hidden="true" tabindex="-1"></a>revision_nir <span class="ot">&lt;-</span> kat18 <span class="sc">|&gt;</span></span>
+<span id="cb7-16"><a href="#cb7-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(<span class="at">kategorie =</span> vor) <span class="sc">|&gt;</span></span>
+<span id="cb7-17"><a href="#cb7-17" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">punkte    =</span> <span class="fu">n</span>(),</span>
+<span id="cb7-18"><a href="#cb7-18" aria-hidden="true" tabindex="-1"></a>            <span class="at">geaendert =</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fu">mean</span>(vor <span class="sc">!=</span> nach),</span>
+<span id="cb7-19"><a href="#cb7-19" aria-hidden="true" tabindex="-1"></a>            <span class="at">.groups   =</span> <span class="st">"drop"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb7-20"><a href="#cb7-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">kategorie =</span> <span class="fu">as.character</span>(kategorie),</span>
+<span id="cb7-21"><a href="#cb7-21" aria-hidden="true" tabindex="-1"></a>         <span class="at">nir       =</span> nir_interpretation[kategorie])</span>
+<span id="cb7-22"><a href="#cb7-22" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-23"><a href="#cb7-23" aria-hidden="true" tabindex="-1"></a><span class="co"># Total: NIR-Werte mit der Anzahl Punkte pro Kategorie im Gebiet gewichtet</span></span>
+<span id="cb7-24"><a href="#cb7-24" aria-hidden="true" tabindex="-1"></a>total <span class="ot">&lt;-</span> revision_nir <span class="sc">|&gt;</span></span>
+<span id="cb7-25"><a href="#cb7-25" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">kategorie =</span> <span class="st">"Total"</span>,</span>
+<span id="cb7-26"><a href="#cb7-26" aria-hidden="true" tabindex="-1"></a>            <span class="at">geaendert =</span> <span class="fu">weighted.mean</span>(geaendert, punkte),</span>
+<span id="cb7-27"><a href="#cb7-27" aria-hidden="true" tabindex="-1"></a>            <span class="at">nir       =</span> <span class="fu">weighted.mean</span>(nir, punkte),</span>
+<span id="cb7-28"><a href="#cb7-28" aria-hidden="true" tabindex="-1"></a>            <span class="at">punkte    =</span> <span class="fu">sum</span>(punkte))</span>
+<span id="cb7-29"><a href="#cb7-29" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-30"><a href="#cb7-30" aria-hidden="true" tabindex="-1"></a>revision_nir <span class="ot">&lt;-</span> <span class="fu">bind_rows</span>(revision_nir, total)</span>
+<span id="cb7-31"><a href="#cb7-31" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-32"><a href="#cb7-32" aria-hidden="true" tabindex="-1"></a>revision_nir <span class="sc">|&gt;</span></span>
+<span id="cb7-33"><a href="#cb7-33" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(kategorie, punkte, geaendert, nir) <span class="sc">|&gt;</span></span>
+<span id="cb7-34"><a href="#cb7-34" aria-hidden="true" tabindex="-1"></a>  <span class="fu">kable</span>(<span class="at">digits =</span> <span class="dv">1</span>,</span>
+<span id="cb7-35"><a href="#cb7-35" aria-hidden="true" tabindex="-1"></a>        <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"Kategorie (vor Revision)"</span>, <span class="st">"Punkte AS18"</span>,</span>
+<span id="cb7-36"><a href="#cb7-36" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"Kategorie durch Revision geändert [%]"</span>, <span class="st">"Interpretationsunsicherheit NIR [%]"</span>))</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 10%">
+<col style="width: 34%">
+<col style="width: 32%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Kategorie (vor Revision)</th>
+<th style="text-align: right;">Punkte AS18</th>
+<th style="text-align: right;">Kategorie durch Revision geändert [%]</th>
+<th style="text-align: right;">Interpretationsunsicherheit NIR [%]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Wald</td>
+<td style="text-align: right;">178543</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">1.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Ackerland</td>
+<td style="text-align: right;">101030</td>
+<td style="text-align: right;">5.2</td>
+<td style="text-align: right;">4.9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Grünland</td>
+<td style="text-align: right;">144174</td>
+<td style="text-align: right;">2.4</td>
+<td style="text-align: right;">5.2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Feuchtgebiete</td>
+<td style="text-align: right;">14160</td>
+<td style="text-align: right;">2.7</td>
+<td style="text-align: right;">0.9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Siedlung</td>
+<td style="text-align: right;">70614</td>
+<td style="text-align: right;">1.7</td>
+<td style="text-align: right;">4.4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Übrige</td>
+<td style="text-align: right;">1530</td>
+<td style="text-align: right;">9.3</td>
+<td style="text-align: right;">1.4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Total</td>
+<td style="text-align: right;">510051</td>
+<td style="text-align: right;">2.3</td>
+<td style="text-align: right;">3.5</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Richtung der Korrekturen: Kategorie vor und nach der Revision, nur geänderte Punkte</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>kat18 <span class="sc">|&gt;</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(vor <span class="sc">!=</span> nach) <span class="sc">|&gt;</span></span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(vor, nach, <span class="at">name =</span> <span class="st">"punkte"</span>, <span class="at">sort =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(<span class="fu">count</span>(kat18, vor, <span class="at">name =</span> <span class="st">"punkte_vor"</span>), <span class="at">by =</span> <span class="st">"vor"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">anteil =</span> <span class="dv">100</span> <span class="sc">*</span> punkte <span class="sc">/</span> punkte_vor) <span class="sc">|&gt;</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(vor, nach, punkte, anteil) <span class="sc">|&gt;</span></span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">head</span>(<span class="dv">6</span>) <span class="sc">|&gt;</span></span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">kable</span>(<span class="at">digits =</span> <span class="dv">1</span>, <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"vor Revision"</span>, <span class="st">"nach Revision"</span>, <span class="st">"Punkte"</span>,</span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>                                  <span class="st">"Anteil an Kategorie vor Revision [%]"</span>))</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 19%">
+<col style="width: 9%">
+<col style="width: 52%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">vor Revision</th>
+<th style="text-align: left;">nach Revision</th>
+<th style="text-align: right;">Punkte</th>
+<th style="text-align: right;">Anteil an Kategorie vor Revision [%]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Ackerland</td>
+<td style="text-align: left;">Grünland</td>
+<td style="text-align: right;">4979</td>
+<td style="text-align: right;">4.9</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Grünland</td>
+<td style="text-align: left;">Ackerland</td>
+<td style="text-align: right;">1876</td>
+<td style="text-align: right;">1.3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Grünland</td>
+<td style="text-align: left;">Siedlung</td>
+<td style="text-align: right;">786</td>
+<td style="text-align: right;">0.5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Siedlung</td>
+<td style="text-align: left;">Grünland</td>
+<td style="text-align: right;">778</td>
+<td style="text-align: right;">1.1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Wald</td>
+<td style="text-align: left;">Grünland</td>
+<td style="text-align: right;">671</td>
+<td style="text-align: right;">0.4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Grünland</td>
+<td style="text-align: left;">Wald</td>
+<td style="text-align: right;">429</td>
+<td style="text-align: right;">0.3</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Netto-Änderung der Punkte pro Kategorie durch die Revision</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="fu">full_join</span>(<span class="fu">count</span>(kat18, <span class="at">kategorie =</span> vor,  <span class="at">name =</span> <span class="st">"vor"</span>),</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>          <span class="fu">count</span>(kat18, <span class="at">kategorie =</span> nach, <span class="at">name =</span> <span class="st">"nach"</span>), <span class="at">by =</span> <span class="st">"kategorie"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">netto =</span> <span class="dv">100</span> <span class="sc">*</span> (nach <span class="sc">-</span> vor) <span class="sc">/</span> vor) <span class="sc">|&gt;</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">kable</span>(<span class="at">digits =</span> <span class="dv">1</span>, <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"Kategorie"</span>, <span class="st">"Punkte vor"</span>, <span class="st">"Punkte nach"</span>, <span class="st">"Netto-Änderung [%]"</span>))</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Kategorie</th>
+<th style="text-align: right;">Punkte vor</th>
+<th style="text-align: right;">Punkte nach</th>
+<th style="text-align: right;">Netto-Änderung [%]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Wald</td>
+<td style="text-align: right;">178543</td>
+<td style="text-align: right;">178365</td>
+<td style="text-align: right;">-0.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Ackerland</td>
+<td style="text-align: right;">101030</td>
+<td style="text-align: right;">97859</td>
+<td style="text-align: right;">-3.1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Grünland</td>
+<td style="text-align: right;">144174</td>
+<td style="text-align: right;">147443</td>
+<td style="text-align: right;">2.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Feuchtgebiete</td>
+<td style="text-align: right;">14160</td>
+<td style="text-align: right;">14288</td>
+<td style="text-align: right;">0.9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Siedlung</td>
+<td style="text-align: right;">70614</td>
+<td style="text-align: right;">70673</td>
+<td style="text-align: right;">0.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Übrige</td>
+<td style="text-align: right;">1530</td>
+<td style="text-align: right;">1423</td>
+<td style="text-align: right;">-7.0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Tabelle für den Bericht</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="fu">write.csv</span>(revision_nir <span class="sc">|&gt;</span> <span class="fu">mutate</span>(<span class="at">geaendert =</span> <span class="fu">round</span>(geaendert, <span class="dv">1</span>), <span class="at">nir =</span> <span class="fu">round</span>(nir, <span class="dv">1</span>)),</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>          <span class="fu">here</span>(<span class="st">"output"</span>, <span class="st">"tables"</span>, <span class="st">"revision_interpretation_nir.csv"</span>),</span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>          <span class="at">row.names =</span> <span class="cn">FALSE</span>, <span class="at">fileEncoding =</span> <span class="st">"UTF-8"</span>)</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Ergebnis:</p>
+<ul>
+<li><strong>Insgesamt unter dem Wert des NIR:</strong> Die Revision ändert in AS18 bei 2.3 % der Punkte die Kategorie. Mit den Anteilen im Gebiet gewichtet weist das NIR 3.5 % aus.</li>
+<li><strong>Ackerland am Wert des NIR:</strong> 5.2 % gegenüber 4.9 %. Wald, Grünland und Siedlung liegen deutlich darunter. Feuchtgebiete und übrige Flächen liegen darüber, haben im Gebiet aber wenige Punkte.</li>
+<li><strong>Gerichtet:</strong> 4.9 % der Ackerland-Punkte werden zu Grünland, aber nur 1.3 % der Grünland-Punkte zu Ackerland. Ackerland verliert netto 3.1 %, Grünland gewinnt 2.3 %. Das NIR kombiniert die Interpretationsunsicherheit quadratisch mit dem Stichprobenfehler, behandelt sie also als zufälligen Fehler. Ein gerichteter Anteil wie hier hebt sich aber über viele Punkte nicht auf.</li>
+<li><strong>Nur ein Richtwert:</strong> Die Werte des NIR gelten für die ganze Schweiz, und eine Zweitinterpretation findet nicht dieselben Fehler wie eine Revision mit neuen Hilfsdaten.</li>
 </ul>
 </section>
 <section id="sonderfall-aargau" class="level2">

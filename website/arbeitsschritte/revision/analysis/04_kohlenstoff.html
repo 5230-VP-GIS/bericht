@@ -591,7 +591,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb9-23"><a href="#cb9-23" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">art =</span> <span class="fu">factor</span>(art, <span class="at">levels =</span> <span class="fu">rev</span>(wichtigste)))   <span class="co"># grösste Änderung zuoberst</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- Einstellungen für alle Berichtsgrafiken (gelten auch für die folgenden Grafiken) ----</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Einstellungen für alle Berichtsgrafiken (gelten auch für die folgenden Grafiken)</span></span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Farben aus dem Bericht (_quarto.yml)</span></span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>akzent   <span class="ot">&lt;-</span> <span class="st">"#2FA096"</span>   <span class="co"># Türkis, Hervorhebung</span></span>
 <span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>grautext <span class="ot">&lt;-</span> <span class="st">"#5A5A5A"</span>   <span class="co"># Untertitel, Quelle</span></span>
@@ -616,7 +616,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb10-23"><a href="#cb10-23" aria-hidden="true" tabindex="-1"></a>      <span class="at">plot.title       =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">"bold"</span>, <span class="at">size =</span> <span class="fl">10.5</span>, <span class="at">color =</span> <span class="st">"black"</span>, <span class="at">hjust =</span> <span class="fl">0.5</span>),</span>
 <span id="cb10-24"><a href="#cb10-24" aria-hidden="true" tabindex="-1"></a>      <span class="at">plot.subtitle    =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">9</span>, <span class="at">color =</span> grautext, <span class="at">hjust =</span> <span class="fl">0.5</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="at">b =</span> <span class="dv">8</span>)),</span>
 <span id="cb10-25"><a href="#cb10-25" aria-hidden="true" tabindex="-1"></a>      <span class="at">plot.caption     =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="fl">7.5</span>, <span class="at">color =</span> grautext, <span class="at">hjust =</span> <span class="fl">0.5</span>),</span>
-<span id="cb10-26"><a href="#cb10-26" aria-hidden="true" tabindex="-1"></a>      <span class="at">plot.title.position   =</span> <span class="st">"plot"</span>,   <span class="co"># Titel, Untertitel und Quelle mittig über der ganzen Grafik</span></span>
+<span id="cb10-26"><a href="#cb10-26" aria-hidden="true" tabindex="-1"></a>      <span class="at">plot.title.position   =</span> <span class="st">"plot"</span>,   <span class="co"># mittig über der ganzen Grafik</span></span>
 <span id="cb10-27"><a href="#cb10-27" aria-hidden="true" tabindex="-1"></a>      <span class="at">plot.caption.position =</span> <span class="st">"plot"</span>,</span>
 <span id="cb10-28"><a href="#cb10-28" aria-hidden="true" tabindex="-1"></a>      <span class="at">axis.text        =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">9</span>, <span class="at">color =</span> <span class="st">"grey20"</span>),</span>
 <span id="cb10-29"><a href="#cb10-29" aria-hidden="true" tabindex="-1"></a>      <span class="at">axis.title       =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">9</span>, <span class="at">color =</span> <span class="st">"grey20"</span>),</span>
@@ -626,13 +626,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb10-33"><a href="#cb10-33" aria-hidden="true" tabindex="-1"></a>    )</span>
 <span id="cb10-34"><a href="#cb10-34" aria-hidden="true" tabindex="-1"></a>}</span>
 <span id="cb10-35"><a href="#cb10-35" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb10-36"><a href="#cb10-36" aria-hidden="true" tabindex="-1"></a><span class="co"># als PNG speichern (16 cm breit), Kopie für den Bericht in bilder/Revision</span></span>
+<span id="cb10-36"><a href="#cb10-36" aria-hidden="true" tabindex="-1"></a><span class="co"># als PNG speichern (16 cm breit)</span></span>
 <span id="cb10-37"><a href="#cb10-37" aria-hidden="true" tabindex="-1"></a>speichern <span class="ot">&lt;-</span> <span class="cf">function</span>(abb, datei, hoehe, <span class="at">breite =</span> <span class="dv">16</span>) {</span>
 <span id="cb10-38"><a href="#cb10-38" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggsave</span>(<span class="fu">here</span>(<span class="st">"output"</span>, <span class="st">"figures"</span>, datei), abb, <span class="at">width =</span> breite, <span class="at">height =</span> hoehe,</span>
 <span id="cb10-39"><a href="#cb10-39" aria-hidden="true" tabindex="-1"></a>         <span class="at">units =</span> <span class="st">"cm"</span>, <span class="at">dpi =</span> <span class="dv">300</span>, <span class="at">bg =</span> <span class="st">"white"</span>)</span>
 <span id="cb10-40"><a href="#cb10-40" aria-hidden="true" tabindex="-1"></a>}</span>
 <span id="cb10-41"><a href="#cb10-41" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb10-42"><a href="#cb10-42" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- Grafik ----</span></span>
+<span id="cb10-42"><a href="#cb10-42" aria-hidden="true" tabindex="-1"></a><span class="co"># Grafik</span></span>
 <span id="cb10-43"><a href="#cb10-43" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb10-44"><a href="#cb10-44" aria-hidden="true" tabindex="-1"></a><span class="co"># Sortiert nach der jüngsten Periode, grösste Zunahme zuoberst</span></span>
 <span id="cb10-45"><a href="#cb10-45" aria-hidden="true" tabindex="-1"></a>reihenfolge <span class="ot">&lt;-</span> pro_art_top <span class="sc">|&gt;</span></span>
@@ -657,11 +657,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb10-64"><a href="#cb10-64" aria-hidden="true" tabindex="-1"></a>           <span class="at">label =</span> <span class="fu">c</span>(<span class="st">"← weniger Emission"</span>, <span class="st">"mehr Emission →"</span>), <span class="at">size =</span> schrift, <span class="at">color =</span> grautext) <span class="sc">+</span></span>
 <span id="cb10-65"><a href="#cb10-65" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">"AS85 → AS97"</span> <span class="ot">=</span> <span class="st">"#E3E3E3"</span>, <span class="st">"AS97 → AS09"</span> <span class="ot">=</span> grau, <span class="st">"AS09 → AS18"</span> <span class="ot">=</span> akzent),</span>
 <span id="cb10-66"><a href="#cb10-66" aria-hidden="true" tabindex="-1"></a>                    <span class="at">name =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
-<span id="cb10-67"><a href="#cb10-67" aria-hidden="true" tabindex="-1"></a>  <span class="co"># keine Zahlen an den Balken: die Achse zeigt die Grösse, die wichtigen Werte stehen im Text</span></span>
+<span id="cb10-67"><a href="#cb10-67" aria-hidden="true" tabindex="-1"></a>  <span class="co"># keine Zahlen an den Balken, Werte stehen im Text</span></span>
 <span id="cb10-68"><a href="#cb10-68" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">expand =</span> <span class="fu">expansion</span>(<span class="at">mult =</span> <span class="fu">c</span>(<span class="fl">0.05</span>, <span class="fl">0.05</span>)), <span class="at">n.breaks =</span> <span class="dv">5</span>) <span class="sc">+</span></span>
 <span id="cb10-69"><a href="#cb10-69" aria-hidden="true" tabindex="-1"></a>  <span class="fu">coord_cartesian</span>(<span class="at">clip =</span> <span class="st">"off"</span>) <span class="sc">+</span></span>
 <span id="cb10-70"><a href="#cb10-70" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_bericht</span>() <span class="sc">+</span></span>
-<span id="cb10-71"><a href="#cb10-71" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Legende unten rechts im Diagramm: dort ist Platz, und die Grafik wird kompakter</span></span>
+<span id="cb10-71"><a href="#cb10-71" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Legende unten rechts im Diagramm</span></span>
 <span id="cb10-72"><a href="#cb10-72" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.major.y =</span> <span class="fu">element_blank</span>(), <span class="at">legend.position =</span> <span class="fu">c</span>(<span class="fl">0.99</span>, <span class="fl">0.03</span>),</span>
 <span id="cb10-73"><a href="#cb10-73" aria-hidden="true" tabindex="-1"></a>        <span class="at">legend.justification =</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">0</span>), <span class="at">legend.direction =</span> <span class="st">"vertical"</span>,</span>
 <span id="cb10-74"><a href="#cb10-74" aria-hidden="true" tabindex="-1"></a>        <span class="at">legend.background =</span> <span class="fu">element_rect</span>(<span class="at">fill =</span> <span class="st">"white"</span>, <span class="at">color =</span> <span class="cn">NA</span>),</span>
@@ -1052,7 +1052,7 @@ Figure&nbsp;9.1: Änderung der CO₂-Bilanz durch die Revision pro Übergangsart
 </div>
 </div>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- Bänder: eines pro Kombination Übergangsart vor und nach der Revision ----</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Bänder: eines pro Kombination Übergangsart vor und nach der Revision</span></span>
 <span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>fluesse <span class="ot">&lt;-</span> allu <span class="sc">|&gt;</span></span>
 <span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(a_vor, a_nach) <span class="sc">|&gt;</span></span>
 <span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">n =</span> <span class="fu">n</span>(), <span class="at">kt =</span> <span class="fu">sum</span>(wirkung) <span class="sc">/</span> <span class="dv">1000</span>, <span class="at">.groups =</span> <span class="st">"drop"</span>) <span class="sc">|&gt;</span></span>
@@ -1127,7 +1127,7 @@ Figure&nbsp;9.1: Änderung der CO₂-Bilanz durch die Revision pro Übergangsart
 </tbody>
 </table>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- Farbe: Farbton = Gruppe, Helligkeit = Wirkung pro ha ----</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Farbe: Farbton = Gruppe, Helligkeit = Wirkung pro ha</span></span>
 <span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Gruppe: Wald (vor oder nach der Revision beteiligt), sonst Ackerland/Grünland, sonst Siedlung, sonst übrige</span></span>
 <span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>gruppen     <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Wald"</span>, <span class="st">"Ackerland und Grünland"</span>, <span class="st">"Siedlung"</span>, <span class="st">"übrige"</span>)</span>
 <span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>acker_gruen <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Ackerland nach Grünland"</span>, <span class="st">"Grünland nach Ackerland"</span>)</span>
@@ -1154,7 +1154,7 @@ Figure&nbsp;9.1: Änderung der CO₂-Bilanz durch die Revision pro Übergangsart
 <span id="cb19-25"><a href="#cb19-25" aria-hidden="true" tabindex="-1"></a>         <span class="co"># Zeichenreihenfolge: grau zuerst, dann hell vor dunkel</span></span>
 <span id="cb19-26"><a href="#cb19-26" aria-hidden="true" tabindex="-1"></a>         <span class="at">ordnung =</span> <span class="fu">if_else</span>(gruppe <span class="sc">==</span> <span class="st">"übrige"</span>, <span class="dv">0</span>, <span class="fu">match</span>(stufe, stufen_ha)))</span>
 <span id="cb19-27"><a href="#cb19-27" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb19-28"><a href="#cb19-28" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- Lage auf den Achsen (y zählt von oben nach unten in ha) ----</span></span>
+<span id="cb19-28"><a href="#cb19-28" aria-hidden="true" tabindex="-1"></a><span class="co"># Lage auf den Achsen (y zählt von oben nach unten in ha)</span></span>
 <span id="cb19-29"><a href="#cb19-29" aria-hidden="true" tabindex="-1"></a>n_punkte <span class="ot">&lt;-</span> <span class="fu">nrow</span>(allu)</span>
 <span id="cb19-30"><a href="#cb19-30" aria-hidden="true" tabindex="-1"></a>luecke   <span class="ot">&lt;-</span> <span class="fl">0.035</span> <span class="sc">*</span> n_punkte    <span class="co"># Abstand zwischen zwei Übergangsarten (so viel, dass die Namen Platz haben)</span></span>
 <span id="cb19-31"><a href="#cb19-31" aria-hidden="true" tabindex="-1"></a>balken   <span class="ot">&lt;-</span> <span class="fl">0.035</span>               <span class="co"># Breite der Achsenbalken (x-Einheiten)</span></span>
@@ -1213,7 +1213,7 @@ Figure&nbsp;9.1: Änderung der CO₂-Bilanz durch die Revision pro Übergangsart
 </div>
 </div>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- Bänder als Polygone ----</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Bänder als Polygone</span></span>
 <span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a><span class="co"># S-förmiges Band von (x0, oben0, Höhe h0) nach (x1, oben1, Höhe h1)</span></span>
 <span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>band <span class="ot">&lt;-</span> <span class="cf">function</span>(x0, x1, oben0, h0, oben1, h1) {</span>
 <span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a>  t <span class="ot">&lt;-</span> <span class="fu">seq</span>(<span class="dv">0</span>, <span class="dv">1</span>, <span class="at">length.out =</span> <span class="dv">40</span>)</span>
@@ -1242,7 +1242,7 @@ Figure&nbsp;9.1: Änderung der CO₂-Bilanz durch die Revision pro Übergangsart
 <span id="cb21-27"><a href="#cb21-27" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">id =</span> <span class="fu">factor</span>(id, <span class="at">levels =</span> <span class="fu">unique</span>(id)))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- Beschriftungen der Übergangsarten ----</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Beschriftungen der Übergangsarten</span></span>
 <span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Mitte jeder Übergangsart; kleine Arten so weit verschieben, dass sich die Namen nicht überlappen</span></span>
 <span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>beschriftung <span class="ot">&lt;-</span> <span class="cf">function</span>(lage) {</span>
 <span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a>  lage <span class="ot">&lt;-</span> <span class="fu">mutate</span>(lage, <span class="at">y =</span> (oben <span class="sc">+</span> unten) <span class="sc">/</span> <span class="dv">2</span>)</span>
@@ -1314,7 +1314,7 @@ Figure&nbsp;9.1: Änderung der CO₂-Bilanz durch die Revision pro Übergangsart
 <span id="cb22-70"><a href="#cb22-70" aria-hidden="true" tabindex="-1"></a>                         <span class="fu">zahl</span>(anteil), <span class="st">" % der Punkte), "</span>, kantone),</span>
 <span id="cb22-71"><a href="#cb22-71" aria-hidden="true" tabindex="-1"></a>       <span class="at">x =</span> <span class="cn">NULL</span>, <span class="at">y =</span> <span class="cn">NULL</span>)</span>
 <span id="cb22-72"><a href="#cb22-72" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb22-73"><a href="#cb22-73" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- Legende als Farbmatrix: Zeilen = Gruppe, Spalten = Wirkung pro ha ----</span></span>
+<span id="cb22-73"><a href="#cb22-73" aria-hidden="true" tabindex="-1"></a><span class="co"># Legende als Farbmatrix: Zeilen = Gruppe, Spalten = Wirkung pro ha</span></span>
 <span id="cb22-74"><a href="#cb22-74" aria-hidden="true" tabindex="-1"></a>legende <span class="ot">&lt;-</span> farbe_tabelle <span class="sc">|&gt;</span></span>
 <span id="cb22-75"><a href="#cb22-75" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">x =</span> <span class="fu">match</span>(stufe, stufen_ha),              <span class="co"># Spalte 1 bis 3</span></span>
 <span id="cb22-76"><a href="#cb22-76" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="dv">5</span> <span class="sc">-</span> <span class="fu">match</span>(gruppe, gruppen))           <span class="co"># Wald oben (4), Siedlung unten (2)</span></span>
@@ -1399,7 +1399,7 @@ Figure&nbsp;9.2: Geänderte Übergänge und ihre CO₂-Wirkung, AS09 → AS18
 </div>
 </div>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- Achsen: alle 17 CC, gleiche Reihenfolge wie in den anderen Matrizen ----</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Achsen: alle 17 CC, gleiche Reihenfolge wie in den anderen Matrizen</span></span>
 <span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>cc_reihe <span class="ot">&lt;-</span> <span class="fu">sort</span>(<span class="fu">unique</span>(vorrat<span class="sc">$</span>cc))</span>
 <span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a>n_cc     <span class="ot">&lt;-</span> <span class="fu">length</span>(cc_reihe)</span>
 <span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a>cc_name  <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"12"</span> <span class="ot">=</span> <span class="st">"Prod. Wald"</span>, <span class="st">"13"</span> <span class="ot">=</span> <span class="st">"Unprod. Wald"</span>, <span class="st">"21"</span> <span class="ot">=</span> <span class="st">"Ackerland"</span>,</span>
@@ -1414,7 +1414,7 @@ Figure&nbsp;9.2: Geänderte Übergänge und ihre CO₂-Wirkung, AS09 → AS18
 <span id="cb25-13"><a href="#cb25-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">x =</span> <span class="fu">match</span>(von, cc_reihe) <span class="sc">-</span> <span class="dv">1</span>,</span>
 <span id="cb25-14"><a href="#cb25-14" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="fu">match</span>(nach, cc_reihe) <span class="sc">-</span> <span class="dv">1</span>)</span>
 <span id="cb25-15"><a href="#cb25-15" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb25-16"><a href="#cb25-16" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- eine Farbskala für beide Hälften (ColorBrewer RdBu, 5 Stufen pro Seite) ----</span></span>
+<span id="cb25-16"><a href="#cb25-16" aria-hidden="true" tabindex="-1"></a><span class="co"># eine Farbskala für beide Hälften (ColorBrewer RdBu, 5 Stufen pro Seite)</span></span>
 <span id="cb25-17"><a href="#cb25-17" aria-hidden="true" tabindex="-1"></a><span class="co"># Eingeteilt wird der auf eine Stelle gerundete Wert, wie er auch im Text steht.</span></span>
 <span id="cb25-18"><a href="#cb25-18" aria-hidden="true" tabindex="-1"></a><span class="co"># So überschneiden sich die Stufen nicht (z. B. 0.5 bis 0.9, dann 1.0 bis 1.9).</span></span>
 <span id="cb25-19"><a href="#cb25-19" aria-hidden="true" tabindex="-1"></a>stufen  <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"−2.0 und weniger"</span>, <span class="st">"−1.9 bis −1.0"</span>, <span class="st">"−0.9 bis −0.5"</span>, <span class="st">"−0.4 bis −0.2"</span>, <span class="st">"−0.1 bis 0"</span>,</span>
@@ -1431,7 +1431,7 @@ Figure&nbsp;9.2: Geänderte Übergänge und ihre CO₂-Wirkung, AS09 → AS18
 <span id="cb25-30"><a href="#cb25-30" aria-hidden="true" tabindex="-1"></a>  <span class="fu">factor</span>(stufen[index], <span class="at">levels =</span> stufen)</span>
 <span id="cb25-31"><a href="#cb25-31" aria-hidden="true" tabindex="-1"></a>}</span>
 <span id="cb25-32"><a href="#cb25-32" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb25-33"><a href="#cb25-33" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- Dreiecke: oben links Fläche, unten rechts CO2 ----</span></span>
+<span id="cb25-33"><a href="#cb25-33" aria-hidden="true" tabindex="-1"></a><span class="co"># Dreiecke: oben links Fläche, unten rechts CO2</span></span>
 <span id="cb25-34"><a href="#cb25-34" aria-hidden="true" tabindex="-1"></a>dreiecke <span class="ot">&lt;-</span> <span class="fu">bind_rows</span>(</span>
 <span id="cb25-35"><a href="#cb25-35" aria-hidden="true" tabindex="-1"></a>  geteilt <span class="sc">|&gt;</span> <span class="fu">filter</span>(ha <span class="sc">!=</span> <span class="dv">0</span>)     <span class="sc">|&gt;</span> <span class="fu">mutate</span>(<span class="at">teil =</span> <span class="st">"Fläche"</span>, <span class="at">wert =</span> flaeche_proz),</span>
 <span id="cb25-36"><a href="#cb25-36" aria-hidden="true" tabindex="-1"></a>  geteilt <span class="sc">|&gt;</span> <span class="fu">filter</span>(co2_kt <span class="sc">!=</span> <span class="dv">0</span>) <span class="sc">|&gt;</span> <span class="fu">mutate</span>(<span class="at">teil =</span> <span class="st">"CO2"</span>,    <span class="at">wert =</span> co2_proz)</span>
@@ -1448,7 +1448,7 @@ Figure&nbsp;9.2: Geänderte Übergänge und ihre CO₂-Wirkung, AS09 → AS18
 <span id="cb25-47"><a href="#cb25-47" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">px =</span> <span class="fu">if_else</span>(teil <span class="sc">==</span> <span class="st">"Fläche"</span>, x <span class="sc">+</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">1</span>)[ecke], x <span class="sc">+</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">1</span>)[ecke]),</span>
 <span id="cb25-48"><a href="#cb25-48" aria-hidden="true" tabindex="-1"></a>         <span class="at">py =</span> <span class="fu">if_else</span>(teil <span class="sc">==</span> <span class="st">"Fläche"</span>, y <span class="sc">+</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">1</span>)[ecke], y <span class="sc">+</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">1</span>)[ecke]))</span>
 <span id="cb25-49"><a href="#cb25-49" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb25-50"><a href="#cb25-50" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- Hauptkategorien (erste Ziffer der CC) für Linien und Beschriftung ----</span></span>
+<span id="cb25-50"><a href="#cb25-50" aria-hidden="true" tabindex="-1"></a><span class="co"># Hauptkategorien (erste Ziffer der CC) für Linien und Beschriftung</span></span>
 <span id="cb25-51"><a href="#cb25-51" aria-hidden="true" tabindex="-1"></a>hk_name <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"1"</span> <span class="ot">=</span> <span class="st">"Wald"</span>, <span class="st">"2"</span> <span class="ot">=</span> <span class="st">"Acker"</span>, <span class="st">"3"</span> <span class="ot">=</span> <span class="st">"Grünland"</span>, <span class="st">"4"</span> <span class="ot">=</span> <span class="st">"Feuchtgeb."</span>,</span>
 <span id="cb25-52"><a href="#cb25-52" aria-hidden="true" tabindex="-1"></a>             <span class="st">"5"</span> <span class="ot">=</span> <span class="st">"Siedlung"</span>, <span class="st">"6"</span> <span class="ot">=</span> <span class="st">"Übrige"</span>)</span>
 <span id="cb25-53"><a href="#cb25-53" aria-hidden="true" tabindex="-1"></a>hk <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">hk =</span> cc_reihe <span class="sc">%/%</span> <span class="dv">10</span>, <span class="at">i =</span> <span class="dv">0</span><span class="sc">:</span>(n_cc <span class="sc">-</span> <span class="dv">1</span>)) <span class="sc">|&gt;</span></span>
@@ -1457,7 +1457,7 @@ Figure&nbsp;9.2: Geänderte Übergänge und ihre CO₂-Wirkung, AS09 → AS18
 <span id="cb25-56"><a href="#cb25-56" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">name =</span> hk_name[<span class="fu">as.character</span>(hk)])</span>
 <span id="cb25-57"><a href="#cb25-57" aria-hidden="true" tabindex="-1"></a>hk_linien <span class="ot">&lt;-</span> hk<span class="sc">$</span>von[<span class="sc">-</span><span class="dv">1</span>]   <span class="co"># Grenzen zwischen den Hauptkategorien</span></span>
 <span id="cb25-58"><a href="#cb25-58" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb25-59"><a href="#cb25-59" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- vier Schlüsselzellen: Rahmen, Nummer und Text rechts ----</span></span>
+<span id="cb25-59"><a href="#cb25-59" aria-hidden="true" tabindex="-1"></a><span class="co"># vier Schlüsselzellen: Rahmen, Nummer und Text rechts</span></span>
 <span id="cb25-60"><a href="#cb25-60" aria-hidden="true" tabindex="-1"></a>proz   <span class="ot">&lt;-</span> <span class="cf">function</span>(x) <span class="fu">gsub</span>(<span class="st">"-"</span>, <span class="st">"−"</span>, <span class="fu">sprintf</span>(<span class="st">"%+.1f %%"</span>, x))</span>
 <span id="cb25-61"><a href="#cb25-61" aria-hidden="true" tabindex="-1"></a>ha_txt <span class="ot">&lt;-</span> <span class="cf">function</span>(x) <span class="fu">paste0</span>(<span class="fu">format</span>(<span class="fu">abs</span>(x), <span class="at">big.mark =</span> <span class="st">"'"</span>, <span class="at">trim =</span> <span class="cn">TRUE</span>), <span class="st">" ha"</span>)</span>
 <span id="cb25-62"><a href="#cb25-62" aria-hidden="true" tabindex="-1"></a></span>
@@ -1470,7 +1470,7 @@ Figure&nbsp;9.2: Geänderte Übergänge und ihre CO₂-Wirkung, AS09 → AS18
 <span id="cb25-69"><a href="#cb25-69" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb25-70"><a href="#cb25-70" aria-hidden="true" tabindex="-1"></a>x_text <span class="ot">&lt;-</span> n_cc <span class="sc">+</span> <span class="fl">1.6</span>   <span class="co"># linker Rand der Beschriftung rechts</span></span>
 <span id="cb25-71"><a href="#cb25-71" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb25-72"><a href="#cb25-72" aria-hidden="true" tabindex="-1"></a><span class="co"># ---- Achsentitel mittig unter bzw. neben der Matrix (nicht über die ganze Grafikbreite) ----</span></span>
+<span id="cb25-72"><a href="#cb25-72" aria-hidden="true" tabindex="-1"></a><span class="co"># Achsentitel mittig unter bzw. neben der Matrix (nicht über die ganze Grafikbreite)</span></span>
 <span id="cb25-73"><a href="#cb25-73" aria-hidden="true" tabindex="-1"></a><span class="co"># Die normalen Achsentitel stehen in der Mitte des ganzen Panels, das rechts auch die</span></span>
 <span id="cb25-74"><a href="#cb25-74" aria-hidden="true" tabindex="-1"></a><span class="co"># Beschriftung enthält. Darum werden die Titel als eigene Textelemente gesetzt.</span></span>
 <span id="cb25-75"><a href="#cb25-75" aria-hidden="true" tabindex="-1"></a><span class="co"># Abstand zur Matrix = Länge der längsten Klassenbeschriftung (7 pt) + 9 pt Luft.</span></span>
@@ -1580,6 +1580,323 @@ Figure&nbsp;9.3: Fläche und CO₂-Wirkung der Revision pro Übergang, AS09 → 
 </figure>
 </div>
 </div>
+</div>
+</section>
+<section id="stichprobenfehler" class="level2">
+<h2 class="anchored" data-anchor-id="stichprobenfehler">Stichprobenfehler</h2>
+<p>Ein Punkt steht für eine Hektare. Wer Punkte als Fläche oder als Tonnen CO₂ liest, schätzt, und diese Schätzung hat einen Stichprobenfehler. Er wird wie im NIR als halbes 95-%-Intervall berechnet [NIR 2026, S. 352–353]: U = 1.96 / √n, mit n der Anzahl Punkte. Für eine Summe von CO₂-Werten gilt entsprechend U = 1.96 · √(Σ co2²) (gleiche Näherung, jeder Punkt mit seinem Gewicht). Räumliche Autokorrelation ist darin nicht berücksichtigt.</p>
+<p>Beschreibende Anteile am Gebiet (z.B. Anteil geänderter Übergänge) brauchen keinen Fehler: Sie zählen alle Punkte des Gebiets in beiden Fassungen.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Bänder des Alluvialdiagramms (AS09 → AS18): Fläche und CO2-Wirkung mit Stichprobenfehler</span></span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>fehler_baender <span class="ot">&lt;-</span> allu <span class="sc">|&gt;</span></span>
+<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(a_vor, a_nach) <span class="sc">|&gt;</span></span>
+<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">n    =</span> <span class="fu">n</span>(),</span>
+<span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a>            <span class="at">kt   =</span> <span class="fu">sum</span>(wirkung) <span class="sc">/</span> <span class="dv">1000</span>,</span>
+<span id="cb27-6"><a href="#cb27-6" aria-hidden="true" tabindex="-1"></a>            <span class="at">u_kt =</span> <span class="fl">1.96</span> <span class="sc">*</span> <span class="fu">sqrt</span>(<span class="fu">sum</span>(wirkung<span class="sc">^</span><span class="dv">2</span>)) <span class="sc">/</span> <span class="dv">1000</span>,   <span class="co"># t -&gt; kt</span></span>
+<span id="cb27-7"><a href="#cb27-7" aria-hidden="true" tabindex="-1"></a>            <span class="at">.groups =</span> <span class="st">"drop"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb27-8"><a href="#cb27-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">u_flaeche =</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fl">1.96</span> <span class="sc">/</span> <span class="fu">sqrt</span>(n),               <span class="co"># relativ, in % der Fläche des Bands</span></span>
+<span id="cb27-9"><a href="#cb27-9" aria-hidden="true" tabindex="-1"></a>         <span class="at">co2_proz  =</span> <span class="dv">100</span> <span class="sc">*</span> kt <span class="sc">/</span> brutto_09_18,            <span class="co"># in % des bewegten CO2</span></span>
+<span id="cb27-10"><a href="#cb27-10" aria-hidden="true" tabindex="-1"></a>         <span class="at">u_co2     =</span> <span class="dv">100</span> <span class="sc">*</span> u_kt <span class="sc">/</span> brutto_09_18) <span class="sc">|&gt;</span>       <span class="co"># in Prozentpunkten</span></span>
+<span id="cb27-11"><a href="#cb27-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(<span class="fu">abs</span>(co2_proz)))</span>
+<span id="cb27-12"><a href="#cb27-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-13"><a href="#cb27-13" aria-hidden="true" tabindex="-1"></a>fehler_baender <span class="sc">|&gt;</span></span>
+<span id="cb27-14"><a href="#cb27-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(a_vor, a_nach, n, u_flaeche, co2_proz, u_co2) <span class="sc">|&gt;</span></span>
+<span id="cb27-15"><a href="#cb27-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">head</span>(<span class="dv">8</span>) <span class="sc">|&gt;</span></span>
+<span id="cb27-16"><a href="#cb27-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">kable</span>(<span class="at">digits =</span> <span class="dv">1</span>, <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"vor Revision"</span>, <span class="st">"nach Revision"</span>, <span class="st">"Punkte"</span>, <span class="st">"± Fläche [%]"</span>,</span>
+<span id="cb27-17"><a href="#cb27-17" aria-hidden="true" tabindex="-1"></a>                                  <span class="st">"CO₂ [% bewegt]"</span>, <span class="st">"± CO₂ [Prozentpunkte]"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 23%">
+<col style="width: 6%">
+<col style="width: 12%">
+<col style="width: 14%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">vor Revision</th>
+<th style="text-align: left;">nach Revision</th>
+<th style="text-align: right;">Punkte</th>
+<th style="text-align: right;">± Fläche [%]</th>
+<th style="text-align: right;">CO₂ [% bewegt]</th>
+<th style="text-align: right;">± CO₂ [Prozentpunkte]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">kein Wechsel</td>
+<td style="text-align: left;">Wald nach Grünland</td>
+<td style="text-align: right;">196</td>
+<td style="text-align: right;">14.0</td>
+<td style="text-align: right;">3.1</td>
+<td style="text-align: right;">0.4</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">kein Wechsel</td>
+<td style="text-align: left;">Ackerland nach Grünland</td>
+<td style="text-align: right;">1487</td>
+<td style="text-align: right;">5.1</td>
+<td style="text-align: right;">-1.2</td>
+<td style="text-align: right;">0.1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">kein Wechsel</td>
+<td style="text-align: left;">Grünland nach Wald</td>
+<td style="text-align: right;">66</td>
+<td style="text-align: right;">24.1</td>
+<td style="text-align: right;">-1.0</td>
+<td style="text-align: right;">0.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">kein Wechsel</td>
+<td style="text-align: left;">Wald nach Siedlung</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">28.9</td>
+<td style="text-align: right;">0.8</td>
+<td style="text-align: right;">0.2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Grünland nach Wald</td>
+<td style="text-align: left;">kein Wechsel</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">30.6</td>
+<td style="text-align: right;">0.6</td>
+<td style="text-align: right;">0.2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">kein Wechsel</td>
+<td style="text-align: left;">Grünland nach Ackerland</td>
+<td style="text-align: right;">572</td>
+<td style="text-align: right;">8.2</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">0.0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Grünland nach Grünland</td>
+<td style="text-align: left;">Grünland nach Wald</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">37.7</td>
+<td style="text-align: right;">-0.4</td>
+<td style="text-align: right;">0.2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">kein Wechsel</td>
+<td style="text-align: left;">übrige Wechsel</td>
+<td style="text-align: right;">210</td>
+<td style="text-align: right;">13.5</td>
+<td style="text-align: right;">-0.4</td>
+<td style="text-align: right;">0.3</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb28"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Netto-Wirkung aller geänderten Übergänge, getrennt nach Art der Änderung und gesamt</span></span>
+<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a>nach_art <span class="ot">&lt;-</span> allu <span class="sc">|&gt;</span></span>
+<span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">art =</span> <span class="fu">case_when</span>(a_vor  <span class="sc">==</span> <span class="st">"kein Wechsel"</span> <span class="sc">~</span> <span class="st">"hinzugefügt"</span>,</span>
+<span id="cb28-4"><a href="#cb28-4" aria-hidden="true" tabindex="-1"></a>                         a_nach <span class="sc">==</span> <span class="st">"kein Wechsel"</span> <span class="sc">~</span> <span class="st">"entfernt"</span>,</span>
+<span id="cb28-5"><a href="#cb28-5" aria-hidden="true" tabindex="-1"></a>                         <span class="cn">TRUE</span>                     <span class="sc">~</span> <span class="st">"anders"</span>))</span>
+<span id="cb28-6"><a href="#cb28-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb28-7"><a href="#cb28-7" aria-hidden="true" tabindex="-1"></a><span class="fu">bind_rows</span>(nach_art, <span class="fu">mutate</span>(nach_art, <span class="at">art =</span> <span class="st">"gesamt"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb28-8"><a href="#cb28-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(art) <span class="sc">|&gt;</span></span>
+<span id="cb28-9"><a href="#cb28-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">n        =</span> <span class="fu">n</span>(),</span>
+<span id="cb28-10"><a href="#cb28-10" aria-hidden="true" tabindex="-1"></a>            <span class="at">co2_proz =</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fu">sum</span>(wirkung) <span class="sc">/</span> <span class="dv">1000</span> <span class="sc">/</span> brutto_09_18,</span>
+<span id="cb28-11"><a href="#cb28-11" aria-hidden="true" tabindex="-1"></a>            <span class="at">u_co2    =</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fl">1.96</span> <span class="sc">*</span> <span class="fu">sqrt</span>(<span class="fu">sum</span>(wirkung<span class="sc">^</span><span class="dv">2</span>)) <span class="sc">/</span> <span class="dv">1000</span> <span class="sc">/</span> brutto_09_18,</span>
+<span id="cb28-12"><a href="#cb28-12" aria-hidden="true" tabindex="-1"></a>            <span class="at">.groups  =</span> <span class="st">"drop"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb28-13"><a href="#cb28-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">kable</span>(<span class="at">digits =</span> <span class="dv">2</span>, <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"Art"</span>, <span class="st">"Punkte"</span>, <span class="st">"CO₂ [% bewegt]"</span>, <span class="st">"± CO₂ [Prozentpunkte]"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Art</th>
+<th style="text-align: right;">Punkte</th>
+<th style="text-align: right;">CO₂ [% bewegt]</th>
+<th style="text-align: right;">± CO₂ [Prozentpunkte]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">anders</td>
+<td style="text-align: right;">698</td>
+<td style="text-align: right;">-0.03</td>
+<td style="text-align: right;">0.34</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">entfernt</td>
+<td style="text-align: right;">1190</td>
+<td style="text-align: right;">-0.05</td>
+<td style="text-align: right;">0.34</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">gesamt</td>
+<td style="text-align: right;">5647</td>
+<td style="text-align: right;">1.66</td>
+<td style="text-align: right;">0.83</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">hinzugefügt</td>
+<td style="text-align: right;">3759</td>
+<td style="text-align: right;">1.74</td>
+<td style="text-align: right;">0.68</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Zellen der geteilten Matrix (AS09 → AS18): Die Änderung einer Zelle entsteht aus Punkten,</span></span>
+<span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a><span class="co"># deren Übergang die Revision ändert und die dadurch in die Zelle hinein- oder aus ihr herauswechseln.</span></span>
+<span id="cb29-3"><a href="#cb29-3" aria-hidden="true" tabindex="-1"></a>rein <span class="ot">&lt;-</span> wechsel <span class="sc">|&gt;</span></span>
+<span id="cb29-4"><a href="#cb29-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(periode <span class="sc">==</span> periode_matrix, fassung <span class="sc">==</span> <span class="st">"revidiert"</span>, geaendert) <span class="sc">|&gt;</span></span>
+<span id="cb29-5"><a href="#cb29-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(von, nach) <span class="sc">|&gt;</span></span>
+<span id="cb29-6"><a href="#cb29-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">n_rein =</span> <span class="fu">n</span>(), <span class="at">q_rein =</span> <span class="fu">sum</span>(co2<span class="sc">^</span><span class="dv">2</span>), <span class="at">.groups =</span> <span class="st">"drop"</span>)</span>
+<span id="cb29-7"><a href="#cb29-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-8"><a href="#cb29-8" aria-hidden="true" tabindex="-1"></a>raus <span class="ot">&lt;-</span> wechsel <span class="sc">|&gt;</span></span>
+<span id="cb29-9"><a href="#cb29-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(periode <span class="sc">==</span> periode_matrix, fassung <span class="sc">==</span> <span class="st">"original"</span>, geaendert) <span class="sc">|&gt;</span></span>
+<span id="cb29-10"><a href="#cb29-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(von, nach) <span class="sc">|&gt;</span></span>
+<span id="cb29-11"><a href="#cb29-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">n_raus =</span> <span class="fu">n</span>(), <span class="at">q_raus =</span> <span class="fu">sum</span>(co2<span class="sc">^</span><span class="dv">2</span>), <span class="at">.groups =</span> <span class="st">"drop"</span>)</span>
+<span id="cb29-12"><a href="#cb29-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-13"><a href="#cb29-13" aria-hidden="true" tabindex="-1"></a>fehler_zellen <span class="ot">&lt;-</span> geteilt <span class="sc">|&gt;</span></span>
+<span id="cb29-14"><a href="#cb29-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(von, nach, ha, flaeche_proz, co2_proz) <span class="sc">|&gt;</span></span>
+<span id="cb29-15"><a href="#cb29-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(rein, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">"von"</span>, <span class="st">"nach"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb29-16"><a href="#cb29-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(raus, <span class="at">by =</span> <span class="fu">c</span>(<span class="st">"von"</span>, <span class="st">"nach"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb29-17"><a href="#cb29-17" aria-hidden="true" tabindex="-1"></a>  <span class="fu">replace_na</span>(<span class="fu">list</span>(<span class="at">n_rein =</span> <span class="dv">0</span>, <span class="at">n_raus =</span> <span class="dv">0</span>, <span class="at">q_rein =</span> <span class="dv">0</span>, <span class="at">q_raus =</span> <span class="dv">0</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb29-18"><a href="#cb29-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">u_ha       =</span> <span class="fl">1.96</span> <span class="sc">*</span> <span class="fu">sqrt</span>(n_rein <span class="sc">+</span> n_raus),</span>
+<span id="cb29-19"><a href="#cb29-19" aria-hidden="true" tabindex="-1"></a>         <span class="at">u_co2      =</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fl">1.96</span> <span class="sc">*</span> <span class="fu">sqrt</span>(q_rein <span class="sc">+</span> q_raus) <span class="sc">/</span> <span class="dv">1000</span> <span class="sc">/</span> brutto_vor,   <span class="co"># Prozentpunkte</span></span>
+<span id="cb29-20"><a href="#cb29-20" aria-hidden="true" tabindex="-1"></a>         <span class="at">flaeche_ok =</span> <span class="fu">abs</span>(ha) <span class="sc">&gt;</span> u_ha,</span>
+<span id="cb29-21"><a href="#cb29-21" aria-hidden="true" tabindex="-1"></a>         <span class="at">co2_ok     =</span> <span class="fu">abs</span>(co2_proz) <span class="sc">&gt;</span> u_co2)</span>
+<span id="cb29-22"><a href="#cb29-22" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-23"><a href="#cb29-23" aria-hidden="true" tabindex="-1"></a><span class="co"># Kontrolle: Die Änderung jeder Zelle ist genau Zuwachs minus Abgang</span></span>
+<span id="cb29-24"><a href="#cb29-24" aria-hidden="true" tabindex="-1"></a><span class="fu">stopifnot</span>(<span class="fu">all</span>(fehler_zellen<span class="sc">$</span>ha <span class="sc">==</span> fehler_zellen<span class="sc">$</span>n_rein <span class="sc">-</span> fehler_zellen<span class="sc">$</span>n_raus))</span>
+<span id="cb29-25"><a href="#cb29-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb29-26"><a href="#cb29-26" aria-hidden="true" tabindex="-1"></a><span class="co"># Wie viele der gezeigten Zellen sind grösser als ihr Stichprobenfehler?</span></span>
+<span id="cb29-27"><a href="#cb29-27" aria-hidden="true" tabindex="-1"></a>fehler_zellen <span class="sc">|&gt;</span></span>
+<span id="cb29-28"><a href="#cb29-28" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">zellen =</span> <span class="fu">n</span>(), <span class="at">flaeche_gesichert =</span> <span class="fu">sum</span>(flaeche_ok), <span class="at">co2_gesichert =</span> <span class="fu">sum</span>(co2_ok)) <span class="sc">|&gt;</span></span>
+<span id="cb29-29"><a href="#cb29-29" aria-hidden="true" tabindex="-1"></a>  <span class="fu">kable</span>(<span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"Gezeigte Zellen"</span>, <span class="st">"Fläche &gt; Fehler"</span>, <span class="st">"CO₂ &gt; Fehler"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: right;">Gezeigte Zellen</th>
+<th style="text-align: right;">Fläche &gt; Fehler</th>
+<th style="text-align: right;">CO₂ &gt; Fehler</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: right;">28</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb30"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Die Zellen mit der grössten CO2-Wirkung</span></span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a>fehler_zellen <span class="sc">|&gt;</span></span>
+<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(<span class="fu">abs</span>(co2_proz))) <span class="sc">|&gt;</span></span>
+<span id="cb30-4"><a href="#cb30-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">head</span>(<span class="dv">8</span>) <span class="sc">|&gt;</span></span>
+<span id="cb30-5"><a href="#cb30-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">transmute</span>(<span class="at">von =</span> cc_name[<span class="fu">as.character</span>(von)], <span class="at">nach =</span> cc_name[<span class="fu">as.character</span>(nach)],</span>
+<span id="cb30-6"><a href="#cb30-6" aria-hidden="true" tabindex="-1"></a>            ha, u_ha, co2_proz, u_co2) <span class="sc">|&gt;</span></span>
+<span id="cb30-7"><a href="#cb30-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">kable</span>(<span class="at">digits =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">2</span>, <span class="dv">2</span>),</span>
+<span id="cb30-8"><a href="#cb30-8" aria-hidden="true" tabindex="-1"></a>        <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"von"</span>, <span class="st">"nach"</span>, <span class="st">"Fläche [ha]"</span>, <span class="st">"± [ha]"</span>, <span class="st">"CO₂ [% bewegt]"</span>, <span class="st">"± [Prozentpunkte]"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 15%">
+<col style="width: 8%">
+<col style="width: 18%">
+<col style="width: 22%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">von</th>
+<th style="text-align: left;">nach</th>
+<th style="text-align: right;">Fläche [ha]</th>
+<th style="text-align: right;">± [ha]</th>
+<th style="text-align: right;">CO₂ [% bewegt]</th>
+<th style="text-align: right;">± [Prozentpunkte]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Prod. Wald</td>
+<td style="text-align: left;">Dauergrünland</td>
+<td style="text-align: right;">103</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">1.64</td>
+<td style="text-align: right;">0.41</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Prod. Wald</td>
+<td style="text-align: left;">Feldgehölze</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">0.86</td>
+<td style="text-align: right;">0.30</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ackerland</td>
+<td style="text-align: left;">Dauergrünland</td>
+<td style="text-align: right;">1017</td>
+<td style="text-align: right;">86</td>
+<td style="text-align: right;">-0.85</td>
+<td style="text-align: right;">0.07</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Kraut Siedl.</td>
+<td style="text-align: left;">Gebäude</td>
+<td style="text-align: right;">86</td>
+<td style="text-align: right;">31</td>
+<td style="text-align: right;">0.56</td>
+<td style="text-align: right;">0.20</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Prod. Wald</td>
+<td style="text-align: left;">Gebäude</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">0.49</td>
+<td style="text-align: right;">0.25</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Gebäude</td>
+<td style="text-align: left;">Kraut Siedl.</td>
+<td style="text-align: right;">61</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">-0.40</td>
+<td style="text-align: right;">0.18</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Dauergrünland</td>
+<td style="text-align: left;">Ackerland</td>
+<td style="text-align: right;">396</td>
+<td style="text-align: right;">53</td>
+<td style="text-align: right;">0.32</td>
+<td style="text-align: right;">0.04</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Feuchtgebiet</td>
+<td style="text-align: left;">Prod. Wald</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">-0.28</td>
+<td style="text-align: right;">0.14</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb31"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Tabellen für den Bericht</span></span>
+<span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a><span class="fu">write.csv</span>(fehler_baender, <span class="fu">here</span>(<span class="st">"output"</span>, <span class="st">"tables"</span>, <span class="st">"stichprobenfehler_baender.csv"</span>),</span>
+<span id="cb31-3"><a href="#cb31-3" aria-hidden="true" tabindex="-1"></a>          <span class="at">row.names =</span> <span class="cn">FALSE</span>, <span class="at">fileEncoding =</span> <span class="st">"UTF-8"</span>)</span>
+<span id="cb31-4"><a href="#cb31-4" aria-hidden="true" tabindex="-1"></a><span class="fu">write.csv</span>(fehler_zellen, <span class="fu">here</span>(<span class="st">"output"</span>, <span class="st">"tables"</span>, <span class="st">"stichprobenfehler_zellen.csv"</span>),</span>
+<span id="cb31-5"><a href="#cb31-5" aria-hidden="true" tabindex="-1"></a>          <span class="at">row.names =</span> <span class="cn">FALSE</span>, <span class="at">fileEncoding =</span> <span class="st">"UTF-8"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 
 
