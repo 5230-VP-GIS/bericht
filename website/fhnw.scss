@@ -1,0 +1,128 @@
+/*
+  Gestaltung der Website angelehnt an www.fhnw.ch:
+  Schrift Inter, fast schwarzer Text, FHNW-Gelb als Akzent, eckige Formen.
+  Eingebunden in _quarto-website.yml unter format: html: theme.
+*/
+
+/*-- scss:defaults --*/
+
+$fhnw-schwarz: #141414;
+$fhnw-gelb: #fde70e;
+$fhnw-grau: #535353;
+$fhnw-hellgrau: #f2f2f2;
+$fhnw-linie: #bcbcbc;
+
+$web-font-path: "https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap";
+$font-family-sans-serif: "Inter", "Helvetica Neue", Arial, Helvetica, sans-serif;
+$headings-font-weight: 700;
+
+$body-color: $fhnw-schwarz;
+$primary: $fhnw-schwarz;
+$secondary: $fhnw-grau;
+$link-color: $fhnw-schwarz;
+$link-hover-color: $fhnw-grau;
+$link-decoration: underline;
+
+$border-radius: 0;
+$border-radius-sm: 0;
+$border-radius-lg: 0;
+$btn-border-radius: 0;
+$card-border-radius: 0;
+
+$code-color: $fhnw-schwarz;
+$code-bg: $fhnw-hellgrau;
+
+$sidebar-bg: #fff;
+$sidebar-fg: $fhnw-schwarz;
+$sidebar-active-fg: $fhnw-schwarz;
+$toc-active-border: $fhnw-gelb;
+$footer-bg: $fhnw-schwarz;
+$footer-fg: #fff;
+
+/*-- scss:rules --*/
+
+// Gelber Balken oben, wie die Akzentfarbe der FHNW
+body {
+  border-top: 6px solid $fhnw-gelb;
+  letter-spacing: -0.005em;
+}
+
+h1, h2, h3, h4, .title {
+  letter-spacing: -0.02em;
+}
+
+// Seitenleiste: aktive Seite schwarz und fett mit gelber Markierung
+.sidebar-navigation .sidebar-item .sidebar-link {
+  text-decoration: none;
+}
+.sidebar-navigation .sidebar-link.active {
+  font-weight: 700;
+  box-shadow: inset 4px 0 0 $fhnw-gelb;
+  padding-left: 0.5rem;
+}
+.sidebar-title {
+  font-weight: 700;
+  font-size: 1.1rem;
+  line-height: 1.3;
+  hyphens: auto;
+}
+
+// Abkürzungen: nur gepunktet unterstrichen, damit der Text ruhig bleibt
+main a[href*="#acronyms_"] {
+  text-decoration: underline dotted $fhnw-linie;
+  text-underline-offset: 3px;
+}
+.sidebar-item-section > .sidebar-item-container .sidebar-item-text {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+}
+
+// Inhaltsverzeichnis rechts
+#TOC a, .toc-actions a {
+  text-decoration: none;
+}
+#TOC .nav-link.active {
+  color: $fhnw-schwarz;
+  font-weight: 600;
+}
+
+// Links im Text: unterstrichen, beim Überfahren gelb hinterlegt
+main a:not(.btn):not(.nav-link):not(.quarto-xref):hover {
+  background-color: $fhnw-gelb;
+  color: $fhnw-schwarz;
+}
+
+// Schaltflächen: schwarz und eckig, beim Überfahren gelb
+.btn {
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;
+}
+.btn-primary:hover, .btn-primary:focus,
+.btn-outline-primary:hover, .btn-outline-primary:focus {
+  background-color: $fhnw-gelb;
+  border-color: $fhnw-gelb;
+  color: $fhnw-schwarz;
+}
+
+// Karten der Teilprojekte: hellgrau, gelbe Linie oben
+.card {
+  background-color: $fhnw-hellgrau;
+  border: none;
+  border-top: 4px solid $fhnw-gelb;
+}
+
+// Tabellen: schwarze Linie unter dem Kopf
+table thead {
+  border-bottom: 2px solid $fhnw-schwarz;
+}
+
+// Fusszeile
+.nav-footer {
+  border-top: none;
+  a {
+    color: #fff;
+  }
+}

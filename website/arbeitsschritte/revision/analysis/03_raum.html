@@ -1,0 +1,1661 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="de" xml:lang="de"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>03_raum – Auswirkungen der Revision 4 der Arealstatistik</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../analysis/04b_kohlenstoff_lookup.html" rel="next">
+<link href="../analysis/02_matrizen.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-c574c73dd0d0ff61020859ffc61752ee.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Keine Treffer",
+    "search-matching-documents-text": "Treffer",
+    "search-copy-link-title": "Link in die Suche kopieren",
+    "search-hide-matches-text": "Zusätzliche Treffer verbergen",
+    "search-more-match-text": "weitere Treffer in diesem Dokument",
+    "search-more-matches-text": "weitere Treffer in diesem Dokument",
+    "search-clear-button-title": "Zurücksetzen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Abbrechen",
+    "search-submit-button-title": "Abschicken",
+    "search-label": "Suchen"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../analysis/03_raum.html"><span class="chapter-title">03_raum</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Suchen" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">Auswirkungen der Revision 4 der Arealstatistik</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Suchen"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Einleitung</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../analysis/00_datenexploration.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">00_datenexploration</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../analysis/00b_lookup_cc.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">00b_lookup_cc</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../analysis/01a_lage.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">01a_lage</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../analysis/01b_cc.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">01b_cc</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../analysis/02_matrizen.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">02_matrizen</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../analysis/03_raum.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">03_raum</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../analysis/04b_kohlenstoff_lookup.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">04b_kohlenstoff_lookup</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../analysis/04_kohlenstoff.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">04_kohlenstoff</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../analysis/05_plausibilisierung.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">05_plausibilisierung</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content">
+<div style="background:#193871;color:#fff;padding:.4rem 1rem;font-size:.9rem;">
+  Arbeitsschritte zum Projektbericht 5230 ·
+  <a href="https://5230-vp-gis.github.io/bericht/" style="color:#fff;font-weight:bold;">← Zurück zum Bericht</a>
+</div>
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">03_raum</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="räumliche-muster-der-revision" class="level1">
+<h1>Räumliche Muster der Revision</h1>
+<p>Wo hat die Revision die Arealstatistik verändert, und hängt das von der Lage ab? Untersucht werden zwei Ebenen:</p>
+<ul>
+<li><strong>CC korrigiert:</strong> Die Bodenbedeckung (CC) eines Punkts ist nach der Revision anders als vorher. Das zeigt, wo die Revision direkt eingegriffen hat.</li>
+<li><strong>Übergang geändert:</strong> Ein Übergang beschreibt, wie sich ein Punkt während einer Periode entwickelt, zum Beispiel von Acker am Anfang zu Wiese am Ende. Er gilt als geändert, wenn er nach der Revision anders ist als vorher. Berücksichtigt werden nur Punkte, die vor oder nach der Revision einen Wechsel haben. Diese Ebene zeigt, wie sich die Flächenänderungen fürs Inventar verschieben.</li>
+</ul>
+<p>Eine Korrektur ändert nicht immer auch den Übergang: Wird eine CC in allen Jahren gleich korrigiert, bleibt der Übergang gleich.</p>
+<p>Zuerst zeigt eine Übersicht, wie stark die Revision in jeder Periode wirkt. Danach werden die Punkte nach Hangneigung und Bauzone verglichen (<a href="#fig-gruppen" class="quarto-xref">Abbildung&nbsp;<span>7.2</span></a>) sowie nach Kanton und Flugjahr (Tabellen). Eine Karte (<a href="#fig-karte-hex" class="quarto-xref">Abbildung&nbsp;<span>7.3</span></a>) zeigt, wo im Gebiet viel korrigiert wurde. Zum Schluss zeigt ein Mosaikplot, welche Korrekturen je nach Hangneigung typisch sind (<a href="#fig-korrektur-neigung" class="quarto-xref">Abbildung&nbsp;<span>7.4</span></a>).</p>
+<p><strong>Wichtigste Ergebnisse</strong></p>
+<p><em>CC korrigiert</em></p>
+<ul>
+<li>Die Revision korrigiert vor allem die <strong>jüngste Erhebung</strong>: 2018 wurde die CC bei 3.3 % der Punkte geändert, 1985 nur bei 1.2 %.</li>
+<li><strong>Lage:</strong> Im Flachland und in der Bauzone wird häufig korrigiert (4.1 % bzw. 6 % der Punkte), an steilen Hängen selten (1.2 %).</li>
+<li><strong>Art der Korrektur:</strong> Im Flachland geht es vor allem um Acker ↔︎ Grünland und um Details innerhalb der Siedlung, an steilen Hängen um den Waldrand (Wald ↔︎ Grünland) und die Art des Grünlands.</li>
+<li><strong>Kantone:</strong> BS, BL und LU liegen eher hoch, AG und JU eher tief.</li>
+</ul>
+<p><em>Übergang geändert</em></p>
+<ul>
+<li>Die Revision wirkt vor allem in der <strong>letzten Periode</strong>: in AS09 → AS18 ist jeder sechste Übergang mit Wechsel anders (16 %), in AS85 → AS97 nur jeder zwanzigste (5 %).</li>
+<li>Die Revision <strong>fügt vor allem Wechsel hinzu</strong>: Rund zwei Drittel der geänderten Übergänge sind neue Wechsel, nur ein Fünftel entfernte. Das erhöht die Flächenänderungen im Inventar.</li>
+<li><strong>Lage:</strong> Die Hangneigung spielt kaum eine Rolle. In der Bauzone ändern sich trotz vieler Korrekturen weniger Übergänge (7.9 % gegenüber 12.2 %), weil meist innerhalb der Siedlung korrigiert wird.</li>
+<li><strong>Kantone:</strong> Nur der Aargau fällt heraus (8 % gegenüber 12–13 % in allen anderen Kantonen). Das lässt sich nicht mit dem Flugjahr erklären.</li>
+</ul>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(sf)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyr)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(knitr)</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(patchwork)  </span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(here)</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<section id="daten-einlesen" class="level2">
+<h2 class="anchored" data-anchor-id="daten-einlesen">Daten einlesen</h2>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># CC vor (_o) und nach (_r) Revision mit Lage und Flugjahren (aus 01b_cc)</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>punkte_cc_lage <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"processed"</span>, <span class="st">"punkte_cc_lage.csv"</span>))</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Übergänge pro Punkt und Periode, vor (_o) und nach (_r) Revision (aus 01b_cc)</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>uebergaenge <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"processed"</span>, <span class="st">"uebergaenge.csv"</span>))</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Kantone des Untersuchungsgebiets mit Name und Kürzel (aus 00_datenexploration)</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>kantone <span class="ot">&lt;-</span> <span class="fu">st_read</span>(<span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"untersuchungsgebiet.gpkg"</span>), <span class="at">layer =</span> <span class="st">"kantone"</span>, <span class="at">quiet =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="hauptkategorie" class="level2">
+<h2 class="anchored" data-anchor-id="hauptkategorie">Hauptkategorie</h2>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>uebergaenge <span class="ot">&lt;-</span> uebergaenge <span class="sc">|&gt;</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Hauptkategorie nach IPCC = erste Ziffer der CC (Ende der Periode, revidiert)</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>    <span class="co"># %/% 10 = ganzzahlig durch 10 teilen, z. B. 31 %/% 10 = 3 (Grünland)</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">hauptkategorie =</span> <span class="fu">case_when</span>(</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>      nach_r <span class="sc">%/%</span> <span class="dv">10</span> <span class="sc">==</span> <span class="dv">1</span> <span class="sc">~</span> <span class="st">"Wald"</span>,</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>      nach_r <span class="sc">%/%</span> <span class="dv">10</span> <span class="sc">==</span> <span class="dv">2</span> <span class="sc">~</span> <span class="st">"Ackerland"</span>,</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>      nach_r <span class="sc">%/%</span> <span class="dv">10</span> <span class="sc">==</span> <span class="dv">3</span> <span class="sc">~</span> <span class="st">"Grünland"</span>,</span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>      nach_r <span class="sc">%/%</span> <span class="dv">10</span> <span class="sc">==</span> <span class="dv">4</span> <span class="sc">~</span> <span class="st">"Feuchtgebiete"</span>,</span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>      nach_r <span class="sc">%/%</span> <span class="dv">10</span> <span class="sc">==</span> <span class="dv">5</span> <span class="sc">~</span> <span class="st">"Siedlung"</span>,</span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>      nach_r <span class="sc">%/%</span> <span class="dv">10</span> <span class="sc">==</span> <span class="dv">6</span> <span class="sc">~</span> <span class="st">"übrige Flächen"</span></span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>  )</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="hangneigung-in-klassen" class="level2">
+<h2 class="anchored" data-anchor-id="hangneigung-in-klassen">Hangneigung in Klassen</h2>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Neigung pro Punkt kommt aus 01a_lage, hier nur in Klassen einteilen</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>uebergaenge <span class="ot">&lt;-</span> uebergaenge <span class="sc">|&gt;</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">neigung_klasse =</span> <span class="fu">case_when</span>(</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>    neigung <span class="sc">&lt;</span> <span class="dv">5</span>  <span class="sc">~</span> <span class="st">"0–5°"</span>,</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>    neigung <span class="sc">&lt;</span> <span class="dv">10</span> <span class="sc">~</span> <span class="st">"5–10°"</span>,</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>    neigung <span class="sc">&lt;</span> <span class="dv">20</span> <span class="sc">~</span> <span class="st">"10–20°"</span>,</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>    neigung <span class="sc">&lt;</span> <span class="dv">30</span> <span class="sc">~</span> <span class="st">"20–30°"</span>,</span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>    <span class="cn">TRUE</span>         <span class="sc">~</span> <span class="st">"≥ 30°"</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>  ))</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="bauzone-pro-punkt" class="level2">
+<h2 class="anchored" data-anchor-id="bauzone-pro-punkt">Bauzone pro Punkt</h2>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Bauzonen Schweiz (ARE)</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>bauzonen <span class="ot">&lt;-</span> <span class="fu">st_read</span>(<span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"rohdaten"</span>, <span class="st">"bauzonen.gpkg"</span>), <span class="at">quiet =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(KT_KZ <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">"AG"</span>, <span class="st">"BL"</span>, <span class="st">"BS"</span>, <span class="st">"JU"</span>, <span class="st">"LU"</span>, <span class="st">"SO"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="at">bauzone_typ =</span> CH_BEZ_D)                 <span class="co"># Zonentyp, z. B. Wohnzone</span></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Punkte als sf, dann Zone pro Punkt holen</span></span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>zonen_tabelle <span class="ot">&lt;-</span> punkte_cc_lage <span class="sc">|&gt;</span></span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(RELI, E, N) <span class="sc">|&gt;</span></span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_as_sf</span>(<span class="at">coords =</span> <span class="fu">c</span>(<span class="st">"E"</span>, <span class="st">"N"</span>), <span class="at">crs =</span> <span class="dv">2056</span>) <span class="sc">|&gt;</span></span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_join</span>(bauzonen) <span class="sc">|&gt;</span></span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_drop_geometry</span>() <span class="sc">|&gt;</span></span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">distinct</span>(RELI, <span class="at">.keep_all =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span>             <span class="co"># Punkte auf Grenzen nur einmal</span></span>
+<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">bauzone =</span> <span class="fu">if_else</span>(<span class="fu">is.na</span>(bauzone_typ), <span class="st">"ausserhalb Bauzone"</span>, <span class="st">"in Bauzone"</span>))</span>
+<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a>uebergaenge <span class="ot">&lt;-</span> uebergaenge <span class="sc">|&gt;</span></span>
+<span id="cb5-16"><a href="#cb5-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(zonen_tabelle, <span class="at">by =</span> <span class="st">"RELI"</span>)</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="übersicht-pro-periode" class="level2">
+<h2 class="anchored" data-anchor-id="übersicht-pro-periode">Übersicht pro Periode</h2>
+<p>Die Revision ändert nur bei wenigen Punkten einen Übergang. Die meisten Punkte wechseln aber nie (z. B. Wald bleibt Wald), und bei ihnen kann sich auch kein Übergang ändern. Darum wird der Anteil geänderter Übergänge auf die Punkte mit Wechsel bezogen: Er zeigt, welcher Teil der Übergänge, die ins Inventar einfliessen, durch die Revision anders ist.</p>
+<div class="cell" data-tbl-cap="Wirkung der Revision auf Zustände und Übergänge pro Periode. Wechsel: Punkte, deren CC sich vom Anfang zum Ende der Periode ändert. CC geändert: Anteil aller Punkte, deren CC im Anfangs- bzw. Endjahr durch die Revision geändert wurde. Übergang geändert: Anteil der Punkte mit Wechsel (vor oder nach der Revision), deren Übergang durch die Revision anders ist.">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>uebergaenge <span class="sc">|&gt;</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(periode) <span class="sc">|&gt;</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">punkte             =</span> <span class="fu">n</span>(),</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>    <span class="at">wechsel_vor        =</span> <span class="fu">sum</span>(wechsel_o),</span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">wechsel_nach       =</span> <span class="fu">sum</span>(wechsel_r),</span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>    <span class="at">punkte_mit_wechsel =</span> <span class="fu">sum</span>(wechsel_o <span class="sc">|</span> wechsel_r),</span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">cc_anfang =</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fu">sum</span>(von_o <span class="sc">!=</span> von_r) <span class="sc">/</span> punkte,</span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>    <span class="at">cc_ende   =</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fu">sum</span>(nach_o <span class="sc">!=</span> nach_r) <span class="sc">/</span> punkte,</span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>    <span class="at">uebergang =</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fu">sum</span>(geaendert) <span class="sc">/</span> punkte_mit_wechsel</span>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="sc">-</span>punkte_mit_wechsel) <span class="sc">|&gt;</span></span>
+<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">kable</span>(<span class="at">digits =</span> <span class="dv">1</span>,</span>
+<span id="cb6-14"><a href="#cb6-14" aria-hidden="true" tabindex="-1"></a>        <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"Periode"</span>, <span class="st">"Punkte"</span>, <span class="st">"Wechsel vorher"</span>, <span class="st">"Wechsel nachher"</span>,</span>
+<span id="cb6-15"><a href="#cb6-15" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"CC Anfangsjahr geändert [% Punkte]"</span>,</span>
+<span id="cb6-16"><a href="#cb6-16" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"CC Endjahr geändert [% Punkte]"</span>,</span>
+<span id="cb6-17"><a href="#cb6-17" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"Übergang geändert [% Wechsel]"</span>))</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Wirkung der Revision auf Zustände und Übergänge pro Periode. Wechsel: Punkte, deren CC sich vom Anfang zum Ende der Periode ändert. CC geändert: Anteil aller Punkte, deren CC im Anfangs- bzw. Endjahr durch die Revision geändert wurde. Übergang geändert: Anteil der Punkte mit Wechsel (vor oder nach der Revision), deren Übergang durch die Revision anders ist.</caption>
+<colgroup>
+<col style="width: 8%">
+<col style="width: 4%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 23%">
+<col style="width: 21%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Periode</th>
+<th style="text-align: right;">Punkte</th>
+<th style="text-align: right;">Wechsel vorher</th>
+<th style="text-align: right;">Wechsel nachher</th>
+<th style="text-align: right;">CC Anfangsjahr geändert [% Punkte]</th>
+<th style="text-align: right;">CC Endjahr geändert [% Punkte]</th>
+<th style="text-align: right;">Übergang geändert [% Wechsel]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">AS09 → AS18</td>
+<td style="text-align: right;">510051</td>
+<td style="text-align: right;">31637</td>
+<td style="text-align: right;">34206</td>
+<td style="text-align: right;">2.2</td>
+<td style="text-align: right;">3.3</td>
+<td style="text-align: right;">16.0</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">AS85 → AS97</td>
+<td style="text-align: right;">510051</td>
+<td style="text-align: right;">29313</td>
+<td style="text-align: right;">29845</td>
+<td style="text-align: right;">1.2</td>
+<td style="text-align: right;">1.5</td>
+<td style="text-align: right;">5.0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">AS97 → AS09</td>
+<td style="text-align: right;">510051</td>
+<td style="text-align: right;">29580</td>
+<td style="text-align: right;">31409</td>
+<td style="text-align: right;">1.5</td>
+<td style="text-align: right;">2.2</td>
+<td style="text-align: right;">11.1</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Art der Änderung bei den geänderten Übergängen (alle Perioden), Anteile in %</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>art_aenderung <span class="ot">&lt;-</span> uebergaenge <span class="sc">|&gt;</span></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(geaendert) <span class="sc">|&gt;</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">neu      =</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fu">sum</span>(<span class="sc">!</span>wechsel_o <span class="sc">&amp;</span> wechsel_r) <span class="sc">/</span> <span class="fu">n</span>(),   <span class="co"># nur nach Revision Wechsel</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>            <span class="at">entfernt =</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fu">sum</span>(wechsel_o <span class="sc">&amp;</span> <span class="sc">!</span>wechsel_r) <span class="sc">/</span> <span class="fu">n</span>(),   <span class="co"># nur vor Revision Wechsel</span></span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>            <span class="at">anderer  =</span> <span class="dv">100</span> <span class="sc">-</span> neu <span class="sc">-</span> entfernt)                      <span class="co"># beide Wechsel, anderer Übergang</span></span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Ergebnis:</p>
+<ul>
+<li>Die Revision wirkt mit jeder Periode stärker: Der Anteil geänderter Übergänge steigt von 5.0 % über 11.1 % auf 16.0 % (AS09 → AS18), die korrigierten CC im Endjahr von 1.5 % auf 3.3 %.</li>
+<li>Die Revision fügt vor allem Wechsel hinzu: 65 % der geänderten Übergänge sind neue Wechsel, nur 19 % entfernte. Das erhöht die Flächenänderungen im Inventar (Kapitel 4).</li>
+</ul>
+</section>
+<section id="vorbereitung-für-die-auswertung" class="level2">
+<h2 class="anchored" data-anchor-id="vorbereitung-für-die-auswertung">Vorbereitung für die Auswertung</h2>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Nur Übergänge mit Wechsel (vor oder nach Revision)</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>mit_wechsel <span class="ot">&lt;-</span> uebergaenge <span class="sc">|&gt;</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(wechsel_o <span class="sc">|</span> wechsel_r)</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a><span class="co"># Tausender mit Apostroph schreiben, z. B. 29'223</span></span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>tausender <span class="ot">&lt;-</span> <span class="cf">function</span>(zahl) <span class="fu">format</span>(zahl, <span class="at">big.mark =</span> <span class="st">"'"</span>, <span class="at">trim =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="untersuchungsgebiet" class="level2">
+<h2 class="anchored" data-anchor-id="untersuchungsgebiet">Untersuchungsgebiet</h2>
+<p>Wie verteilen sich die Punkte auf Kantone, Höhenzonen, Hangneigung und Bauzone? Die Tabelle hilft, die Ergebnisse einzuordnen: Eine Gruppe mit wenigen Punkten hat auch wenige Wechsel und ist unsicherer.</p>
+<div class="cell" data-tbl-cap="Punkte im Untersuchungsgebiet nach Kanton, Höhenzone, Hangneigung und Bauzone (Anzahl und Anteil in %)">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>punkte_lage <span class="ot">&lt;-</span> uebergaenge <span class="sc">|&gt;</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(periode <span class="sc">==</span> <span class="st">"AS09 → AS18"</span>)</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Reihenfolge für Text-Spalten, die sonst alphabetisch sortiert würden</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>stufen_neigung <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"0–5°"</span>, <span class="st">"5–10°"</span>, <span class="st">"10–20°"</span>, <span class="st">"20–30°"</span>, <span class="st">"≥ 30°"</span>)</span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Pro Merkmal zählen</span></span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>tabelle_gebiet <span class="ot">&lt;-</span> <span class="fu">bind_rows</span>(</span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>  punkte_lage <span class="sc">|&gt;</span> <span class="fu">count</span>(<span class="at">gruppe =</span> kuerzel)    <span class="sc">|&gt;</span> <span class="fu">mutate</span>(<span class="at">merkmal =</span> <span class="st">"Kanton"</span>),</span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>  punkte_lage <span class="sc">|&gt;</span> <span class="fu">count</span>(<span class="at">gruppe =</span> hoehenzone) <span class="sc">|&gt;</span> <span class="fu">mutate</span>(<span class="at">merkmal =</span> <span class="st">"Höhenzone"</span>),</span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>  punkte_lage <span class="sc">|&gt;</span> <span class="fu">count</span>(<span class="at">gruppe =</span> <span class="fu">factor</span>(neigung_klasse, <span class="at">levels =</span> stufen_neigung)) <span class="sc">|&gt;</span></span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">merkmal =</span> <span class="st">"Hangneigung"</span>),</span>
+<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>  punkte_lage <span class="sc">|&gt;</span> <span class="fu">count</span>(<span class="at">gruppe =</span> bauzone)    <span class="sc">|&gt;</span> <span class="fu">mutate</span>(<span class="at">merkmal =</span> <span class="st">"Bauzone"</span>)</span>
+<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span></span>
+<span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">anteil =</span> <span class="fu">round</span>(<span class="dv">100</span> <span class="sc">*</span> n <span class="sc">/</span> <span class="fu">nrow</span>(punkte_lage), <span class="dv">1</span>)) <span class="sc">|&gt;</span>   <span class="co"># Anteil an allen Punkten</span></span>
+<span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(merkmal, gruppe, n, anteil)</span>
+<span id="cb9-17"><a href="#cb9-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-18"><a href="#cb9-18" aria-hidden="true" tabindex="-1"></a><span class="co"># Für den Anhang im Bericht speichern</span></span>
+<span id="cb9-19"><a href="#cb9-19" aria-hidden="true" tabindex="-1"></a><span class="fu">write.csv</span>(tabelle_gebiet, <span class="fu">here</span>(<span class="st">"output"</span>, <span class="st">"tables"</span>, <span class="st">"untersuchungsgebiet.csv"</span>),</span>
+<span id="cb9-20"><a href="#cb9-20" aria-hidden="true" tabindex="-1"></a>          <span class="at">row.names =</span> <span class="cn">FALSE</span>, <span class="at">fileEncoding =</span> <span class="st">"UTF-8"</span>)</span>
+<span id="cb9-21"><a href="#cb9-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-22"><a href="#cb9-22" aria-hidden="true" tabindex="-1"></a>tabelle_gebiet <span class="sc">|&gt;</span></span>
+<span id="cb9-23"><a href="#cb9-23" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">n =</span> <span class="fu">tausender</span>(n)) <span class="sc">|&gt;</span></span>
+<span id="cb9-24"><a href="#cb9-24" aria-hidden="true" tabindex="-1"></a>  <span class="fu">kable</span>(<span class="at">digits =</span> <span class="dv">1</span>, <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"Merkmal"</span>, <span class="st">"Gruppe"</span>, <span class="st">"Punkte"</span>, <span class="st">"Anteil [%]"</span>))</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Punkte im Untersuchungsgebiet nach Kanton, Höhenzone, Hangneigung und Bauzone (Anzahl und Anteil in %)</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Merkmal</th>
+<th style="text-align: left;">Gruppe</th>
+<th style="text-align: left;">Punkte</th>
+<th style="text-align: right;">Anteil [%]</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Kanton</td>
+<td style="text-align: left;">AG</td>
+<td style="text-align: left;">140’385</td>
+<td style="text-align: right;">27.5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Kanton</td>
+<td style="text-align: left;">BL</td>
+<td style="text-align: left;">51’775</td>
+<td style="text-align: right;">10.2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Kanton</td>
+<td style="text-align: left;">BS</td>
+<td style="text-align: left;">3’697</td>
+<td style="text-align: right;">0.7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Kanton</td>
+<td style="text-align: left;">JU</td>
+<td style="text-align: left;">85’825</td>
+<td style="text-align: right;">16.8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Kanton</td>
+<td style="text-align: left;">LU</td>
+<td style="text-align: left;">149’330</td>
+<td style="text-align: right;">29.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Kanton</td>
+<td style="text-align: left;">SO</td>
+<td style="text-align: left;">79’039</td>
+<td style="text-align: right;">15.5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Höhenzone</td>
+<td style="text-align: left;">Z1</td>
+<td style="text-align: left;">304’526</td>
+<td style="text-align: right;">59.7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Höhenzone</td>
+<td style="text-align: left;">Z2</td>
+<td style="text-align: left;">187’480</td>
+<td style="text-align: right;">36.8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Höhenzone</td>
+<td style="text-align: left;">Z3</td>
+<td style="text-align: left;">18’045</td>
+<td style="text-align: right;">3.5</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Hangneigung</td>
+<td style="text-align: left;">0–5°</td>
+<td style="text-align: left;">185’588</td>
+<td style="text-align: right;">36.4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Hangneigung</td>
+<td style="text-align: left;">5–10°</td>
+<td style="text-align: left;">111’439</td>
+<td style="text-align: right;">21.8</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Hangneigung</td>
+<td style="text-align: left;">10–20°</td>
+<td style="text-align: left;">125’361</td>
+<td style="text-align: right;">24.6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Hangneigung</td>
+<td style="text-align: left;">20–30°</td>
+<td style="text-align: left;">58’932</td>
+<td style="text-align: right;">11.6</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Hangneigung</td>
+<td style="text-align: left;">≥ 30°</td>
+<td style="text-align: left;">28’731</td>
+<td style="text-align: right;">5.6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Bauzone</td>
+<td style="text-align: left;">ausserhalb Bauzone</td>
+<td style="text-align: left;">455’687</td>
+<td style="text-align: right;">89.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Bauzone</td>
+<td style="text-align: left;">in Bauzone</td>
+<td style="text-align: left;">54’364</td>
+<td style="text-align: right;">10.7</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Luzern (29 %) und Aargau (28 %) stellen zusammen mehr als die Hälfte der Punkte, Basel-Stadt nur 0.7 %. Gut 60 % der Punkte liegen in Z1 und gut ein Drittel in flachem Gelände (0–5°). Höhenzone Z3 (3.5 %) und Basel-Stadt sind klein, ihre Werte sind deshalb unsicherer.</p>
+<p>Die Karte zeigt, wo die sechs Kantone in der Schweiz liegen (<a href="#fig-gebiet" class="quarto-xref">Abbildung&nbsp;<span>7.1</span></a>).</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Einstellungen für alle Berichtsgrafiken (gelten auch für die folgenden Grafiken)</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="co"># Farben aus dem Bericht (_quarto.yml)</span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>akzent   <span class="ot">&lt;-</span> <span class="st">"#2FA096"</span>   <span class="co"># Türkis, Hervorhebung</span></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>grautext <span class="ot">&lt;-</span> <span class="st">"#5A5A5A"</span>   <span class="co"># Untertitel, Quelle</span></span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>grau     <span class="ot">&lt;-</span> <span class="st">"#BDBDBD"</span>   <span class="co"># alles, was nicht zur Aussage gehört</span></span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Fusszeile: nur die Datenquelle (ohne Name und Datum)</span></span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>fusszeile <span class="ot">&lt;-</span> <span class="cf">function</span>(daten) {</span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">paste0</span>(<span class="st">"Daten: "</span>, daten)</span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb10-11"><a href="#cb10-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-12"><a href="#cb10-12" aria-hidden="true" tabindex="-1"></a><span class="co"># Schriftgrösse für Text in der Grafik: 9 pt (ggplot rechnet in mm)</span></span>
+<span id="cb10-13"><a href="#cb10-13" aria-hidden="true" tabindex="-1"></a>pt <span class="ot">&lt;-</span> <span class="dv">1</span> <span class="sc">/</span> .pt</span>
+<span id="cb10-14"><a href="#cb10-14" aria-hidden="true" tabindex="-1"></a>schrift <span class="ot">&lt;-</span> <span class="dv">9</span> <span class="sc">*</span> pt</span>
+<span id="cb10-15"><a href="#cb10-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-16"><a href="#cb10-16" aria-hidden="true" tabindex="-1"></a><span class="co"># Zahl mit einer Nachkommastelle, z. B. 4.1</span></span>
+<span id="cb10-17"><a href="#cb10-17" aria-hidden="true" tabindex="-1"></a>zahl <span class="ot">&lt;-</span> <span class="cf">function</span>(x, <span class="at">stellen =</span> <span class="dv">1</span>) <span class="fu">format</span>(<span class="fu">round</span>(x, stellen), <span class="at">nsmall =</span> stellen, <span class="at">trim =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb10-18"><a href="#cb10-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-19"><a href="#cb10-19" aria-hidden="true" tabindex="-1"></a><span class="co"># Gemeinsames Layout</span></span>
+<span id="cb10-20"><a href="#cb10-20" aria-hidden="true" tabindex="-1"></a>theme_bericht <span class="ot">&lt;-</span> <span class="cf">function</span>() {</span>
+<span id="cb10-21"><a href="#cb10-21" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_minimal</span>(<span class="at">base_size =</span> <span class="dv">9</span>, <span class="at">base_family =</span> <span class="st">"sans"</span>) <span class="sc">+</span></span>
+<span id="cb10-22"><a href="#cb10-22" aria-hidden="true" tabindex="-1"></a>    <span class="fu">theme</span>(</span>
+<span id="cb10-23"><a href="#cb10-23" aria-hidden="true" tabindex="-1"></a>      <span class="at">plot.title       =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">"bold"</span>, <span class="at">size =</span> <span class="fl">10.5</span>, <span class="at">color =</span> <span class="st">"black"</span>, <span class="at">hjust =</span> <span class="fl">0.5</span>),</span>
+<span id="cb10-24"><a href="#cb10-24" aria-hidden="true" tabindex="-1"></a>      <span class="at">plot.subtitle    =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">9</span>, <span class="at">color =</span> grautext, <span class="at">hjust =</span> <span class="fl">0.5</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="at">b =</span> <span class="dv">8</span>)),</span>
+<span id="cb10-25"><a href="#cb10-25" aria-hidden="true" tabindex="-1"></a>      <span class="at">plot.caption     =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="fl">7.5</span>, <span class="at">color =</span> grautext, <span class="at">hjust =</span> <span class="fl">0.5</span>),</span>
+<span id="cb10-26"><a href="#cb10-26" aria-hidden="true" tabindex="-1"></a>      <span class="at">plot.title.position   =</span> <span class="st">"plot"</span>,   <span class="co"># mittig über der ganzen Grafik</span></span>
+<span id="cb10-27"><a href="#cb10-27" aria-hidden="true" tabindex="-1"></a>      <span class="at">plot.caption.position =</span> <span class="st">"plot"</span>,</span>
+<span id="cb10-28"><a href="#cb10-28" aria-hidden="true" tabindex="-1"></a>      <span class="at">axis.text        =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">9</span>, <span class="at">color =</span> <span class="st">"grey20"</span>),</span>
+<span id="cb10-29"><a href="#cb10-29" aria-hidden="true" tabindex="-1"></a>      <span class="at">axis.title       =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">9</span>, <span class="at">color =</span> <span class="st">"grey20"</span>),</span>
+<span id="cb10-30"><a href="#cb10-30" aria-hidden="true" tabindex="-1"></a>      <span class="at">legend.text      =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">9</span>),</span>
+<span id="cb10-31"><a href="#cb10-31" aria-hidden="true" tabindex="-1"></a>      <span class="at">strip.text       =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">9</span>, <span class="at">face =</span> <span class="st">"bold"</span>, <span class="at">hjust =</span> <span class="dv">0</span>),</span>
+<span id="cb10-32"><a href="#cb10-32" aria-hidden="true" tabindex="-1"></a>      <span class="at">panel.grid.minor =</span> <span class="fu">element_blank</span>()</span>
+<span id="cb10-33"><a href="#cb10-33" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb10-34"><a href="#cb10-34" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb10-35"><a href="#cb10-35" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-36"><a href="#cb10-36" aria-hidden="true" tabindex="-1"></a><span class="co"># als PNG speichern (16 cm breit)</span></span>
+<span id="cb10-37"><a href="#cb10-37" aria-hidden="true" tabindex="-1"></a>speichern <span class="ot">&lt;-</span> <span class="cf">function</span>(abb, datei, hoehe, <span class="at">breite =</span> <span class="dv">16</span>) {</span>
+<span id="cb10-38"><a href="#cb10-38" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ggsave</span>(<span class="fu">here</span>(<span class="st">"output"</span>, <span class="st">"figures"</span>, datei), abb, <span class="at">width =</span> breite, <span class="at">height =</span> hoehe,</span>
+<span id="cb10-39"><a href="#cb10-39" aria-hidden="true" tabindex="-1"></a>         <span class="at">units =</span> <span class="st">"cm"</span>, <span class="at">dpi =</span> <span class="dv">300</span>, <span class="at">bg =</span> <span class="st">"white"</span>)</span>
+<span id="cb10-40"><a href="#cb10-40" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb10-41"><a href="#cb10-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-42"><a href="#cb10-42" aria-hidden="true" tabindex="-1"></a><span class="co"># Massstab und Nordpfeil für Karten in LV95 (Meter)</span></span>
+<span id="cb10-43"><a href="#cb10-43" aria-hidden="true" tabindex="-1"></a><span class="co"># x, y = linke untere Ecke des Massstabs, laenge = ein Abschnitt in km</span></span>
+<span id="cb10-44"><a href="#cb10-44" aria-hidden="true" tabindex="-1"></a><span class="co"># mitte = FALSE: mittlere Zahl weglassen, wenn der Massstab kurz ist</span></span>
+<span id="cb10-45"><a href="#cb10-45" aria-hidden="true" tabindex="-1"></a>massstab_nordpfeil <span class="ot">&lt;-</span> <span class="cf">function</span>(x, y, laenge, <span class="at">mitte =</span> <span class="cn">TRUE</span>) {</span>
+<span id="cb10-46"><a href="#cb10-46" aria-hidden="true" tabindex="-1"></a>  x <span class="ot">&lt;-</span> <span class="fu">unname</span>(x); y <span class="ot">&lt;-</span> <span class="fu">unname</span>(y)        <span class="co"># Namen aus st_bbox entfernen</span></span>
+<span id="cb10-47"><a href="#cb10-47" aria-hidden="true" tabindex="-1"></a>  m <span class="ot">&lt;-</span> laenge <span class="sc">*</span> <span class="dv">1000</span></span>
+<span id="cb10-48"><a href="#cb10-48" aria-hidden="true" tabindex="-1"></a>  balken <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">xmin =</span> x <span class="sc">+</span> <span class="fu">c</span>(<span class="dv">0</span>, m), <span class="at">xmax =</span> x <span class="sc">+</span> <span class="fu">c</span>(m, <span class="dv">2</span> <span class="sc">*</span> m),</span>
+<span id="cb10-49"><a href="#cb10-49" aria-hidden="true" tabindex="-1"></a>                       <span class="at">ymin =</span> y, <span class="at">ymax =</span> y <span class="sc">+</span> m <span class="sc">/</span> <span class="dv">8</span>)</span>
+<span id="cb10-50"><a href="#cb10-50" aria-hidden="true" tabindex="-1"></a>  pfeil  <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(<span class="at">px =</span> x <span class="sc">+</span> <span class="fl">2.6</span> <span class="sc">*</span> m <span class="sc">+</span> <span class="fu">c</span>(<span class="sc">-</span>m <span class="sc">/</span> <span class="dv">6</span>, <span class="dv">0</span>, m <span class="sc">/</span> <span class="dv">6</span>, <span class="dv">0</span>),</span>
+<span id="cb10-51"><a href="#cb10-51" aria-hidden="true" tabindex="-1"></a>                       <span class="at">py =</span> y <span class="sc">+</span> <span class="fu">c</span>(<span class="dv">0</span>, m <span class="sc">/</span> <span class="dv">7</span>, <span class="dv">0</span>, m <span class="sc">*</span> <span class="fl">0.65</span>))</span>
+<span id="cb10-52"><a href="#cb10-52" aria-hidden="true" tabindex="-1"></a>  <span class="fu">list</span>(</span>
+<span id="cb10-53"><a href="#cb10-53" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_rect</span>(<span class="at">data =</span> balken, <span class="fu">aes</span>(<span class="at">xmin =</span> xmin, <span class="at">xmax =</span> xmax, <span class="at">ymin =</span> ymin, <span class="at">ymax =</span> ymax),</span>
+<span id="cb10-54"><a href="#cb10-54" aria-hidden="true" tabindex="-1"></a>              <span class="at">fill =</span> <span class="fu">c</span>(<span class="st">"grey20"</span>, <span class="st">"white"</span>), <span class="at">color =</span> <span class="st">"grey20"</span>, <span class="at">linewidth =</span> <span class="fl">0.3</span>, <span class="at">inherit.aes =</span> <span class="cn">FALSE</span>),</span>
+<span id="cb10-55"><a href="#cb10-55" aria-hidden="true" tabindex="-1"></a>    <span class="fu">annotate</span>(<span class="st">"text"</span>, <span class="at">x =</span> x <span class="sc">+</span> <span class="fu">c</span>(<span class="dv">0</span>, m, <span class="dv">2</span> <span class="sc">*</span> m), <span class="at">y =</span> y <span class="sc">-</span> m <span class="sc">/</span> <span class="dv">6</span>, <span class="at">vjust =</span> <span class="dv">1</span>, <span class="at">size =</span> <span class="dv">8</span> <span class="sc">*</span> pt,</span>
+<span id="cb10-56"><a href="#cb10-56" aria-hidden="true" tabindex="-1"></a>             <span class="at">label =</span> <span class="fu">c</span>(<span class="st">"0"</span>, <span class="fu">if_else</span>(mitte, <span class="fu">as.character</span>(laenge), <span class="st">""</span>), <span class="fu">paste</span>(<span class="dv">2</span> <span class="sc">*</span> laenge, <span class="st">"km"</span>)), <span class="at">color =</span> <span class="st">"grey20"</span>),</span>
+<span id="cb10-57"><a href="#cb10-57" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_polygon</span>(<span class="at">data =</span> pfeil, <span class="fu">aes</span>(<span class="at">x =</span> px, <span class="at">y =</span> py), <span class="at">fill =</span> <span class="st">"grey20"</span>, <span class="at">inherit.aes =</span> <span class="cn">FALSE</span>),</span>
+<span id="cb10-58"><a href="#cb10-58" aria-hidden="true" tabindex="-1"></a>    <span class="fu">annotate</span>(<span class="st">"text"</span>, <span class="at">x =</span> x <span class="sc">+</span> <span class="fl">2.6</span> <span class="sc">*</span> m, <span class="at">y =</span> y <span class="sc">+</span> m <span class="sc">*</span> <span class="fl">0.75</span>, <span class="at">vjust =</span> <span class="dv">0</span>, <span class="at">label =</span> <span class="st">"N"</span>,</span>
+<span id="cb10-59"><a href="#cb10-59" aria-hidden="true" tabindex="-1"></a>             <span class="at">size =</span> schrift, <span class="at">fontface =</span> <span class="st">"bold"</span>, <span class="at">color =</span> <span class="st">"grey20"</span>)</span>
+<span id="cb10-60"><a href="#cb10-60" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb10-61"><a href="#cb10-61" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb10-62"><a href="#cb10-62" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-63"><a href="#cb10-63" aria-hidden="true" tabindex="-1"></a><span class="co"># Grafik</span></span>
+<span id="cb10-64"><a href="#cb10-64" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-65"><a href="#cb10-65" aria-hidden="true" tabindex="-1"></a><span class="co"># Alle Kantone der Schweiz als grauer Hintergrund</span></span>
+<span id="cb10-66"><a href="#cb10-66" aria-hidden="true" tabindex="-1"></a>schweiz <span class="ot">&lt;-</span> <span class="fu">st_read</span>(<span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"rohdaten"</span>, <span class="st">"swissBOUNDARIES3D_1_5_LV95_LN02.gpkg"</span>),</span>
+<span id="cb10-67"><a href="#cb10-67" aria-hidden="true" tabindex="-1"></a>                   <span class="at">layer =</span> <span class="st">"tlm_kantonsgebiet"</span>, <span class="at">quiet =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb10-68"><a href="#cb10-68" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_zm</span>()</span>
+<span id="cb10-69"><a href="#cb10-69" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-70"><a href="#cb10-70" aria-hidden="true" tabindex="-1"></a>kantone_text <span class="ot">&lt;-</span> kantone <span class="sc">|&gt;</span></span>
+<span id="cb10-71"><a href="#cb10-71" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(kuerzel) <span class="sc">|&gt;</span></span>
+<span id="cb10-72"><a href="#cb10-72" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>() <span class="sc">|&gt;</span>                          <span class="co"># Teilflächen eines Kantons zusammenfassen</span></span>
+<span id="cb10-73"><a href="#cb10-73" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">mitte  =</span> <span class="fu">st_centroid</span>(geom),            <span class="co"># Schwerpunkt</span></span>
+<span id="cb10-74"><a href="#cb10-74" aria-hidden="true" tabindex="-1"></a>         <span class="at">innen  =</span> <span class="fu">st_point_on_surface</span>(geom)) <span class="sc">|&gt;</span>  <span class="co"># Punkt sicher in der Fläche</span></span>
+<span id="cb10-75"><a href="#cb10-75" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_drop_geometry</span>() <span class="sc">|&gt;</span></span>
+<span id="cb10-76"><a href="#cb10-76" aria-hidden="true" tabindex="-1"></a>  <span class="co"># JU und LU: Schwerpunkt liegt besser in der Mitte; SO (Exklaven) und BL: Punkt in der Fläche</span></span>
+<span id="cb10-77"><a href="#cb10-77" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">punkt =</span> <span class="fu">if_else</span>(kuerzel <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">"JU"</span>, <span class="st">"LU"</span>), mitte, innen),</span>
+<span id="cb10-78"><a href="#cb10-78" aria-hidden="true" tabindex="-1"></a>         <span class="at">text  =</span> kuerzel,</span>
+<span id="cb10-79"><a href="#cb10-79" aria-hidden="true" tabindex="-1"></a>         <span class="at">x =</span> <span class="fu">st_coordinates</span>(punkt)[, <span class="dv">1</span>],</span>
+<span id="cb10-80"><a href="#cb10-80" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="fu">st_coordinates</span>(punkt)[, <span class="dv">2</span>] <span class="sc">+</span> <span class="fu">if_else</span>(kuerzel <span class="sc">==</span> <span class="st">"BS"</span>, <span class="dv">5000</span>, <span class="dv">0</span>))   <span class="co"># BS nach Norden, sonst über BL</span></span>
+<span id="cb10-81"><a href="#cb10-81" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-82"><a href="#cb10-82" aria-hidden="true" tabindex="-1"></a>bb_ch <span class="ot">&lt;-</span> <span class="fu">st_bbox</span>(schweiz)</span>
+<span id="cb10-83"><a href="#cb10-83" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-84"><a href="#cb10-84" aria-hidden="true" tabindex="-1"></a>abb_gebiet <span class="ot">&lt;-</span> <span class="fu">ggplot</span>() <span class="sc">+</span></span>
+<span id="cb10-85"><a href="#cb10-85" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_sf</span>(<span class="at">data =</span> schweiz, <span class="at">fill =</span> <span class="st">"grey90"</span>, <span class="at">color =</span> <span class="st">"white"</span>, <span class="at">linewidth =</span> <span class="fl">0.2</span>) <span class="sc">+</span></span>
+<span id="cb10-86"><a href="#cb10-86" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_sf</span>(<span class="at">data =</span> kantone, <span class="at">fill =</span> akzent, <span class="at">color =</span> <span class="st">"white"</span>, <span class="at">linewidth =</span> <span class="fl">0.3</span>) <span class="sc">+</span></span>
+<span id="cb10-87"><a href="#cb10-87" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_label</span>(<span class="at">data =</span> kantone_text, <span class="fu">aes</span>(<span class="at">x =</span> x, <span class="at">y =</span> y, <span class="at">label =</span> text),</span>
+<span id="cb10-88"><a href="#cb10-88" aria-hidden="true" tabindex="-1"></a>             <span class="at">size =</span> <span class="fl">6.5</span> <span class="sc">/</span> .pt, <span class="at">lineheight =</span> <span class="fl">0.9</span>, <span class="at">fontface =</span> <span class="st">"bold"</span>,</span>
+<span id="cb10-89"><a href="#cb10-89" aria-hidden="true" tabindex="-1"></a>             <span class="at">fill =</span> <span class="st">"white"</span>, <span class="at">alpha =</span> <span class="fl">0.85</span>, <span class="at">label.size =</span> <span class="dv">0</span>, <span class="at">label.padding =</span> <span class="fu">unit</span>(<span class="fl">0.08</span>, <span class="st">"lines"</span>)) <span class="sc">+</span></span>
+<span id="cb10-90"><a href="#cb10-90" aria-hidden="true" tabindex="-1"></a>  <span class="fu">massstab_nordpfeil</span>(<span class="at">x =</span> bb_ch[<span class="st">"xmax"</span>] <span class="sc">-</span> <span class="dv">115000</span>, <span class="at">y =</span> bb_ch[<span class="st">"ymin"</span>] <span class="sc">+</span> <span class="dv">8000</span>, <span class="at">laenge =</span> <span class="dv">25</span>, <span class="at">mitte =</span> <span class="cn">FALSE</span>) <span class="sc">+</span></span>
+<span id="cb10-91"><a href="#cb10-91" aria-hidden="true" tabindex="-1"></a>  <span class="fu">coord_sf</span>(<span class="at">crs =</span> <span class="fu">st_crs</span>(<span class="dv">2056</span>), <span class="at">datum =</span> <span class="cn">NA</span>) <span class="sc">+</span></span>
+<span id="cb10-92"><a href="#cb10-92" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_bericht</span>() <span class="sc">+</span></span>
+<span id="cb10-93"><a href="#cb10-93" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">axis.text =</span> <span class="fu">element_blank</span>(), <span class="at">axis.title =</span> <span class="fu">element_blank</span>(), <span class="at">panel.grid =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb10-94"><a href="#cb10-94" aria-hidden="true" tabindex="-1"></a>        <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="fl">0.5</span>), <span class="at">plot.subtitle =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="fl">0.5</span>),</span>
+<span id="cb10-95"><a href="#cb10-95" aria-hidden="true" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="fl">0.5</span>)) <span class="sc">+</span>   <span class="co"># schmale Karte: Texte mittig</span></span>
+<span id="cb10-96"><a href="#cb10-96" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Sechs Kantone der Nordwestschweiz</span><span class="sc">\n</span><span class="st">bilden das Untersuchungsgebiet"</span>,</span>
+<span id="cb10-97"><a href="#cb10-97" aria-hidden="true" tabindex="-1"></a>       <span class="at">subtitle =</span> <span class="st">"Kantone mit Arealstatistik vor und nach Revision 4"</span>,</span>
+<span id="cb10-98"><a href="#cb10-98" aria-hidden="true" tabindex="-1"></a>       <span class="at">caption =</span> <span class="fu">fusszeile</span>(<span class="st">"swissBOUNDARIES3D (©swisstopo); Arealstatistik (BFS)"</span>))</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Warning: The `label.size` argument of `geom_label()` is deprecated as of ggplot2 3.5.0.
+ℹ Please use the `linewidth` argument instead.</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(abb_gebiet)</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="fu">speichern</span>(abb_gebiet, <span class="st">"untersuchungsgebiet.png"</span>, <span class="at">hoehe =</span> <span class="dv">8</span>, <span class="at">breite =</span> <span class="dv">10</span>)</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div id="fig-gebiet" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-gebiet-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="03_raum_files/figure-html/fig-gebiet-1.png" class="img-fluid figure-img" width="374">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-gebiet-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;7.1: Lage des Untersuchungsgebiets in der Schweiz
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="gruppen-im-vergleich" class="level2">
+<h2 class="anchored" data-anchor-id="gruppen-im-vergleich">Gruppen im Vergleich</h2>
+<p>Wo wird viel korrigiert, und ändert das auch die Übergänge? Zwei Masse pro Gruppe:</p>
+<ul>
+<li><strong>CC korrigiert</strong>: Anteil der Punkte, deren CC in mindestens einer Erhebung (1985, 1997, 2009 oder 2018) durch die Revision geändert wurde, bezogen auf <strong>alle Punkte</strong>.</li>
+<li><strong>Übergang geändert</strong>: Anteil der Wechsel, deren Übergang durch die Revision geändert wurde (alle Perioden).</li>
+</ul>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="co"># CC-Korrekturen pro Punkt (alle Punkte):</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="co"># korrigiert, wenn die CC in mindestens einem Jahr vor und nach Revision verschieden ist</span></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>punkte_korrigiert <span class="ot">&lt;-</span> uebergaenge <span class="sc">|&gt;</span></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(RELI, neigung_klasse, bauzone) <span class="sc">|&gt;</span>          </span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">geaendert =</span> <span class="fu">any</span>(von_o <span class="sc">!=</span> von_r <span class="sc">|</span> nach_o <span class="sc">!=</span> nach_r), <span class="at">.groups =</span> <span class="st">"drop"</span>)</span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Anteil pro Gruppe für Hangneigung und Bauzone</span></span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>anteil_pro_gruppe <span class="ot">&lt;-</span> <span class="cf">function</span>(daten, mass) {</span>
+<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>  mittel <span class="ot">&lt;-</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fu">sum</span>(daten<span class="sc">$</span>geaendert) <span class="sc">/</span> <span class="fu">nrow</span>(daten)        </span>
+<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>  daten <span class="sc">|&gt;</span></span>
+<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>    <span class="fu">select</span>(geaendert, <span class="at">Hangneigung =</span> neigung_klasse, <span class="at">Bauzone =</span> bauzone) <span class="sc">|&gt;</span></span>
+<span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a>    <span class="fu">pivot_longer</span>(<span class="sc">-</span>geaendert, <span class="at">names_to =</span> <span class="st">"merkmal"</span>, <span class="at">values_to =</span> <span class="st">"gruppe"</span>) <span class="sc">|&gt;</span>   <span class="co"># alle ausser geaendert</span></span>
+<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(merkmal, gruppe) <span class="sc">|&gt;</span></span>
+<span id="cb13-14"><a href="#cb13-14" aria-hidden="true" tabindex="-1"></a>    <span class="fu">summarise</span>(<span class="at">anteil =</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fu">sum</span>(geaendert) <span class="sc">/</span> <span class="fu">n</span>(), <span class="at">.groups =</span> <span class="st">"drop"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb13-15"><a href="#cb13-15" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">mass =</span> mass,</span>
+<span id="cb13-16"><a href="#cb13-16" aria-hidden="true" tabindex="-1"></a>           <span class="at">mittel =</span> mittel)               </span>
+<span id="cb13-17"><a href="#cb13-17" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb13-18"><a href="#cb13-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-19"><a href="#cb13-19" aria-hidden="true" tabindex="-1"></a>pro_gruppe <span class="ot">&lt;-</span> <span class="fu">bind_rows</span>(</span>
+<span id="cb13-20"><a href="#cb13-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">anteil_pro_gruppe</span>(punkte_korrigiert, <span class="st">"CC korrigiert"</span>),</span>
+<span id="cb13-21"><a href="#cb13-21" aria-hidden="true" tabindex="-1"></a>  <span class="fu">anteil_pro_gruppe</span>(mit_wechsel, <span class="st">"Übergang geändert"</span>)</span>
+<span id="cb13-22"><a href="#cb13-22" aria-hidden="true" tabindex="-1"></a>) <span class="sc">|&gt;</span></span>
+<span id="cb13-23"><a href="#cb13-23" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">gruppe  =</span> <span class="fu">factor</span>(gruppe, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"0–5°"</span>, <span class="st">"5–10°"</span>, <span class="st">"10–20°"</span>, <span class="st">"20–30°"</span>, <span class="st">"≥ 30°"</span>,</span>
+<span id="cb13-24"><a href="#cb13-24" aria-hidden="true" tabindex="-1"></a>                                             <span class="st">"in Bauzone"</span>, <span class="st">"ausserhalb Bauzone"</span>)),</span>
+<span id="cb13-25"><a href="#cb13-25" aria-hidden="true" tabindex="-1"></a>         <span class="at">merkmal =</span> <span class="fu">factor</span>(merkmal, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"Hangneigung"</span>, <span class="st">"Bauzone"</span>)))</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>gruppen_abb <span class="ot">&lt;-</span> pro_gruppe <span class="sc">|&gt;</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">gruppe =</span> <span class="fu">factor</span>(gruppe, <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"0–5°"</span>, <span class="st">"5–10°"</span>, <span class="st">"10–20°"</span>, <span class="st">"20–30°"</span>, <span class="st">"≥ 30°"</span>,</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>                                            <span class="st">"innerhalb"</span>, <span class="st">"ausserhalb"</span>)),</span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>         <span class="at">farbe  =</span> <span class="fu">case_when</span>(</span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>           gruppe <span class="sc">==</span> <span class="st">"innerhalb"</span>                                         <span class="sc">~</span> <span class="st">"hervor"</span>,</span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>           mass <span class="sc">==</span> <span class="st">"CC korrigiert"</span> <span class="sc">&amp;</span> gruppe <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">"20–30°"</span>, <span class="st">"≥ 30°"</span>)    <span class="sc">~</span> <span class="st">"hervor"</span>,</span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>           <span class="cn">TRUE</span>                                                          <span class="sc">~</span> <span class="st">"normal"</span>),</span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>         <span class="at">mass   =</span> <span class="fu">factor</span>(<span class="fu">if_else</span>(mass <span class="sc">==</span> <span class="st">"CC korrigiert"</span>, <span class="st">"Korrigierte Punkte</span><span class="sc">\n</span><span class="st">[% aller Punkte]"</span>,</span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>                                 <span class="st">"Geänderte Übergänge</span><span class="sc">\n</span><span class="st">[% der Wechsel]"</span>),</span>
+<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>                         <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"Korrigierte Punkte</span><span class="sc">\n</span><span class="st">[% aller Punkte]"</span>,</span>
+<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>                                    <span class="st">"Geänderte Übergänge</span><span class="sc">\n</span><span class="st">[% der Wechsel]"</span>)))</span>
+<span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-13"><a href="#cb14-13" aria-hidden="true" tabindex="-1"></a><span class="co"># Beschriftung der Durchschnittslinie, je einmal pro Zeile (zwischen 10–20° und 20–30°)</span></span>
+<span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a>mittel_text <span class="ot">&lt;-</span> gruppen_abb <span class="sc">|&gt;</span></span>
+<span id="cb14-15"><a href="#cb14-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(merkmal <span class="sc">==</span> <span class="st">"Hangneigung"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb14-16"><a href="#cb14-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">distinct</span>(mass, merkmal, mittel)</span>
+<span id="cb14-17"><a href="#cb14-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-18"><a href="#cb14-18" aria-hidden="true" tabindex="-1"></a><span class="co"># Durchschnittslinie hinter den Balken, Zahlen mit weissem Hintergrund</span></span>
+<span id="cb14-19"><a href="#cb14-19" aria-hidden="true" tabindex="-1"></a>abb_gruppen <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(gruppen_abb, <span class="fu">aes</span>(<span class="at">x =</span> gruppe, <span class="at">y =</span> anteil, <span class="at">fill =</span> farbe)) <span class="sc">+</span></span>
+<span id="cb14-20"><a href="#cb14-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="fu">aes</span>(<span class="at">yintercept =</span> mittel), <span class="at">linetype =</span> <span class="st">"dashed"</span>, <span class="at">color =</span> <span class="st">"grey30"</span>, <span class="at">linewidth =</span> <span class="fl">0.4</span>) <span class="sc">+</span></span>
+<span id="cb14-21"><a href="#cb14-21" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_col</span>(<span class="at">width =</span> <span class="fl">0.7</span>, <span class="at">show.legend =</span> <span class="cn">FALSE</span>) <span class="sc">+</span></span>
+<span id="cb14-22"><a href="#cb14-22" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_hline</span>(<span class="at">yintercept =</span> <span class="dv">0</span>, <span class="at">color =</span> <span class="st">"grey30"</span>, <span class="at">linewidth =</span> <span class="fl">0.3</span>) <span class="sc">+</span>   <span class="co"># Nulllinie</span></span>
+<span id="cb14-23"><a href="#cb14-23" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_label</span>(<span class="fu">aes</span>(<span class="at">label =</span> <span class="fu">zahl</span>(anteil)), <span class="at">vjust =</span> <span class="sc">-</span><span class="fl">0.25</span>, <span class="at">size =</span> schrift, <span class="at">fill =</span> <span class="st">"white"</span>,</span>
+<span id="cb14-24"><a href="#cb14-24" aria-hidden="true" tabindex="-1"></a>             <span class="at">label.size =</span> <span class="dv">0</span>, <span class="at">label.padding =</span> <span class="fu">unit</span>(<span class="fl">0.1</span>, <span class="st">"lines"</span>)) <span class="sc">+</span></span>
+<span id="cb14-25"><a href="#cb14-25" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_label</span>(<span class="at">data =</span> mittel_text, <span class="fu">aes</span>(<span class="at">x =</span> <span class="fl">3.62</span>, <span class="at">y =</span> mittel, <span class="at">label =</span> <span class="fu">paste0</span>(<span class="st">"Ø "</span>, <span class="fu">zahl</span>(mittel), <span class="st">" %"</span>)),</span>
+<span id="cb14-26"><a href="#cb14-26" aria-hidden="true" tabindex="-1"></a>             <span class="at">inherit.aes =</span> <span class="cn">FALSE</span>, <span class="at">hjust =</span> <span class="dv">0</span>, <span class="at">vjust =</span> <span class="sc">-</span><span class="fl">0.3</span>, <span class="at">size =</span> schrift, <span class="at">color =</span> <span class="st">"grey30"</span>,</span>
+<span id="cb14-27"><a href="#cb14-27" aria-hidden="true" tabindex="-1"></a>             <span class="at">fill =</span> <span class="st">"white"</span>, <span class="at">label.size =</span> <span class="dv">0</span>, <span class="at">label.padding =</span> <span class="fu">unit</span>(<span class="fl">0.1</span>, <span class="st">"lines"</span>)) <span class="sc">+</span></span>
+<span id="cb14-28"><a href="#cb14-28" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Merkmal (Hangneigung, Bauzone) unter den Gruppen, wie eine Achsenbeschriftung</span></span>
+<span id="cb14-29"><a href="#cb14-29" aria-hidden="true" tabindex="-1"></a>  <span class="fu">facet_grid</span>(mass <span class="sc">~</span> merkmal, <span class="at">scales =</span> <span class="st">"free"</span>, <span class="at">space =</span> <span class="st">"free_x"</span>, <span class="at">switch =</span> <span class="st">"both"</span>) <span class="sc">+</span></span>
+<span id="cb14-30"><a href="#cb14-30" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">"hervor"</span> <span class="ot">=</span> akzent, <span class="st">"normal"</span> <span class="ot">=</span> grau)) <span class="sc">+</span></span>
+<span id="cb14-31"><a href="#cb14-31" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">expand =</span> <span class="fu">expansion</span>(<span class="at">mult =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="fl">0.18</span>)), <span class="at">n.breaks =</span> <span class="dv">4</span>) <span class="sc">+</span></span>
+<span id="cb14-32"><a href="#cb14-32" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_bericht</span>() <span class="sc">+</span></span>
+<span id="cb14-33"><a href="#cb14-33" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid.major.x =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb14-34"><a href="#cb14-34" aria-hidden="true" tabindex="-1"></a>        <span class="at">strip.placement =</span> <span class="st">"outside"</span>,</span>
+<span id="cb14-35"><a href="#cb14-35" aria-hidden="true" tabindex="-1"></a>        <span class="at">strip.text.x.bottom =</span> <span class="fu">element_text</span>(<span class="at">face =</span> <span class="st">"plain"</span>, <span class="at">color =</span> <span class="st">"grey20"</span>, <span class="at">hjust =</span> <span class="fl">0.5</span>,</span>
+<span id="cb14-36"><a href="#cb14-36" aria-hidden="true" tabindex="-1"></a>                                           <span class="at">margin =</span> <span class="fu">margin</span>(<span class="at">t =</span> <span class="dv">3</span>, <span class="at">b =</span> <span class="dv">3</span>)),</span>
+<span id="cb14-37"><a href="#cb14-37" aria-hidden="true" tabindex="-1"></a>        <span class="at">plot.caption =</span> <span class="fu">element_text</span>(<span class="at">margin =</span> <span class="fu">margin</span>(<span class="at">t =</span> <span class="dv">10</span>)),</span>
+<span id="cb14-38"><a href="#cb14-38" aria-hidden="true" tabindex="-1"></a>        <span class="at">strip.text.y.left =</span> <span class="fu">element_text</span>(<span class="at">angle =</span> <span class="dv">90</span>, <span class="at">hjust =</span> <span class="fl">0.5</span>)) <span class="sc">+</span></span>
+<span id="cb14-39"><a href="#cb14-39" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Steile Hänge werden selten korrigiert, die Bauzone oft,</span><span class="sc">\n</span><span class="st">aber in der Bauzone ändern sich die wenigsten Übergänge"</span>,</span>
+<span id="cb14-40"><a href="#cb14-40" aria-hidden="true" tabindex="-1"></a>       <span class="at">subtitle =</span> <span class="st">"Anteile in %; gestrichelte Linie: Durchschnitt des Untersuchungsgebiets"</span>,</span>
+<span id="cb14-41"><a href="#cb14-41" aria-hidden="true" tabindex="-1"></a>       <span class="at">x =</span> <span class="cn">NULL</span>, <span class="at">y =</span> <span class="cn">NULL</span>,</span>
+<span id="cb14-42"><a href="#cb14-42" aria-hidden="true" tabindex="-1"></a>       <span class="at">caption =</span> <span class="fu">fusszeile</span>(<span class="st">"Arealstatistik vor und nach Revision 4 (BFS); DHM25 (©swisstopo); Bauzonen (ARE)"</span>))</span>
+<span id="cb14-43"><a href="#cb14-43" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-44"><a href="#cb14-44" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(abb_gruppen)</span>
+<span id="cb14-45"><a href="#cb14-45" aria-hidden="true" tabindex="-1"></a><span class="fu">speichern</span>(abb_gruppen, <span class="st">"revision_gruppen.png"</span>, <span class="at">hoehe =</span> <span class="dv">12</span>)</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div id="fig-gruppen" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-gruppen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="03_raum_files/figure-html/fig-gruppen-1.png" class="img-fluid figure-img" width="604">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-gruppen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;7.2: Korrigierte Punkte und geänderte Übergänge nach Hangneigung und Bauzone
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Ergebnis:</p>
+<ul>
+<li><strong>Hangneigung:</strong> Je steiler, desto seltener wird korrigiert: Im Flachen (0–10°) sind es 4.1 %, ab 20° nur 1.2–1.3 %, also rund dreimal seltener. Die geänderten Übergänge bleiben dagegen nahe am Durchschnitt (8.7–11.6 %). Wenn an steilen Hängen korrigiert wird, ändert das also fast ebenso oft einen Übergang.</li>
+<li><strong>Bauzone:</strong> doppelt so viele Korrekturen wie ausserhalb (6 % gegenüber 2.9 %), aber weniger geänderte Übergänge (7.9 % gegenüber 12.2 %). Grund: Die meisten Korrekturen in der Bauzone bleiben innerhalb der Siedlung (rund 80 % «Siedlung → Siedlung», siehe Abschnitt «Was wird wo korrigiert?»). Dann ändert sich die Hauptkategorie nicht, und ein Wechsel entsteht oder verschwindet selten.</li>
+<li><strong>Kantone:</strong> Bei den Übergängen liegen alle Kantone bei 12–13 %, nur der Aargau bei 8 %. Bei den Korrekturen streuen sie stärker (AG 2.6 %, BS 5.3 %). Mehr dazu in den Tabellen und auf der Karte.</li>
+</ul>
+</section>
+<section id="kanton-periode-und-flugjahr" class="level2">
+<h2 class="anchored" data-anchor-id="kanton-periode-und-flugjahr">Kanton, Periode und Flugjahr</h2>
+<div class="cell" data-tbl-cap="Anteil der Wechsel, deren Übergang durch die Revision geändert wurde, nach Periode und Kanton [%]">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Median der Kantonswerte pro Periode (AG zieht ihn kaum mit)</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>mittel <span class="ot">&lt;-</span> mit_wechsel <span class="sc">|&gt;</span></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(periode, kuerzel) <span class="sc">|&gt;</span></span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">anteil =</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fu">sum</span>(geaendert) <span class="sc">/</span> <span class="fu">n</span>(), <span class="at">.groups =</span> <span class="st">"drop"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(periode) <span class="sc">|&gt;</span></span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">Median =</span> <span class="fu">median</span>(anteil))</span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>tabelle_kanton <span class="ot">&lt;-</span> mit_wechsel <span class="sc">|&gt;</span></span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(periode, kuerzel) <span class="sc">|&gt;</span></span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">anteil =</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fu">sum</span>(geaendert) <span class="sc">/</span> <span class="fu">n</span>(), <span class="at">.groups =</span> <span class="st">"drop"</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">pivot_wider</span>(<span class="at">names_from =</span> kuerzel, <span class="at">values_from =</span> anteil) <span class="sc">|&gt;</span></span>
+<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(mittel, <span class="at">by =</span> <span class="st">"periode"</span>) <span class="sc">|&gt;</span>                                 <span class="co"># Spalte «Median» anhängen</span></span>
+<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">periode =</span> <span class="fu">factor</span>(periode, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"AS85 → AS97"</span>, <span class="st">"AS97 → AS09"</span>, <span class="st">"AS09 → AS18"</span>))) <span class="sc">|&gt;</span></span>
+<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(periode) <span class="sc">|&gt;</span>                                                  <span class="co"># Perioden chronologisch</span></span>
+<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">rename</span>(<span class="at">Periode =</span> periode)</span>
+<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a><span class="co"># Für den Anhang im Bericht speichern</span></span>
+<span id="cb15-18"><a href="#cb15-18" aria-hidden="true" tabindex="-1"></a><span class="fu">write.csv</span>(tabelle_kanton, <span class="fu">here</span>(<span class="st">"output"</span>, <span class="st">"tables"</span>, <span class="st">"kanton_periode.csv"</span>),</span>
+<span id="cb15-19"><a href="#cb15-19" aria-hidden="true" tabindex="-1"></a>          <span class="at">row.names =</span> <span class="cn">FALSE</span>, <span class="at">fileEncoding =</span> <span class="st">"UTF-8"</span>)</span>
+<span id="cb15-20"><a href="#cb15-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-21"><a href="#cb15-21" aria-hidden="true" tabindex="-1"></a>tabelle_kanton <span class="sc">|&gt;</span></span>
+<span id="cb15-22"><a href="#cb15-22" aria-hidden="true" tabindex="-1"></a>  <span class="fu">kable</span>(<span class="at">digits =</span> <span class="dv">1</span>)</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Anteil der Wechsel, deren Übergang durch die Revision geändert wurde, nach Periode und Kanton [%]</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Periode</th>
+<th style="text-align: right;">AG</th>
+<th style="text-align: right;">BL</th>
+<th style="text-align: right;">BS</th>
+<th style="text-align: right;">JU</th>
+<th style="text-align: right;">LU</th>
+<th style="text-align: right;">SO</th>
+<th style="text-align: right;">Median</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">AS85 → AS97</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">6.2</td>
+<td style="text-align: right;">8.0</td>
+<td style="text-align: right;">5.2</td>
+<td style="text-align: right;">5.2</td>
+<td style="text-align: right;">5.3</td>
+<td style="text-align: right;">5.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">AS97 → AS09</td>
+<td style="text-align: right;">9.8</td>
+<td style="text-align: right;">12.4</td>
+<td style="text-align: right;">12.3</td>
+<td style="text-align: right;">11.7</td>
+<td style="text-align: right;">10.8</td>
+<td style="text-align: right;">12.7</td>
+<td style="text-align: right;">12.0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">AS09 → AS18</td>
+<td style="text-align: right;">9.9</td>
+<td style="text-align: right;">18.3</td>
+<td style="text-align: right;">15.7</td>
+<td style="text-align: right;">18.6</td>
+<td style="text-align: right;">18.1</td>
+<td style="text-align: right;">18.8</td>
+<td style="text-align: right;">18.2</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="cell" data-tbl-cap="Anteil der Wechsel, deren Übergang durch die Revision geändert wurde, nach Kanton und Flugjahr, Periode AS09 → AS18 [%] (nur Gruppen mit mind. 200 Wechseln). Leere Felder (NA): Kanton in diesem Jahr nicht beflogen">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>tabelle_flugjahr <span class="ot">&lt;-</span> mit_wechsel <span class="sc">|&gt;</span></span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(periode <span class="sc">==</span> <span class="st">"AS09 → AS18"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(kuerzel, fj_ende) <span class="sc">|&gt;</span></span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">wechsel =</span> <span class="fu">n</span>(),</span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>            <span class="at">anteil  =</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fu">sum</span>(geaendert) <span class="sc">/</span> wechsel,</span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>            <span class="at">.groups =</span> <span class="st">"drop"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb16-7"><a href="#cb16-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(wechsel <span class="sc">&gt;=</span> <span class="dv">200</span>) <span class="sc">|&gt;</span>                            <span class="co"># zu kleine Gruppen weglassen</span></span>
+<span id="cb16-8"><a href="#cb16-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="sc">-</span>wechsel) <span class="sc">|&gt;</span></span>
+<span id="cb16-9"><a href="#cb16-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(fj_ende) <span class="sc">|&gt;</span></span>
+<span id="cb16-10"><a href="#cb16-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">pivot_wider</span>(<span class="at">names_from =</span> fj_ende, <span class="at">values_from =</span> anteil) <span class="sc">|&gt;</span></span>
+<span id="cb16-11"><a href="#cb16-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(kuerzel) <span class="sc">|&gt;</span></span>
+<span id="cb16-12"><a href="#cb16-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">rename</span>(<span class="at">Kanton =</span> kuerzel)</span>
+<span id="cb16-13"><a href="#cb16-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb16-14"><a href="#cb16-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Für den Anhang im Bericht speichern</span></span>
+<span id="cb16-15"><a href="#cb16-15" aria-hidden="true" tabindex="-1"></a><span class="fu">write.csv</span>(tabelle_flugjahr, <span class="fu">here</span>(<span class="st">"output"</span>, <span class="st">"tables"</span>, <span class="st">"kanton_flugjahr.csv"</span>),</span>
+<span id="cb16-16"><a href="#cb16-16" aria-hidden="true" tabindex="-1"></a>          <span class="at">row.names =</span> <span class="cn">FALSE</span>, <span class="at">fileEncoding =</span> <span class="st">"UTF-8"</span>)</span>
+<span id="cb16-17"><a href="#cb16-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb16-18"><a href="#cb16-18" aria-hidden="true" tabindex="-1"></a>tabelle_flugjahr <span class="sc">|&gt;</span></span>
+<span id="cb16-19"><a href="#cb16-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">kable</span>(<span class="at">digits =</span> <span class="dv">1</span>)</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<table class="caption-top table table-sm table-striped small">
+<caption>Anteil der Wechsel, deren Übergang durch die Revision geändert wurde, nach Kanton und Flugjahr, Periode AS09 → AS18 [%] (nur Gruppen mit mind. 200 Wechseln). Leere Felder (NA): Kanton in diesem Jahr nicht beflogen</caption>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Kanton</th>
+<th style="text-align: right;">2014</th>
+<th style="text-align: right;">2015</th>
+<th style="text-align: right;">2016</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">AG</td>
+<td style="text-align: right;">NA</td>
+<td style="text-align: right;">10.7</td>
+<td style="text-align: right;">9.2</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">BL</td>
+<td style="text-align: right;">17.0</td>
+<td style="text-align: right;">19.4</td>
+<td style="text-align: right;">NA</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">BS</td>
+<td style="text-align: right;">15.7</td>
+<td style="text-align: right;">NA</td>
+<td style="text-align: right;">NA</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">JU</td>
+<td style="text-align: right;">18.6</td>
+<td style="text-align: right;">NA</td>
+<td style="text-align: right;">NA</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">LU</td>
+<td style="text-align: right;">NA</td>
+<td style="text-align: right;">18.5</td>
+<td style="text-align: right;">17.7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">SO</td>
+<td style="text-align: right;">17.7</td>
+<td style="text-align: right;">21.1</td>
+<td style="text-align: right;">NA</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Ergebnis:</p>
+<ul>
+<li>Der Aargau liegt in allen Perioden am tiefsten, am deutlichsten in AS09 → AS18 (9.9 % gegenüber einem Median von 18.2 %). Die übrigen Kantone liegen nahe beieinander.</li>
+<li>Am Flugjahr liegt das nicht: Aargau und Luzern wurden in denselben Jahren beflogen (2015/16), haben aber sehr unterschiedliche Anteile (AG rund 10 %, LU rund 18 %).</li>
+</ul>
+</section>
+<section id="räumliche-muster-kantone-und-landschaft" class="level2">
+<h2 class="anchored" data-anchor-id="räumliche-muster-kantone-und-landschaft">Räumliche Muster: Kantone und Landschaft</h2>
+<p>Für die Karte ist das Gebiet in Sechsecke eingeteilt, deren gegenüberliegende Seiten 5 km auseinanderliegen (<code>cellsize</code> in <code>st_make_grid</code>). Das ergibt rund 22 km² und rund 2’000 Punkte pro Sechseck. Kleinere Sechsecke hätten zu wenige Wechsel für einen verlässlichen Anteil. Die Sechsecke werden bewusst nicht an den Kantonsgrenzen zerschnitten, damit die Karte die Kantone nicht schon vorgibt. Links ist der Anteil der Punkte dargestellt, deren CC 2018 durch die Revision korrigiert wurde, rechts der Anteil der Wechsel, deren Übergang geändert wurde. Sechsecke mit weniger als 50 Punkten bzw. Wechseln sind grau, weil der Anteil dort zu stark vom Zufall abhängt.</p>
+<p>Die zwei Karten zeigen zwei verschiedene Masse und haben darum je einen eigenen Farbton, damit man sie nicht verwechselt: links Blau (ColorBrewer Blues), rechts Türkis. Hell steht für einen tiefen, dunkel für einen hohen Anteil. Jede der 4 Klassen enthält rund 25 % der Sechsecke, so ist jede Farbe etwa gleich oft vertreten.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Sechseck-Raster über das Untersuchungsgebiet legen</span></span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>gebiet_flaeche <span class="ot">&lt;-</span> <span class="fu">st_union</span>(kantone)</span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>hexagone <span class="ot">&lt;-</span> <span class="fu">st_make_grid</span>(gebiet_flaeche, <span class="at">cellsize =</span> <span class="dv">5000</span>, <span class="at">square =</span> <span class="cn">FALSE</span>) <span class="sc">|&gt;</span>   <span class="co"># square = FALSE -&gt; Sechsecke</span></span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_as_sf</span>() <span class="sc">|&gt;</span></span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">hex_id =</span> <span class="fu">row_number</span>())</span>
+<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a>hex_grau <span class="ot">&lt;-</span> <span class="fu">st_intersection</span>(hexagone, gebiet_flaeche)   <span class="co"># grauer Hintergrund für zu kleine Sechsecke</span></span>
+<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Punkte und Wechsel ihrem Sechseck zuordnen (nur letzte Periode)</span></span>
+<span id="cb17-11"><a href="#cb17-11" aria-hidden="true" tabindex="-1"></a>hex_zuordnen <span class="ot">&lt;-</span> <span class="cf">function</span>(daten) {</span>
+<span id="cb17-12"><a href="#cb17-12" aria-hidden="true" tabindex="-1"></a>  daten <span class="sc">|&gt;</span></span>
+<span id="cb17-13"><a href="#cb17-13" aria-hidden="true" tabindex="-1"></a>    <span class="fu">select</span>(E, N, geaendert) <span class="sc">|&gt;</span></span>
+<span id="cb17-14"><a href="#cb17-14" aria-hidden="true" tabindex="-1"></a>    <span class="fu">st_as_sf</span>(<span class="at">coords =</span> <span class="fu">c</span>(<span class="st">"E"</span>, <span class="st">"N"</span>), <span class="at">crs =</span> <span class="dv">2056</span>) <span class="sc">|&gt;</span></span>
+<span id="cb17-15"><a href="#cb17-15" aria-hidden="true" tabindex="-1"></a>    <span class="fu">st_join</span>(hexagone) <span class="sc">|&gt;</span></span>
+<span id="cb17-16"><a href="#cb17-16" aria-hidden="true" tabindex="-1"></a>    <span class="fu">st_drop_geometry</span>()</span>
+<span id="cb17-17"><a href="#cb17-17" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb17-18"><a href="#cb17-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-19"><a href="#cb17-19" aria-hidden="true" tabindex="-1"></a><span class="co"># links: CC 2018 durch die Revision korrigiert (alle Punkte)</span></span>
+<span id="cb17-20"><a href="#cb17-20" aria-hidden="true" tabindex="-1"></a>cc_hex <span class="ot">&lt;-</span> uebergaenge <span class="sc">|&gt;</span></span>
+<span id="cb17-21"><a href="#cb17-21" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(periode <span class="sc">==</span> <span class="st">"AS09 → AS18"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb17-22"><a href="#cb17-22" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">geaendert =</span> nach_o <span class="sc">!=</span> nach_r) <span class="sc">|&gt;</span>           <span class="co"># CC im Jahr 2018 vor und nach Revision verschieden</span></span>
+<span id="cb17-23"><a href="#cb17-23" aria-hidden="true" tabindex="-1"></a>  <span class="fu">hex_zuordnen</span>()</span>
+<span id="cb17-24"><a href="#cb17-24" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-25"><a href="#cb17-25" aria-hidden="true" tabindex="-1"></a><span class="co"># rechts: geänderte Übergänge (nur Wechsel)</span></span>
+<span id="cb17-26"><a href="#cb17-26" aria-hidden="true" tabindex="-1"></a>wechsel_hex <span class="ot">&lt;-</span> mit_wechsel <span class="sc">|&gt;</span></span>
+<span id="cb17-27"><a href="#cb17-27" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(periode <span class="sc">==</span> <span class="st">"AS09 → AS18"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb17-28"><a href="#cb17-28" aria-hidden="true" tabindex="-1"></a>  <span class="fu">hex_zuordnen</span>()</span>
+<span id="cb17-29"><a href="#cb17-29" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-30"><a href="#cb17-30" aria-hidden="true" tabindex="-1"></a><span class="co"># Position der Kantonskürzel: JU und LU im Schwerpunkt, SO und BL sicher in der Fläche,</span></span>
+<span id="cb17-31"><a href="#cb17-31" aria-hidden="true" tabindex="-1"></a><span class="co"># BS ausserhalb nördlich, weil der Kanton für ein Kürzel zu klein ist</span></span>
+<span id="cb17-32"><a href="#cb17-32" aria-hidden="true" tabindex="-1"></a>kantone_label <span class="ot">&lt;-</span> kantone <span class="sc">|&gt;</span></span>
+<span id="cb17-33"><a href="#cb17-33" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(kuerzel) <span class="sc">|&gt;</span></span>
+<span id="cb17-34"><a href="#cb17-34" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>() <span class="sc">|&gt;</span>                          <span class="co"># Teilflächen eines Kantons zusammenfassen</span></span>
+<span id="cb17-35"><a href="#cb17-35" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">mitte =</span> <span class="fu">st_centroid</span>(geom), <span class="at">innen =</span> <span class="fu">st_point_on_surface</span>(geom)) <span class="sc">|&gt;</span></span>
+<span id="cb17-36"><a href="#cb17-36" aria-hidden="true" tabindex="-1"></a>  <span class="fu">st_drop_geometry</span>() <span class="sc">|&gt;</span></span>
+<span id="cb17-37"><a href="#cb17-37" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">punkt =</span> <span class="fu">if_else</span>(kuerzel <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">"JU"</span>, <span class="st">"LU"</span>), mitte, innen),</span>
+<span id="cb17-38"><a href="#cb17-38" aria-hidden="true" tabindex="-1"></a>         <span class="at">x =</span> <span class="fu">st_coordinates</span>(punkt)[, <span class="dv">1</span>],</span>
+<span id="cb17-39"><a href="#cb17-39" aria-hidden="true" tabindex="-1"></a>         <span class="at">y =</span> <span class="fu">st_coordinates</span>(punkt)[, <span class="dv">2</span>] <span class="sc">+</span> <span class="fu">if_else</span>(kuerzel <span class="sc">==</span> <span class="st">"BS"</span>, <span class="dv">7000</span>, <span class="dv">0</span>))</span>
+<span id="cb17-40"><a href="#cb17-40" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-41"><a href="#cb17-41" aria-hidden="true" tabindex="-1"></a>bb <span class="ot">&lt;-</span> <span class="fu">st_bbox</span>(gebiet_flaeche)</span>
+<span id="cb17-42"><a href="#cb17-42" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-43"><a href="#cb17-43" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Eine Karte zeichnen: 4 Quantilklassen, ein Farbton von hell (tief) bis dunkel (hoch)</span></span>
+<span id="cb17-44"><a href="#cb17-44" aria-hidden="true" tabindex="-1"></a>karte_zeichnen <span class="ot">&lt;-</span> <span class="cf">function</span>(hex_daten, titel, legende, zu_wenig, farben, mit_massstab) {</span>
+<span id="cb17-45"><a href="#cb17-45" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-46"><a href="#cb17-46" aria-hidden="true" tabindex="-1"></a>  pro_hex <span class="ot">&lt;-</span> hex_daten <span class="sc">|&gt;</span></span>
+<span id="cb17-47"><a href="#cb17-47" aria-hidden="true" tabindex="-1"></a>    <span class="fu">group_by</span>(hex_id) <span class="sc">|&gt;</span></span>
+<span id="cb17-48"><a href="#cb17-48" aria-hidden="true" tabindex="-1"></a>    <span class="fu">summarise</span>(<span class="at">anzahl =</span> <span class="fu">n</span>(),</span>
+<span id="cb17-49"><a href="#cb17-49" aria-hidden="true" tabindex="-1"></a>              <span class="at">anteil =</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fu">sum</span>(geaendert) <span class="sc">/</span> <span class="fu">n</span>(),</span>
+<span id="cb17-50"><a href="#cb17-50" aria-hidden="true" tabindex="-1"></a>              <span class="at">.groups =</span> <span class="st">"drop"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb17-51"><a href="#cb17-51" aria-hidden="true" tabindex="-1"></a>    <span class="fu">filter</span>(anzahl <span class="sc">&gt;=</span> <span class="dv">50</span>)                                         <span class="co"># zu wenig = bleibt grau</span></span>
+<span id="cb17-52"><a href="#cb17-52" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-53"><a href="#cb17-53" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Klassengrenzen: je 25 % der Sechsecke pro Klasse, auf eine Nachkommastelle gerundet</span></span>
+<span id="cb17-54"><a href="#cb17-54" aria-hidden="true" tabindex="-1"></a>  grenzen <span class="ot">&lt;-</span> <span class="fu">round</span>(<span class="fu">quantile</span>(pro_hex<span class="sc">$</span>anteil, <span class="fu">c</span>(<span class="fl">0.25</span>, <span class="fl">0.5</span>, <span class="fl">0.75</span>)), <span class="dv">1</span>)</span>
+<span id="cb17-55"><a href="#cb17-55" aria-hidden="true" tabindex="-1"></a>  g_bis <span class="ot">&lt;-</span> <span class="fu">zahl</span>(grenzen)          <span class="co"># Obergrenze einer Klasse</span></span>
+<span id="cb17-56"><a href="#cb17-56" aria-hidden="true" tabindex="-1"></a>  g_ab  <span class="ot">&lt;-</span> <span class="fu">zahl</span>(grenzen <span class="sc">+</span> <span class="fl">0.1</span>)    <span class="co"># Untergrenze der nächsten Klasse</span></span>
+<span id="cb17-57"><a href="#cb17-57" aria-hidden="true" tabindex="-1"></a>  namen <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="fu">paste</span>(<span class="st">"≤"</span>, g_bis[<span class="dv">1</span>]), <span class="fu">paste0</span>(g_ab[<span class="dv">1</span>], <span class="st">"–"</span>, g_bis[<span class="dv">2</span>]),</span>
+<span id="cb17-58"><a href="#cb17-58" aria-hidden="true" tabindex="-1"></a>             <span class="fu">paste0</span>(g_ab[<span class="dv">2</span>], <span class="st">"–"</span>, g_bis[<span class="dv">3</span>]), <span class="fu">paste</span>(<span class="st">"≥"</span>, g_ab[<span class="dv">3</span>]))</span>
+<span id="cb17-59"><a href="#cb17-59" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-60"><a href="#cb17-60" aria-hidden="true" tabindex="-1"></a>  pro_hex <span class="ot">&lt;-</span> pro_hex <span class="sc">|&gt;</span></span>
+<span id="cb17-61"><a href="#cb17-61" aria-hidden="true" tabindex="-1"></a>    <span class="fu">mutate</span>(<span class="at">klasse =</span> <span class="fu">cut</span>(<span class="fu">round</span>(anteil, <span class="dv">1</span>), <span class="fu">c</span>(<span class="sc">-</span><span class="cn">Inf</span>, grenzen, <span class="cn">Inf</span>), <span class="at">labels =</span> namen))   <span class="co"># gerundet wie in der Legende</span></span>
+<span id="cb17-62"><a href="#cb17-62" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-63"><a href="#cb17-63" aria-hidden="true" tabindex="-1"></a>  karte <span class="ot">&lt;-</span> hexagone <span class="sc">|&gt;</span></span>
+<span id="cb17-64"><a href="#cb17-64" aria-hidden="true" tabindex="-1"></a>    <span class="fu">inner_join</span>(pro_hex, <span class="at">by =</span> <span class="st">"hex_id"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb17-65"><a href="#cb17-65" aria-hidden="true" tabindex="-1"></a>    <span class="fu">st_intersection</span>(gebiet_flaeche)                               <span class="co"># nur am Gebietsrand abschneiden</span></span>
+<span id="cb17-66"><a href="#cb17-66" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-67"><a href="#cb17-67" aria-hidden="true" tabindex="-1"></a>  abb <span class="ot">&lt;-</span> <span class="fu">ggplot</span>() <span class="sc">+</span></span>
+<span id="cb17-68"><a href="#cb17-68" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_sf</span>(<span class="at">data =</span> hex_grau, <span class="fu">aes</span>(<span class="at">fill =</span> zu_wenig), <span class="at">color =</span> <span class="st">"white"</span>, <span class="at">linewidth =</span> <span class="fl">0.1</span>) <span class="sc">+</span>   <span class="co"># grau in der Legende erklärt</span></span>
+<span id="cb17-69"><a href="#cb17-69" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_sf</span>(<span class="at">data =</span> karte, <span class="fu">aes</span>(<span class="at">fill =</span> klasse), <span class="at">color =</span> <span class="st">"white"</span>, <span class="at">linewidth =</span> <span class="fl">0.1</span>) <span class="sc">+</span></span>
+<span id="cb17-70"><a href="#cb17-70" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_sf</span>(<span class="at">data =</span> kantone, <span class="at">fill =</span> <span class="cn">NA</span>, <span class="at">color =</span> <span class="st">"grey25"</span>, <span class="at">linewidth =</span> <span class="fl">0.5</span>) <span class="sc">+</span>   <span class="co"># Kantonsgrenzen</span></span>
+<span id="cb17-71"><a href="#cb17-71" aria-hidden="true" tabindex="-1"></a>    <span class="fu">geom_label</span>(<span class="at">data =</span> kantone_label, <span class="fu">aes</span>(<span class="at">x =</span> x, <span class="at">y =</span> y, <span class="at">label =</span> kuerzel), <span class="at">size =</span> <span class="dv">8</span> <span class="sc">*</span> pt, <span class="at">fontface =</span> <span class="st">"bold"</span>,</span>
+<span id="cb17-72"><a href="#cb17-72" aria-hidden="true" tabindex="-1"></a>               <span class="at">color =</span> <span class="st">"grey15"</span>, <span class="at">fill =</span> <span class="st">"white"</span>, <span class="at">label.size =</span> <span class="fl">0.2</span>, <span class="at">label.r =</span> <span class="fu">unit</span>(<span class="fl">0.1</span>, <span class="st">"lines"</span>),</span>
+<span id="cb17-73"><a href="#cb17-73" aria-hidden="true" tabindex="-1"></a>               <span class="at">label.padding =</span> <span class="fu">unit</span>(<span class="fl">0.08</span>, <span class="st">"lines"</span>)) <span class="sc">+</span></span>
+<span id="cb17-74"><a href="#cb17-74" aria-hidden="true" tabindex="-1"></a>    <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="fu">setNames</span>(farben, namen), <span class="fu">setNames</span>(<span class="st">"grey88"</span>, zu_wenig)),</span>
+<span id="cb17-75"><a href="#cb17-75" aria-hidden="true" tabindex="-1"></a>                      <span class="at">limits =</span> <span class="fu">c</span>(namen, zu_wenig), <span class="at">name =</span> legende) <span class="sc">+</span></span>
+<span id="cb17-76"><a href="#cb17-76" aria-hidden="true" tabindex="-1"></a>    <span class="fu">coord_sf</span>(<span class="at">crs =</span> <span class="fu">st_crs</span>(<span class="dv">2056</span>), <span class="at">datum =</span> <span class="cn">NA</span>) <span class="sc">+</span></span>
+<span id="cb17-77"><a href="#cb17-77" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Legende: Titel mit Grösse und Einheit oben, 5 Klassen und «zu wenig Daten» darunter</span></span>
+<span id="cb17-78"><a href="#cb17-78" aria-hidden="true" tabindex="-1"></a>    <span class="fu">guides</span>(<span class="at">fill =</span> <span class="fu">guide_legend</span>(<span class="at">nrow =</span> <span class="dv">1</span>, <span class="at">label.position =</span> <span class="st">"bottom"</span>, <span class="at">title.position =</span> <span class="st">"top"</span>, <span class="at">title.hjust =</span> <span class="fl">0.5</span>,</span>
+<span id="cb17-79"><a href="#cb17-79" aria-hidden="true" tabindex="-1"></a>                               <span class="at">keywidth =</span> <span class="fu">unit</span>(<span class="fl">1.1</span>, <span class="st">"cm"</span>), <span class="at">keyheight =</span> <span class="fu">unit</span>(<span class="fl">0.3</span>, <span class="st">"cm"</span>))) <span class="sc">+</span></span>
+<span id="cb17-80"><a href="#cb17-80" aria-hidden="true" tabindex="-1"></a>    <span class="fu">theme_bericht</span>() <span class="sc">+</span></span>
+<span id="cb17-81"><a href="#cb17-81" aria-hidden="true" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">axis.text =</span> <span class="fu">element_blank</span>(), <span class="at">axis.title =</span> <span class="fu">element_blank</span>(), <span class="at">panel.grid =</span> <span class="fu">element_blank</span>(),</span>
+<span id="cb17-82"><a href="#cb17-82" aria-hidden="true" tabindex="-1"></a>          <span class="at">legend.position =</span> <span class="st">"bottom"</span>, <span class="at">legend.text =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="fl">7.5</span>),</span>
+<span id="cb17-83"><a href="#cb17-83" aria-hidden="true" tabindex="-1"></a>          <span class="at">legend.title =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">8</span>, <span class="at">color =</span> <span class="st">"grey25"</span>),</span>
+<span id="cb17-84"><a href="#cb17-84" aria-hidden="true" tabindex="-1"></a>          <span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">size =</span> <span class="dv">9</span>, <span class="at">face =</span> <span class="st">"bold"</span>, <span class="at">hjust =</span> <span class="fl">0.5</span>)) <span class="sc">+</span></span>
+<span id="cb17-85"><a href="#cb17-85" aria-hidden="true" tabindex="-1"></a>    <span class="fu">labs</span>(<span class="at">title =</span> titel)</span>
+<span id="cb17-86"><a href="#cb17-86" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-87"><a href="#cb17-87" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (mit_massstab) {</span>
+<span id="cb17-88"><a href="#cb17-88" aria-hidden="true" tabindex="-1"></a>    abb <span class="ot">&lt;-</span> abb <span class="sc">+</span> <span class="fu">massstab_nordpfeil</span>(<span class="at">x =</span> bb[<span class="st">"xmax"</span>] <span class="sc">-</span> <span class="dv">24000</span>, <span class="at">y =</span> bb[<span class="st">"ymin"</span>] <span class="sc">+</span> <span class="dv">2000</span>, <span class="at">laenge =</span> <span class="dv">10</span>, <span class="at">mitte =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb17-89"><a href="#cb17-89" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb17-90"><a href="#cb17-90" aria-hidden="true" tabindex="-1"></a>  abb</span>
+<span id="cb17-91"><a href="#cb17-91" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb17-92"><a href="#cb17-92" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-93"><a href="#cb17-93" aria-hidden="true" tabindex="-1"></a><span class="co"># 4. Beide Karten nebeneinander, je ein Farbton</span></span>
+<span id="cb17-94"><a href="#cb17-94" aria-hidden="true" tabindex="-1"></a>karte_cc <span class="ot">&lt;-</span> <span class="fu">karte_zeichnen</span>(cc_hex, <span class="st">"Korrigierte Punkte AS18"</span>, <span class="st">"Anteil korrigierter Punkte pro Sechseck [%]"</span>, <span class="st">"&lt; 50</span><span class="sc">\n</span><span class="st">Punkte"</span>,</span>
+<span id="cb17-95"><a href="#cb17-95" aria-hidden="true" tabindex="-1"></a>                           <span class="fu">c</span>(<span class="st">"#EFF3FF"</span>, <span class="st">"#BDD7E7"</span>, <span class="st">"#6BAED6"</span>, <span class="st">"#2171B5"</span>), <span class="cn">TRUE</span>)   <span class="co"># ColorBrewer Blues, 4 Stufen</span></span>
+<span id="cb17-96"><a href="#cb17-96" aria-hidden="true" tabindex="-1"></a>karte_ue <span class="ot">&lt;-</span> <span class="fu">karte_zeichnen</span>(wechsel_hex, <span class="st">"Geänderte Übergänge AS09 → AS18"</span>, <span class="st">"Anteil geänderter Wechsel pro Sechseck [%]"</span>, <span class="st">"&lt; 50</span><span class="sc">\n</span><span class="st">Wechs."</span>,</span>
+<span id="cb17-97"><a href="#cb17-97" aria-hidden="true" tabindex="-1"></a>                           <span class="fu">c</span>(<span class="st">"#E6F4F2"</span>, <span class="st">"#97CBC4"</span>, akzent, <span class="st">"#00635C"</span>), <span class="cn">TRUE</span>)   <span class="co"># Türkis um die Akzentfarbe</span></span>
+<span id="cb17-98"><a href="#cb17-98" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-99"><a href="#cb17-99" aria-hidden="true" tabindex="-1"></a><span class="co"># Abstand zwischen den Karten, damit die Legenden getrennt sind</span></span>
+<span id="cb17-100"><a href="#cb17-100" aria-hidden="true" tabindex="-1"></a>abb_karte <span class="ot">&lt;-</span> karte_cc <span class="sc">+</span> <span class="fu">plot_spacer</span>() <span class="sc">+</span> karte_ue <span class="sc">+</span></span>
+<span id="cb17-101"><a href="#cb17-101" aria-hidden="true" tabindex="-1"></a>  <span class="fu">plot_layout</span>(<span class="at">widths =</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="fl">0.12</span>, <span class="dv">1</span>)) <span class="sc">+</span></span>
+<span id="cb17-102"><a href="#cb17-102" aria-hidden="true" tabindex="-1"></a>  <span class="fu">plot_annotation</span>(</span>
+<span id="cb17-103"><a href="#cb17-103" aria-hidden="true" tabindex="-1"></a>    <span class="at">title    =</span> <span class="st">"Viele Korrekturen im Luzerner Mittelland, wenige geänderte Übergänge im Aargau"</span>,</span>
+<span id="cb17-104"><a href="#cb17-104" aria-hidden="true" tabindex="-1"></a>    <span class="at">caption  =</span> <span class="fu">fusszeile</span>(<span class="st">"Arealstatistik vor und nach Revision 4 (BFS); swissBOUNDARIES3D (©swisstopo)"</span>),</span>
+<span id="cb17-105"><a href="#cb17-105" aria-hidden="true" tabindex="-1"></a>    <span class="at">theme    =</span> <span class="fu">theme_bericht</span>() <span class="sc">+</span></span>
+<span id="cb17-106"><a href="#cb17-106" aria-hidden="true" tabindex="-1"></a>      <span class="fu">theme</span>(<span class="at">plot.title =</span> <span class="fu">element_text</span>(<span class="at">margin =</span> <span class="fu">margin</span>(<span class="at">b =</span> <span class="dv">14</span>))))   <span class="co"># Abstand, weil Untertitel fehlt</span></span>
+<span id="cb17-107"><a href="#cb17-107" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb17-108"><a href="#cb17-108" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(abb_karte)</span>
+<span id="cb17-109"><a href="#cb17-109" aria-hidden="true" tabindex="-1"></a><span class="fu">speichern</span>(abb_karte, <span class="st">"revision_karte_hex.png"</span>, <span class="at">hoehe =</span> <span class="fl">8.8</span>)</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div id="fig-karte-hex" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-karte-hex-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="03_raum_files/figure-html/fig-karte-hex-1.png" class="img-fluid figure-img" width="604">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-karte-hex-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;7.3: Korrekturen 2018 und geänderte Übergänge AS09 → AS18 pro Sechseck von 5 km
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Ergebnis:</p>
+<ul>
+<li><strong>Links (Korrekturen):</strong> Hohe Anteile liegen vor allem im Luzerner Mittelland, in Basel und in Teilen von Baselland. Tief ist es im Aargau, im Jura und im hügeligen Süden von Luzern. Auch innerhalb eines Kantons gibt es grosse Unterschiede: Luzern ist im Norden dunkel und im Süden hell.</li>
+<li><strong>Rechts (Übergänge):</strong> Hier ist der Aargau fast durchgehend hell und hebt sich klar von seinen Nachbarn ab. In den übrigen Kantonen wechseln helle und dunkle Flecken, ohne dass ein Kanton als Ganzes auffällt.</li>
+</ul>
+<p><strong>Aussage zu den räumlichen Mustern</strong></p>
+<ul>
+<li><strong>Korrekturen:</strong> Die Kantone liegen unterschiedlich hoch (BS, BL und LU eher hoch, AG und JU eher tief). Innerhalb eines Kantons gibt es aber grosse Unterschiede (z. B. LU im Norden hoch, im Süden tief).</li>
+<li><strong>Übergänge:</strong> Hier fällt nur der Aargau heraus (<a href="#fig-gruppen" class="quarto-xref">Abbildung&nbsp;<span>7.2</span></a>, <a href="#fig-karte-hex" class="quarto-xref">Abbildung&nbsp;<span>7.3</span></a>).</li>
+<li><strong>Einschränkung:</strong> Woran die Unterschiede zwischen den Kantonen liegen, lässt sich mit diesen Daten nicht sagen (z. B. Ersterhebung, Vorgehen bei der Revision oder Landschaft).</li>
+</ul>
+</section>
+<section id="was-wird-wo-korrigiert" class="level2">
+<h2 class="anchored" data-anchor-id="was-wird-wo-korrigiert">Was wird wo korrigiert?</h2>
+<p>Welche Korrekturen sind je nach Hangneigung und Bauzone typisch? Für alle Punkte, deren CC 2018 durch die Revision geändert wurde, zeigt die Grafik, von welcher Hauptkategorie zu welcher korrigiert wurde. Gezeigt werden die vier wichtigsten Arten. Acker ↔︎ Grünland und Wald ↔︎ Grünland fassen beide Richtungen zusammen, alle anderen sind unter «übrige» zusammengefasst. «Grünland → Grünland» heisst: Die CC wurde innerhalb derselben Hauptkategorie geändert.</p>
+<p>Der Mosaikplot zeigt drei Dimensionen: Hangneigung, Bauzone und Art der Korrektur. Die Fläche wird schrittweise geteilt, jedes Feld ist so gross wie seine Anzahl Korrekturen:</p>
+<ol type="1">
+<li><strong>Säulen:</strong> Hangneigung, Breite = Anzahl Korrekturen. 0–5° und 5–10° sind zusammengefasst, weil Rate (4.1 %) und Zusammensetzung fast gleich sind. Ab 20° ist ebenfalls zusammengefasst.</li>
+<li><strong>Blöcke:</strong> jede Säule geteilt in «in Bauzone» (oben) und «ausserhalb» (unten), Höhe = Anteil an den Korrekturen der Säule.</li>
+<li><strong>Felder:</strong> jeder Block geteilt nach Art der Korrektur, Breite = Anteil im Block.</li>
+<li><strong>Zahl unter der Säule:</strong> Anteil der Punkte der Neigungsklasse, die korrigiert wurden.</li>
+</ol>
+<p>In den Feldern stehen keine Prozente, nur die Namen der grossen Felder. Die Säule ab 20° ist schmal, weil dort nur wenige Korrekturen liegen. Ihre zwei häufigsten Arten ausserhalb der Bauzone (Wald ↔︎ Grünland, Grünland → Grünland) stehen im Text unten und nicht in der Grafik, damit die Grafik symmetrisch und ruhig bleibt. Eine Variante mit der Fläche (alle Punkte) als Säulenbreite wurde verworfen: Die Säule ab 20° wäre breiter, aber die Grösse eines Felds zeigte nicht mehr die Anzahl Korrekturen.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>blau_d   <span class="ot">&lt;-</span> <span class="st">"#08519C"</span>   <span class="co"># Blautöne wie in den übrigen Grafiken</span></span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>blau_h   <span class="ot">&lt;-</span> <span class="st">"#6BAED6"</span></span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Hauptkategorie aus der ersten Ziffer der CC</span></span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>hk <span class="ot">&lt;-</span> <span class="cf">function</span>(cc) {</span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">case_when</span>(</span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>    cc <span class="sc">%/%</span> <span class="dv">10</span> <span class="sc">==</span> <span class="dv">1</span> <span class="sc">~</span> <span class="st">"Wald"</span>,</span>
+<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a>    cc <span class="sc">%/%</span> <span class="dv">10</span> <span class="sc">==</span> <span class="dv">2</span> <span class="sc">~</span> <span class="st">"Ackerland"</span>,</span>
+<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a>    cc <span class="sc">%/%</span> <span class="dv">10</span> <span class="sc">==</span> <span class="dv">3</span> <span class="sc">~</span> <span class="st">"Grünland"</span>,</span>
+<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a>    cc <span class="sc">%/%</span> <span class="dv">10</span> <span class="sc">==</span> <span class="dv">4</span> <span class="sc">~</span> <span class="st">"Feuchtgebiete"</span>,</span>
+<span id="cb18-11"><a href="#cb18-11" aria-hidden="true" tabindex="-1"></a>    cc <span class="sc">%/%</span> <span class="dv">10</span> <span class="sc">==</span> <span class="dv">5</span> <span class="sc">~</span> <span class="st">"Siedlung"</span>,</span>
+<span id="cb18-12"><a href="#cb18-12" aria-hidden="true" tabindex="-1"></a>    cc <span class="sc">%/%</span> <span class="dv">10</span> <span class="sc">==</span> <span class="dv">6</span> <span class="sc">~</span> <span class="st">"übrige Flächen"</span></span>
+<span id="cb18-13"><a href="#cb18-13" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb18-14"><a href="#cb18-14" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb18-15"><a href="#cb18-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-16"><a href="#cb18-16" aria-hidden="true" tabindex="-1"></a>arten <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"Acker ↔ Grünland"</span>, <span class="st">"Siedlung → Siedlung"</span>, <span class="st">"Grünland → Grünland"</span>, <span class="st">"Wald ↔ Grünland"</span>, <span class="st">"übrige"</span>)</span>
+<span id="cb18-17"><a href="#cb18-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-18"><a href="#cb18-18" aria-hidden="true" tabindex="-1"></a><span class="co"># Alle Punkte 2018 mit drei Neigungsklassen</span></span>
+<span id="cb18-19"><a href="#cb18-19" aria-hidden="true" tabindex="-1"></a>punkte_2018 <span class="ot">&lt;-</span> uebergaenge <span class="sc">|&gt;</span></span>
+<span id="cb18-20"><a href="#cb18-20" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(periode <span class="sc">==</span> <span class="st">"AS09 → AS18"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb18-21"><a href="#cb18-21" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">neigung_3 =</span> <span class="fu">factor</span>(<span class="fu">case_when</span>(neigung <span class="sc">&lt;</span> <span class="dv">10</span> <span class="sc">~</span> <span class="st">"0–10°"</span>,</span>
+<span id="cb18-22"><a href="#cb18-22" aria-hidden="true" tabindex="-1"></a>                                      neigung <span class="sc">&lt;</span> <span class="dv">20</span> <span class="sc">~</span> <span class="st">"10–20°"</span>,</span>
+<span id="cb18-23"><a href="#cb18-23" aria-hidden="true" tabindex="-1"></a>                                      <span class="cn">TRUE</span>         <span class="sc">~</span> <span class="st">"≥ 20°"</span>),</span>
+<span id="cb18-24"><a href="#cb18-24" aria-hidden="true" tabindex="-1"></a>                            <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"0–10°"</span>, <span class="st">"10–20°"</span>, <span class="st">"≥ 20°"</span>)),</span>
+<span id="cb18-25"><a href="#cb18-25" aria-hidden="true" tabindex="-1"></a>         <span class="at">bauzone   =</span> <span class="fu">factor</span>(bauzone, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"ausserhalb Bauzone"</span>, <span class="st">"in Bauzone"</span>)))</span>
+<span id="cb18-26"><a href="#cb18-26" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-27"><a href="#cb18-27" aria-hidden="true" tabindex="-1"></a>korrekturen <span class="ot">&lt;-</span> punkte_2018 <span class="sc">|&gt;</span></span>
+<span id="cb18-28"><a href="#cb18-28" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(nach_o <span class="sc">!=</span> nach_r) <span class="sc">|&gt;</span>                       <span class="co"># CC 2018 vor und nach Revision verschieden</span></span>
+<span id="cb18-29"><a href="#cb18-29" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">korrektur =</span> <span class="fu">paste</span>(<span class="fu">hk</span>(nach_o), <span class="st">"→"</span>, <span class="fu">hk</span>(nach_r)),</span>
+<span id="cb18-30"><a href="#cb18-30" aria-hidden="true" tabindex="-1"></a>         <span class="at">korrektur =</span> <span class="fu">case_when</span>(</span>
+<span id="cb18-31"><a href="#cb18-31" aria-hidden="true" tabindex="-1"></a>           korrektur <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">"Ackerland → Grünland"</span>, <span class="st">"Grünland → Ackerland"</span>) <span class="sc">~</span> <span class="st">"Acker ↔ Grünland"</span>,</span>
+<span id="cb18-32"><a href="#cb18-32" aria-hidden="true" tabindex="-1"></a>           korrektur <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">"Wald → Grünland"</span>, <span class="st">"Grünland → Wald"</span>)           <span class="sc">~</span> <span class="st">"Wald ↔ Grünland"</span>,</span>
+<span id="cb18-33"><a href="#cb18-33" aria-hidden="true" tabindex="-1"></a>           korrektur <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">"Siedlung → Siedlung"</span>, <span class="st">"Grünland → Grünland"</span>)   <span class="sc">~</span> korrektur,</span>
+<span id="cb18-34"><a href="#cb18-34" aria-hidden="true" tabindex="-1"></a>           <span class="cn">TRUE</span>                                                             <span class="sc">~</span> <span class="st">"übrige"</span>),</span>
+<span id="cb18-35"><a href="#cb18-35" aria-hidden="true" tabindex="-1"></a>         <span class="at">korrektur =</span> <span class="fu">factor</span>(korrektur, <span class="at">levels =</span> arten))</span>
+<span id="cb18-36"><a href="#cb18-36" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-37"><a href="#cb18-37" aria-hidden="true" tabindex="-1"></a><span class="co"># 1. Säulen: Breite = Anzahl Korrekturen, dazu Anteil korrigierter Punkte</span></span>
+<span id="cb18-38"><a href="#cb18-38" aria-hidden="true" tabindex="-1"></a>luecke <span class="ot">&lt;-</span> <span class="fl">0.012</span>                                     <span class="co"># Abstand zwischen den Säulen</span></span>
+<span id="cb18-39"><a href="#cb18-39" aria-hidden="true" tabindex="-1"></a>spalten <span class="ot">&lt;-</span> korrekturen <span class="sc">|&gt;</span></span>
+<span id="cb18-40"><a href="#cb18-40" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(neigung_3, <span class="at">name =</span> <span class="st">"korr"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb18-41"><a href="#cb18-41" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(<span class="fu">count</span>(punkte_2018, neigung_3, <span class="at">name =</span> <span class="st">"alle"</span>), <span class="at">by =</span> <span class="st">"neigung_3"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb18-42"><a href="#cb18-42" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">rate =</span> <span class="dv">100</span> <span class="sc">*</span> korr <span class="sc">/</span> alle,</span>
+<span id="cb18-43"><a href="#cb18-43" aria-hidden="true" tabindex="-1"></a>         <span class="at">x1 =</span> <span class="fu">cumsum</span>(korr) <span class="sc">/</span> <span class="fu">sum</span>(korr),             <span class="co"># rechte Kante (0 bis 1)</span></span>
+<span id="cb18-44"><a href="#cb18-44" aria-hidden="true" tabindex="-1"></a>         <span class="at">x0 =</span> <span class="fu">lag</span>(x1, <span class="at">default =</span> <span class="dv">0</span>))                 <span class="co"># linke Kante = rechte Kante davor</span></span>
+<span id="cb18-45"><a href="#cb18-45" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-46"><a href="#cb18-46" aria-hidden="true" tabindex="-1"></a><span class="co"># 2. Blöcke: Höhe = Anteil Bauzone / ausserhalb an den Korrekturen der Säule</span></span>
+<span id="cb18-47"><a href="#cb18-47" aria-hidden="true" tabindex="-1"></a>bloecke <span class="ot">&lt;-</span> korrekturen <span class="sc">|&gt;</span></span>
+<span id="cb18-48"><a href="#cb18-48" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(neigung_3, bauzone, <span class="at">name =</span> <span class="st">"n_block"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb18-49"><a href="#cb18-49" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(neigung_3) <span class="sc">|&gt;</span></span>
+<span id="cb18-50"><a href="#cb18-50" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">y1 =</span> <span class="fu">cumsum</span>(n_block) <span class="sc">/</span> <span class="fu">sum</span>(n_block),</span>
+<span id="cb18-51"><a href="#cb18-51" aria-hidden="true" tabindex="-1"></a>         <span class="at">y0 =</span> <span class="fu">lag</span>(y1, <span class="at">default =</span> <span class="dv">0</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb18-52"><a href="#cb18-52" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ungroup</span>()</span>
+<span id="cb18-53"><a href="#cb18-53" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-54"><a href="#cb18-54" aria-hidden="true" tabindex="-1"></a><span class="co"># 3. Felder: Breite = Anteil der Korrekturart im Block</span></span>
+<span id="cb18-55"><a href="#cb18-55" aria-hidden="true" tabindex="-1"></a>felder <span class="ot">&lt;-</span> korrekturen <span class="sc">|&gt;</span></span>
+<span id="cb18-56"><a href="#cb18-56" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(neigung_3, bauzone, korrektur) <span class="sc">|&gt;</span></span>
+<span id="cb18-57"><a href="#cb18-57" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(<span class="fu">select</span>(spalten, neigung_3, x0, x1), <span class="at">by =</span> <span class="st">"neigung_3"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb18-58"><a href="#cb18-58" aria-hidden="true" tabindex="-1"></a>  <span class="fu">left_join</span>(<span class="fu">select</span>(bloecke, neigung_3, bauzone, y0, y1), <span class="at">by =</span> <span class="fu">c</span>(<span class="st">"neigung_3"</span>, <span class="st">"bauzone"</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb18-59"><a href="#cb18-59" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(neigung_3, bauzone) <span class="sc">|&gt;</span></span>
+<span id="cb18-60"><a href="#cb18-60" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(korrektur, <span class="at">.by_group =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb18-61"><a href="#cb18-61" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">anteil =</span> <span class="dv">100</span> <span class="sc">*</span> n <span class="sc">/</span> <span class="fu">sum</span>(n),</span>
+<span id="cb18-62"><a href="#cb18-62" aria-hidden="true" tabindex="-1"></a>         <span class="at">a1 =</span> <span class="fu">cumsum</span>(n) <span class="sc">/</span> <span class="fu">sum</span>(n),</span>
+<span id="cb18-63"><a href="#cb18-63" aria-hidden="true" tabindex="-1"></a>         <span class="at">a0 =</span> <span class="fu">lag</span>(a1, <span class="at">default =</span> <span class="dv">0</span>),</span>
+<span id="cb18-64"><a href="#cb18-64" aria-hidden="true" tabindex="-1"></a>         <span class="at">xa =</span> x0 <span class="sc">+</span> luecke <span class="sc">/</span> <span class="dv">2</span> <span class="sc">+</span> (x1 <span class="sc">-</span> x0 <span class="sc">-</span> luecke) <span class="sc">*</span> a0,</span>
+<span id="cb18-65"><a href="#cb18-65" aria-hidden="true" tabindex="-1"></a>         <span class="at">xb =</span> x0 <span class="sc">+</span> luecke <span class="sc">/</span> <span class="dv">2</span> <span class="sc">+</span> (x1 <span class="sc">-</span> x0 <span class="sc">-</span> luecke) <span class="sc">*</span> a1) <span class="sc">|&gt;</span></span>
+<span id="cb18-66"><a href="#cb18-66" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ungroup</span>()</span>
+<span id="cb18-67"><a href="#cb18-67" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-68"><a href="#cb18-68" aria-hidden="true" tabindex="-1"></a><span class="co"># Namen nur in Feldern, die gross genug sind</span></span>
+<span id="cb18-69"><a href="#cb18-69" aria-hidden="true" tabindex="-1"></a>namen <span class="ot">&lt;-</span> felder <span class="sc">|&gt;</span></span>
+<span id="cb18-70"><a href="#cb18-70" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(xb <span class="sc">-</span> xa <span class="sc">&gt;</span> <span class="fl">0.2</span>, y1 <span class="sc">-</span> y0 <span class="sc">&gt;</span> <span class="fl">0.12</span>) <span class="sc">|&gt;</span></span>
+<span id="cb18-71"><a href="#cb18-71" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">farbe =</span> <span class="fu">if_else</span>(korrektur <span class="sc">%in%</span> <span class="fu">c</span>(<span class="st">"Acker ↔ Grünland"</span>, <span class="st">"Siedlung → Siedlung"</span>), <span class="st">"white"</span>, <span class="st">"grey15"</span>))</span>
+<span id="cb18-72"><a href="#cb18-72" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-73"><a href="#cb18-73" aria-hidden="true" tabindex="-1"></a><span class="co"># Hinweis neben der schmalen Säule ab 20°: die zwei häufigsten Arten ausserhalb der Bauzone</span></span>
+<span id="cb18-74"><a href="#cb18-74" aria-hidden="true" tabindex="-1"></a>steil <span class="ot">&lt;-</span> felder <span class="sc">|&gt;</span></span>
+<span id="cb18-75"><a href="#cb18-75" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(neigung_3 <span class="sc">==</span> <span class="st">"≥ 20°"</span>, bauzone <span class="sc">==</span> <span class="st">"ausserhalb Bauzone"</span>, korrektur <span class="sc">!=</span> <span class="st">"übrige"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb18-76"><a href="#cb18-76" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(anteil)) <span class="sc">|&gt;</span></span>
+<span id="cb18-77"><a href="#cb18-77" aria-hidden="true" tabindex="-1"></a>  <span class="fu">head</span>(<span class="dv">2</span>)</span>
+<span id="cb18-78"><a href="#cb18-78" aria-hidden="true" tabindex="-1"></a>steil_text <span class="ot">&lt;-</span> <span class="fu">paste0</span>(<span class="st">"ab 20°, ausserhalb:</span><span class="sc">\n</span><span class="st">"</span>,</span>
+<span id="cb18-79"><a href="#cb18-79" aria-hidden="true" tabindex="-1"></a>                     <span class="fu">paste0</span>(steil<span class="sc">$</span>korrektur, <span class="st">" "</span>, <span class="fu">round</span>(steil<span class="sc">$</span>anteil), <span class="st">" %"</span>, <span class="at">collapse =</span> <span class="st">"</span><span class="sc">\n</span><span class="st">"</span>))</span>
+<span id="cb18-80"><a href="#cb18-80" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-81"><a href="#cb18-81" aria-hidden="true" tabindex="-1"></a>abb_neigung <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(felder) <span class="sc">+</span></span>
+<span id="cb18-82"><a href="#cb18-82" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_rect</span>(<span class="fu">aes</span>(<span class="at">xmin =</span> xa, <span class="at">xmax =</span> xb, <span class="at">ymin =</span> y0, <span class="at">ymax =</span> y1, <span class="at">fill =</span> korrektur), <span class="at">color =</span> <span class="st">"white"</span>, <span class="at">linewidth =</span> <span class="fl">0.5</span>) <span class="sc">+</span></span>
+<span id="cb18-83"><a href="#cb18-83" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_text</span>(<span class="at">data =</span> namen, <span class="fu">aes</span>(<span class="at">x =</span> (xa <span class="sc">+</span> xb) <span class="sc">/</span> <span class="dv">2</span>, <span class="at">y =</span> (y0 <span class="sc">+</span> y1) <span class="sc">/</span> <span class="dv">2</span>, <span class="at">label =</span> korrektur, <span class="at">color =</span> farbe), <span class="at">size =</span> schrift) <span class="sc">+</span></span>
+<span id="cb18-84"><a href="#cb18-84" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_color_identity</span>() <span class="sc">+</span></span>
+<span id="cb18-85"><a href="#cb18-85" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_fill_manual</span>(<span class="at">values =</span> <span class="fu">c</span>(<span class="st">"Acker ↔ Grünland"</span> <span class="ot">=</span> akzent, <span class="st">"Siedlung → Siedlung"</span> <span class="ot">=</span> blau_d,</span>
+<span id="cb18-86"><a href="#cb18-86" aria-hidden="true" tabindex="-1"></a>                               <span class="st">"Grünland → Grünland"</span> <span class="ot">=</span> blau_h, <span class="st">"Wald ↔ Grünland"</span> <span class="ot">=</span> <span class="st">"#A8D5CF"</span>,</span>
+<span id="cb18-87"><a href="#cb18-87" aria-hidden="true" tabindex="-1"></a>                               <span class="st">"übrige"</span> <span class="ot">=</span> <span class="st">"#DDDDDD"</span>),</span>
+<span id="cb18-88"><a href="#cb18-88" aria-hidden="true" tabindex="-1"></a>                    <span class="at">name =</span> <span class="cn">NULL</span>) <span class="sc">+</span></span>
+<span id="cb18-89"><a href="#cb18-89" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_x_continuous</span>(<span class="at">breaks =</span> (spalten<span class="sc">$</span>x0 <span class="sc">+</span> spalten<span class="sc">$</span>x1) <span class="sc">/</span> <span class="dv">2</span>,</span>
+<span id="cb18-90"><a href="#cb18-90" aria-hidden="true" tabindex="-1"></a>                     <span class="at">labels =</span> <span class="fu">paste0</span>(spalten<span class="sc">$</span>neigung_3, <span class="st">"</span><span class="sc">\n</span><span class="st">"</span>, <span class="fu">zahl</span>(spalten<span class="sc">$</span>rate), <span class="st">" %"</span>),</span>
+<span id="cb18-91"><a href="#cb18-91" aria-hidden="true" tabindex="-1"></a>                     <span class="at">expand =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">0</span>)) <span class="sc">+</span></span>
+<span id="cb18-92"><a href="#cb18-92" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Blöcke als y-Achse beschriften</span></span>
+<span id="cb18-93"><a href="#cb18-93" aria-hidden="true" tabindex="-1"></a>  <span class="fu">scale_y_continuous</span>(<span class="at">breaks =</span> <span class="fu">c</span>(<span class="fl">0.4</span>, <span class="fl">0.92</span>), <span class="at">labels =</span> <span class="fu">c</span>(<span class="st">"ausserhalb</span><span class="sc">\n</span><span class="st">Bauzone"</span>, <span class="st">"in</span><span class="sc">\n</span><span class="st">Bauzone"</span>),</span>
+<span id="cb18-94"><a href="#cb18-94" aria-hidden="true" tabindex="-1"></a>                     <span class="at">expand =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">0</span>)) <span class="sc">+</span></span>
+<span id="cb18-95"><a href="#cb18-95" aria-hidden="true" tabindex="-1"></a>  <span class="fu">coord_cartesian</span>(<span class="at">clip =</span> <span class="st">"off"</span>) <span class="sc">+</span></span>
+<span id="cb18-96"><a href="#cb18-96" aria-hidden="true" tabindex="-1"></a>  <span class="fu">guides</span>(<span class="at">fill =</span> <span class="fu">guide_legend</span>(<span class="at">nrow =</span> <span class="dv">2</span>, <span class="at">byrow =</span> <span class="cn">TRUE</span>)) <span class="sc">+</span></span>
+<span id="cb18-97"><a href="#cb18-97" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme_bericht</span>() <span class="sc">+</span></span>
+<span id="cb18-98"><a href="#cb18-98" aria-hidden="true" tabindex="-1"></a>  <span class="fu">theme</span>(<span class="at">panel.grid =</span> <span class="fu">element_blank</span>(), <span class="at">legend.position =</span> <span class="st">"bottom"</span>,</span>
+<span id="cb18-99"><a href="#cb18-99" aria-hidden="true" tabindex="-1"></a>        <span class="at">legend.margin =</span> <span class="fu">margin</span>(<span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>),</span>
+<span id="cb18-100"><a href="#cb18-100" aria-hidden="true" tabindex="-1"></a>        <span class="at">axis.text.y =</span> <span class="fu">element_text</span>(<span class="at">lineheight =</span> <span class="fl">0.9</span>, <span class="at">hjust =</span> <span class="dv">1</span>),</span>
+<span id="cb18-101"><a href="#cb18-101" aria-hidden="true" tabindex="-1"></a>        <span class="at">axis.title.x =</span> <span class="fu">element_text</span>(<span class="at">hjust =</span> <span class="fl">0.14</span>, <span class="at">margin =</span> <span class="fu">margin</span>(<span class="at">t =</span> <span class="dv">6</span>)),   <span class="co"># mittig unter der ganzen Grafik</span></span>
+<span id="cb18-102"><a href="#cb18-102" aria-hidden="true" tabindex="-1"></a>        <span class="at">legend.box.margin =</span> <span class="fu">margin</span>(<span class="dv">0</span>, <span class="dv">60</span>, <span class="dv">0</span>, <span class="dv">0</span>),                           <span class="co"># Legende ebenfalls mittig</span></span>
+<span id="cb18-103"><a href="#cb18-103" aria-hidden="true" tabindex="-1"></a>        <span class="at">plot.margin =</span> <span class="fu">margin</span>(<span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>, <span class="dv">5</span>)) <span class="sc">+</span></span>
+<span id="cb18-104"><a href="#cb18-104" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">title =</span> <span class="st">"Am häufigsten wird im Flachland Acker ↔ Grünland korrigiert,</span><span class="sc">\n</span><span class="st">in der Bauzone meist innerhalb der Siedlung"</span>,</span>
+<span id="cb18-105"><a href="#cb18-105" aria-hidden="true" tabindex="-1"></a>       <span class="at">subtitle =</span> <span class="st">"Korrekturen in AS18 (CC vor ≠ nach Revision)</span><span class="sc">\n</span><span class="st">Fläche eines Felds = Anzahl Korrekturen"</span>,</span>
+<span id="cb18-106"><a href="#cb18-106" aria-hidden="true" tabindex="-1"></a>       <span class="at">x =</span> <span class="st">"Hangneigung (Breite = Anzahl Korrekturen; Zahl = Anteil korrigierter Punkte)"</span>, <span class="at">y =</span> <span class="cn">NULL</span>,</span>
+<span id="cb18-107"><a href="#cb18-107" aria-hidden="true" tabindex="-1"></a>       <span class="at">caption =</span> <span class="fu">fusszeile</span>(<span class="st">"Arealstatistik vor und nach Revision 4 (BFS); DHM25 (©swisstopo); Bauzonen (ARE)"</span>))</span>
+<span id="cb18-108"><a href="#cb18-108" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb18-109"><a href="#cb18-109" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(abb_neigung)</span>
+<span id="cb18-110"><a href="#cb18-110" aria-hidden="true" tabindex="-1"></a><span class="fu">speichern</span>(abb_neigung, <span class="st">"revision_korrektur_neigung.png"</span>, <span class="at">hoehe =</span> <span class="dv">11</span>)</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div id="fig-korrektur-neigung" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-korrektur-neigung-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="03_raum_files/figure-html/fig-korrektur-neigung-1.png" class="img-fluid figure-img" width="604">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-korrektur-neigung-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;7.4: Korrekturen 2018 nach Hangneigung, Bauzone und Art der Korrektur (Hauptkategorie vor → nach Revision)
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Ergebnis:</p>
+<ul>
+<li><strong>Häufigkeit:</strong> Im flachen Gelände (0–10°) wurden 4.1 % der Punkte korrigiert, ab 20° nur 1.3 %. Weil steiles Gelände zudem klein ist, liegen dort nur 7 % aller Korrekturen (schmale Säule).</li>
+<li><strong>In der Bauzone</strong> sind in allen Neigungsklassen drei Viertel bis vier Fünftel der Korrekturen «Siedlung → Siedlung» (74–81 %). Es geht um Details innerhalb der Siedlung.</li>
+<li><strong>Ausserhalb der Bauzone im Flachland</strong> sind 61 % der Korrekturen Acker ↔︎ Grünland. Es geht also vor allem um die Unterscheidung von Acker und Wiese.</li>
+<li><strong>Ausserhalb mit zunehmender Neigung</strong> nimmt Acker ↔︎ Grünland ab (10–20°: 33 %). Ab 20° dominieren Wald ↔︎ Grünland (31 %) und Grünland → Grünland (29 %). An steilen Hängen wird also vor allem am Waldrand und bei der Art des Grünlands korrigiert.</li>
+<li><strong>Bauzone:</strong> Ihr Anteil an den Korrekturen sinkt mit der Neigung (0–10°: 23 %, ab 20°: 5 %).</li>
+</ul>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Anteil «Siedlung → Siedlung» an den Korrekturen in der Bauzone</span></span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>siedlung_bauzone <span class="ot">&lt;-</span> korrekturen <span class="sc">|&gt;</span></span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(bauzone <span class="sc">==</span> <span class="st">"in Bauzone"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">anteil =</span> <span class="dv">100</span> <span class="sc">*</span> <span class="fu">sum</span>(korrektur <span class="sc">==</span> <span class="st">"Siedlung → Siedlung"</span>) <span class="sc">/</span> <span class="fu">n</span>()) <span class="sc">|&gt;</span></span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">pull</span>(anteil)</span></code></pre></div><button title="In die Zwischenablage kopieren" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>In der Bauzone sind 80 % der Korrekturen «Siedlung → Siedlung», bleiben also in derselben Hauptkategorie. Das erklärt, warum in der Bauzone viel korrigiert wird, sich aber wenige Übergänge ändern (<a href="#fig-gruppen" class="quarto-xref">Abbildung&nbsp;<span>7.2</span></a>).</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Kopiert");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Kopiert");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../analysis/02_matrizen.html" class="pagination-link" aria-label="02_matrizen">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">02_matrizen</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../analysis/04b_kohlenstoff_lookup.html" class="pagination-link" aria-label="04b_kohlenstoff_lookup">
+        <span class="nav-page-text"><span class="chapter-title">04b_kohlenstoff_lookup</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

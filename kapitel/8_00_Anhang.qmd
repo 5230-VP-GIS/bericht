@@ -64,23 +64,23 @@ knitr::kable(flugjahr, digits = 1)
 
 ### Exploration {#sec-anhang-exploration .unnumbered}
 
-![Korrigierte Punkte pro Erhebung und Stufe der {{< acr NOAS04 >}}: oben alle Abweichungen, unten nur die Erhebung, in der ein Punkt zum ersten Mal abweicht](kapitel/images/Revision/exploration_revidierte_punkte.png){#fig-anhang-punkte width="15cm"}
+![Korrigierte Punkte pro Erhebung und Stufe der {{< acr NOAS04 >}}: oben alle Abweichungen, unten nur die Erhebung, in der ein Punkt zum ersten Mal abweicht](/kapitel/images/Revision/exploration_revidierte_punkte.png){#fig-anhang-punkte width="15cm"}
 
-![Flugjahr pro Punkt in den fünf Erhebungen (Fassung nach der Revision)](kapitel/images/Revision/exploration_flugjahre.png){#fig-anhang-flugjahre width="16cm"}
+![Flugjahr pro Punkt in den fünf Erhebungen (Fassung nach der Revision)](/kapitel/images/Revision/exploration_flugjahre.png){#fig-anhang-flugjahre width="16cm"}
 
-![Anteil erstmals korrigierter Punkte (72 Grundkategorien) pro Sechseck und Erhebung](kapitel/images/Revision/exploration_hex_erstmals.png){#fig-anhang-hex-erstmals width="15cm"}
+![Anteil erstmals korrigierter Punkte (72 Grundkategorien) pro Sechseck und Erhebung](/kapitel/images/Revision/exploration_hex_erstmals.png){#fig-anhang-hex-erstmals width="15cm"}
 
 ### Übergangsmatrizen der Nomenklaturstufen {#sec-anhang-matrizen .unnumbered}
 
-![Übergangsmatrizen der {{< acr CC >}} vor und nach der Revision sowie Differenz (revidiert − unrevidiert), Anzahl Punkte pro Übergang. Die Periode AS18 → AS25 liegt nur in der revidierten Fassung vor und ist ohne Differenz gezeigt.](kapitel/images/Revision/matrizen_cc_17_klassen.png){#fig-anhang-matrizen-cc fig-scap="Übergangsmatrizen der CC" width="14.5cm"}
+![Übergangsmatrizen der {{< acr CC >}} vor und nach der Revision sowie Differenz (revidiert − unrevidiert), Anzahl Punkte pro Übergang. Die Periode AS18 → AS25 liegt nur in der revidierten Fassung vor und ist ohne Differenz gezeigt.](/kapitel/images/Revision/matrizen_cc_17_klassen.png){#fig-anhang-matrizen-cc fig-scap="Übergangsmatrizen der CC" width="14.5cm"}
 
-![Übergangsmatrizen, 72 Grundkategorien](kapitel/images/Revision/matrizen_72_klassen.png){#fig-anhang-matrizen-72 width="16cm"}
+![Übergangsmatrizen, 72 Grundkategorien](/kapitel/images/Revision/matrizen_72_klassen.png){#fig-anhang-matrizen-72 width="16cm"}
 
-![Übergangsmatrizen, 27 Klassen](kapitel/images/Revision/matrizen_27_klassen.png){#fig-anhang-matrizen-27 width="16cm"}
+![Übergangsmatrizen, 27 Klassen](/kapitel/images/Revision/matrizen_27_klassen.png){#fig-anhang-matrizen-27 width="16cm"}
 
-![Übergangsmatrizen, 17 Klassen](kapitel/images/Revision/matrizen_17_klassen.png){#fig-anhang-matrizen-17 width="16cm"}
+![Übergangsmatrizen, 17 Klassen](/kapitel/images/Revision/matrizen_17_klassen.png){#fig-anhang-matrizen-17 width="16cm"}
 
-![Übergangsmatrizen, 4 Hauptbereiche](kapitel/images/Revision/matrizen_4_klassen.png){#fig-anhang-matrizen-4 width="16cm"}
+![Übergangsmatrizen, 4 Hauptbereiche](/kapitel/images/Revision/matrizen_4_klassen.png){#fig-anhang-matrizen-4 width="16cm"}
 
 {{< pagebreak >}}
 
@@ -153,28 +153,28 @@ knitr::kable(kulturcodes, align = "rlllll",
 
 ### Verfügbarkeit der landwirtschaftlichen Nutzungsflächen {#sec-anhang-Verfügbareit .unnumbered}
 
-![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 1 von 4](kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_01.png){#fig-anhang-kultur_gem width="100%"}
+![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 1 von 4](/kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_01.png){#fig-anhang-kultur_gem width="100%"}
 
 {{< pagebreak >}}
 
-![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 2 von 4](kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_02.png){#fig-anhang-kultur-gem-2 width="100%"}
+![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 2 von 4](/kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_02.png){#fig-anhang-kultur-gem-2 width="100%"}
 
 {{< pagebreak >}}
 
-![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 3 von 4](kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_03.png){#fig-anhang-kultur-gem-3 width="100%"}
+![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 3 von 4](/kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_03.png){#fig-anhang-kultur-gem-3 width="100%"}
 
 {{< pagebreak >}}
 
-![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 4 von 4](kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_04.png){#fig-anhang-kultur-gem-4 width="100%"}
+![Neu erfasste Kulturflächen nach Gemeinde und Jahr, Teil 4 von 4](/kapitel/images/Agrarflaechen/Kulturflächen_nach_Gemeinde/Kulturflaechen_Gemeinden_04.png){#fig-anhang-kultur-gem-4 width="100%"}
 
 ### Räumliche Verteilung der Rekonstruktion 2016 {#sec-anhang-räumliche-Verteilung .unnumbered}
 
 @fig-raum-kultur zeigt die räumliche Verteilung der für 2016 rekonstruierten Kulturgruppen im Kanton Zürich. Die Punkte konzentrieren sich auf mehrere Gebiete, was die Verfügbarkeit der Ausgangsdaten widerspiegelt: Da für 2017 nur in wenigen Gemeinden Nutzungsflächen vorlagen (@fig-anhang-kultur_gem), war die Rekonstruktion auf diese Punkte beschränkt. Im Süden und Südosten des Kantons ordnet das Modell grössere Ansammlungen von Punkten dem Dauergrünland zu. Dort liegen auch viele Punkte in der tiefsten Entropieklasse (0.0–0.2, @fig-raum-kultur-entropie), die Modellwahrscheinlichkeit konzentriert sich also auf wenige Kulturgruppen.
 
 ::: {#fig-karten-rekonstruktion-2016 layout-ncol="2"}
-![Rekonstruierte Kulturgruppen](kapitel/images/Agrarflaechen/Rekonstuktion_2016/02_Karte_Kulturgruppen_2016.png){#fig-raum-kultur}
+![Rekonstruierte Kulturgruppen](/kapitel/images/Agrarflaechen/Rekonstuktion_2016/02_Karte_Kulturgruppen_2016.png){#fig-raum-kultur}
 
-![Normalisierte Entropie der Kulturgruppenprognosen](kapitel/images/Agrarflaechen/Rekonstuktion_2016/03_Karte_Entropie_2016.png){#fig-raum-kultur-entropie}
+![Normalisierte Entropie der Kulturgruppenprognosen](/kapitel/images/Agrarflaechen/Rekonstuktion_2016/03_Karte_Entropie_2016.png){#fig-raum-kultur-entropie}
 
 Räumliche Verteilung der rekonstruierten Kulturgruppen und ihrer Prognoseunsicherheit im Kanton Zürich, 2016.
 :::

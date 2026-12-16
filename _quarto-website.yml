@@ -1,0 +1,94 @@
+# Profil Website (GitHub Page): quarto render --profile website
+# Jedes Kapitel wird eine eigene Seite. Die Seiten in website/seiten/ (einleitung.qmd usw.)
+# binden nur die Kapitel aus kapitel/ ein, der Text wird also nur dort gepflegt.
+project:
+  type: book
+  output-dir: _site
+  pre-render: website/arbeitsschritte_kopieren.R # gerenderte Notebooks aus den Analyse-Repos holen
+  render:
+    - index.qmd
+    - website/seiten/einleitung.qmd
+    - website/seiten/grundlagen.qmd
+    - website/seiten/revision.qmd
+    - website/seiten/kunstwiesen.qmd
+    - website/seiten/fazit.qmd
+    - website/seiten/literatur.qmd
+    - website/seiten/abkuerzungsverzeichnis.qmd
+    - website/seiten/hilfsmittel.qmd
+    - website/seiten/anhang.qmd
+    - website/arbeitsschritte/revision.qmd
+    - website/arbeitsschritte/agrarnutzungswechsel.qmd
+  resources:
+    - bericht.pdf
+    - website/arbeitsschritte/revision/**
+    - website/arbeitsschritte/agrarnutzungswechsel/**
+
+book:
+  title: "Revision der Arealstatistik und Agrarnutzungswechsel"
+  subtitle: "Zwei Analysen zur Datengrundlage der CO~2~-Bilanz"
+  author:
+    - Aurelia Weickgenannt
+    - Melanie Schiefermüller
+    - Manuel Hubler
+    - Tobias Schulthess
+  date: today
+  site-url: https://5230-vp-gis.github.io/bericht/
+  favicon: kapitel/images/logo.png
+  sidebar:
+    logo: kapitel/images/logo.png
+    tools:
+      - icon: file-earmark-pdf
+        href: bericht.pdf
+        text: "Bericht als PDF"
+      - icon: github
+        menu:
+          - text: "Bericht"
+            href: https://github.com/5230-VP-GIS/bericht
+          - text: "Revision"
+            href: https://github.com/5230-VP-GIS/Revision
+          - text: "Agrarnutzungswechsel"
+            href: https://github.com/5230-VP-GIS/Agrarnutzungswechsel
+  page-footer:
+    left: "Projektbericht 5230 Geoinformation und Raumanalyse II | FHNW Institut Geomatik"
+    right: "Mit [Quarto](https://quarto.org) erstellt"
+  chapters:
+    - index.qmd
+    - part: "Bericht"
+      chapters: # Titel nur für die Seitenleiste, die Überschrift kommt aus dem Kapitel
+        - href: website/seiten/einleitung.qmd
+          text: "Einleitung"
+        - href: website/seiten/grundlagen.qmd
+          text: "Grundlagen und Stand der Forschung"
+        - href: website/seiten/revision.qmd
+          text: "Effekt der Revision"
+        - href: website/seiten/kunstwiesen.qmd
+          text: "Kunstwiesen und Fruchtfolgen"
+        - href: website/seiten/fazit.qmd
+          text: "Fazit und Ausblick"
+        - href: website/seiten/literatur.qmd
+          text: "Literaturverzeichnis"
+        - href: website/seiten/abkuerzungsverzeichnis.qmd
+          text: "Abkürzungsverzeichnis"
+        - href: website/seiten/hilfsmittel.qmd
+          text: "Hilfsmittelverzeichnis"
+        - href: website/seiten/anhang.qmd
+          text: "Anhang"
+    - part: "Arbeitsschritte"
+      chapters:
+        - website/arbeitsschritte/revision.qmd
+        - website/arbeitsschritte/agrarnutzungswechsel.qmd
+
+filters:
+  - website/hilfsueberschrift.lua # Hilfsüberschriften der Einbinde-Seiten entfernen
+  - acronyms
+  - at: post-quarto # erst nach den Shortcodes, die die Abkürzungs-Links erzeugen
+    path: website/abkuerzungen_links.lua # Abkürzungs-Links auf die Seite Abkürzungsverzeichnis umleiten
+
+format:
+  html:
+    theme: [cosmo, website/fhnw.scss] # Gestaltung angelehnt an www.fhnw.ch
+    toc: true
+    toc-depth: 3
+    toc-title: "Auf dieser Seite"
+    fig-align: center
+    code-copy: true

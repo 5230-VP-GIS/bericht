@@ -16,6 +16,6 @@ Gemäss dem Übereinkommen von Paris müssen die Vertragsparteien nationale Klim
 
 Zur Erfassung und Überprüfung der Treibhausgasemissionen erstellt die Schweiz ein nationales Treibhausgasinventar. Dieses wird jährlich aktualisiert und beim Sekretariat der UNO-Klimakonvention eingereicht [BAFU -@SwitzerlandsNationalInventory].
 
-{{< include kapitel/1_01_AusgangslageUndProblemstellung.qmd >}}
+{{< include /kapitel/1_01_AusgangslageUndProblemstellung.qmd >}}
 
-{{< include kapitel/1_02_ZielsetzungUndAufbau.qmd >}}
+{{< include /kapitel/1_02_ZielsetzungUndAufbau.qmd >}}
