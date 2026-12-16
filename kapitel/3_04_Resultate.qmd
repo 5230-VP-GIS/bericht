@@ -27,6 +27,22 @@ die PNG von Hand aus Revision/output/figures nach kapitel/images/Revision kopier
 
 **Flächen pro {{< acr CC >}}:** Die Flächenanteile der {{< acr CC >}} in AS18 weichen von der ganzen Schweiz ab, z. B. Ackerland mit 19 % gegenüber 9 % und übrige Flächen mit 0.3 % gegenüber 14 % (@tbl-anhang-plaus-nir im Anhang). Die Veränderungen seit AS85 haben meist dieselbe Richtung wie in der ganzen Schweiz. Ausnahmen sind der Wald, der im Gebiet gleich bleibt und schweizweit zunimmt, und die Feldgehölze, die im Gebiet stärker abnehmen.
 
+**Vergleich mit der Interpretationsunsicherheit:** In AS18 ändert die Revision bei 2.3 % der Punkte die {{< acr IPCC >}}-Hauptkategorie. Das liegt unter der Interpretationsunsicherheit, die das {{< acr NIR >}} für diese Kategorien ausweist, gewichtet mit ihren Anteilen im Gebiet 3.5 % (@tbl-revision-nir). Deutlich darunter liegen Wald, Grünland und Siedlung. Beim Ackerland erreicht die Revision den Wert des {{< acr NIR >}}, bei den kleinen Kategorien Feuchtgebiete und übrige Flächen übersteigt sie ihn. Die Korrekturen sind zudem gerichtet: 4.9 % der Ackerland-Punkte werden zu Grünland, aber nur 1.3 % der Grünland-Punkte zu Ackerland. Ackerland verliert dadurch netto 3.1 % seiner Punkte, Grünland gewinnt 2.3 %.
+
+<!-- Werte aus 05_plausibilisierung (revision_interpretation_nir.csv), NIR Tab. 6-9 -->
+
+| Kategorie vor der Revision | Anteil am Gebiet [%] | Kategorie durch Revision geändert [%] | Interpretationsunsicherheit {{< acr NIR >}} [%] |
+|----------------------------|---------------------:|--------------------------------------:|------------------------------------------------:|
+| Wald                       |                 35.0 |                                   0.5 |                                             1.1 |
+| Ackerland                  |                 19.8 |                                   5.2 |                                             4.9 |
+| Grünland                   |                 28.3 |                                   2.4 |                                             5.2 |
+| Feuchtgebiete              |                  2.8 |                                   2.7 |                                             0.9 |
+| Siedlung                   |                 13.8 |                                   1.7 |                                             4.4 |
+| Übrige Flächen             |                  0.3 |                                   9.3 |                                             1.4 |
+| Total                      |                100.0 |                                   2.3 |                                             3.5 |
+
+: Anteil der Punkte, deren {{< acr IPCC >}}-Hauptkategorie die Revision in AS18 ändert, bezogen auf die Kategorie vor der Revision, und Interpretationsunsicherheit des {{< acr NIR >}} für die ganze Schweiz [BAFU -@SwitzerlandsNationalInventory, Tab. 6-9]. Total des {{< acr NIR >}} gewichtet mit den Anteilen im Gebiet {#tbl-revision-nir}
+
 **Kennzahlen pro Periode:** Nach der Revision gibt es in jeder Periode mehr Wechsel als vorher, in AS09 → AS18 8 % mehr (@tbl-revision-perioden). Der Anteil geänderter Übergänge steigt von 5.0 % auf 16.0 % der Wechsel und damit deutlich stärker als der Anteil der im Endjahr korrigierten Punkte (von 1.5 % auf 3.3 %). Über alle Perioden sind 65 % der geänderten Übergänge neue Wechsel, 19 % entfernte und 15 % andere Wechsel. Die Revision fügt also deutlich mehr Wechsel hinzu, als sie entfernt.
 
 <!-- Werte aus der Tabelle «Übersicht pro Periode» in 03_raum -->
