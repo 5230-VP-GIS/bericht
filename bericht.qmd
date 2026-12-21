@@ -1,9 +1,9 @@
 ---
 title: |
-  Revision der Arealstatistik\
-  und Agrarnutzungswechsel:\
-  zwei Analysen zur Datengrundlage der CO~2~-Bilanz
-subtitle: "Effekt der Revision und Zuordnung von Kunstwiesen"
+  Einfluss von Revision und \ Agrarnutzungswechseln auf die \
+  Erfassung von Landnutzungsänderungen \ 
+  in der Arealstatistik
+
 author:
   - Aurelia Weickgenannt
   - Melanie Schiefermüller
